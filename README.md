@@ -222,7 +222,7 @@ knowledge_base/
 
 | 编号 | 文稿 | 核心命题 | 触发器（何时读） |
 |------|------|----------|------------------|
-| 91 | [English Prepositions · How to Use](./90-method/91-english-prepositions-relational-logic-treatise.md) | 先判关系再选词；in/on/at 地点与时间可跟练；对齐 Cambridge/BC/Oxford 并附核对法 | 介词、in/on/at、for、like/as、中英思维 |
+| 91 | [English Prepositions · How to Use](./90-method/91-english-prepositions-relational-logic-treatise.md) | 卫星框架思维+空间画面；in/on/at、to/for、across/through 等可跟练；对齐 Cambridge/BC/Oxford | 介词、小品词、Talmy、in/on/at、英语思维 |
 
 ### 3.2 概念反查
 

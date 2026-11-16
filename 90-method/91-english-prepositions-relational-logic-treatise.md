@@ -1,165 +1,131 @@
 # 英语介词怎么用：先看关系，再选词
 
-> 学介词最常见的失败，不是单词不认识，而是**先用中文意思去对号入座**。  
-> 本文教你一件事：看见两个东西，先问「它们是什么关系」，再决定用哪个介词。规则对齐 **Cambridge Dictionary Grammar**、**British Council LearnEnglish**、**Oxford Learner’s Dictionaries**；文末附验证方法和原文存档。
+> 学介词最常见的失败，不是单词不认识，而是**先用中文释义去对号入座**。  
+> 本文要聊透一件事：英语介词在教怎样一种思维，以及你怎样靠这套思维把词选对。用法对齐 **Cambridge Dictionary Grammar**、**British Council LearnEnglish**、**Oxford Learner’s Dictionaries**；思维框架对齐认知语言学里 Leonard Talmy 的 **satellite-framed（卫星框架）** 观察。[^talmy2000][^cam-prep]
 
-**你读完应能做到：**
+**读完你应能做到：**
 
-1. 用地点：分清 *in / on / at*  
-2. 用时间：分清 *in / on / at*  
-3. 用 *for / to / like / as* 时不再靠中文语感硬猜  
+1. 明白：为何英语常用 *get / take / put / go*，却靠后面的关系词把意思做细  
+2. 地点与时间上分清 *in / on / at*  
+3. 分清 *to / for*、*like / as*，以及 *across / through / by*、*over / above*、*under / below*、*off / out*、*into / against / up / down* 的空间画面  
 4. 拿不准时，知道去哪个权威页面核对
 
 ---
 
-## 1. 先换脑子：不要翻译，要判关系
+## 1. 英语到底在扣什么：动词给力，关系定航向
 
-中文常说「在房间」「在门口」「为了你」「像你」——动词或习惯说法已经把意思带过去了，介词感很弱。
+你大概有过这种感觉：老外说话特别「扣」，翻来覆去是 *get、take、put、go、come*，意思却能千变万化。中文呢？光「用手」就能蹦出捏、握、捧、拎、扛、抱……到了英语，人家一个 *take* 或 *put*，后面接上关系词，很多细活就交代完了。
 
-英语不一样。Cambridge 对介词的定义很直接：介词用来表示人、地点、事物之间在**空间、时间或逻辑上的关系**。[^cam-prep]
+这不是英语「词穷」，而是造义方式不同。
 
-所以母语者心里先问的不是「这个英文单词中文怎么讲」，而是：
+认知语言学家 **Leonard Talmy** 指出：英语属于 **satellite-framed language（卫星框架语言）**——运动事件里，**路径（Path）** 往往不挤在动词词根里，而由动词旁的 **satellite（卫星成分，如小品词 *out / up*）和 / 或介词** 来承担；动词词根更常携带方式等伴随信息。[^talmy2000][^talmy-main]
 
-> **A 和 B，到底是什么关系？**
+通俗说：
 
-- 被包在里面？→ 常想 *in*  
-- 贴在表面上？→ 常想 *on*  
-- 只钉住一个点 / 一个活动场所？→ 常想 *at*  
-- 奔着谁、为谁、为哪个目的？→ 常想 *for*  
-- 只是像，还是身份就是？→ *like* 还是 *as*
+> **动词像发动机，提供基础动力；介词 / 小品词像方向盘与导航，决定朝哪走、停在哪、贴着什么、钻过什么。**
 
-你原文里说的「中国人看结果，英语看关系」，方向是对的。下面不靠口号，而靠**可核对的用法**把它落地。
+所以词典把一个介词拆成二三十个中文义项，让你死背，往往越背越乱——母语者脑子里不是一堆孤立释义，而是一幅可复用的**空间关系图**。先把图画清，再延伸到时间、情绪、人际，用法才会通。
 
-**读句四步（请背这个，不要背表格）：**
+日常学习里，介词与小品词常贴在一起出现（如 *go out of the room*）。本文按「关系画面」来教；对错以 Cambridge / British Council / Oxford 的公开用法为准，不在术语上钻牛角尖。
+
+**读句四步（请先背这个）：**
 
 1. 找出两个东西：被说的一方，和参照的一方  
-2. 用中文想清楚关系（包住？贴着？定点？目的？像？就是？）  
-3. 选出介词  
+2. 想清关系：包住？贴着？定点？抵达？朝向？横切？穿透？擦边？覆盖？脱离？  
+3. 选出介词 / 小品词  
 4. **最后**才翻译整句
 
 ---
 
-## 2. 地点：*in / on / at* 怎么选
+## 2. 地点：*in / on / at*——空间的「分辨率」
 
 权威依据：Cambridge *At, on and in (place)*；British Council *Prepositions of place*。[^cam-place][^bc-place]
 
-### 2.1 *in*：在更大空间 / 区域里面
+把三者想成三种分辨率，会比死记「都是在」清晰得多：
 
-Cambridge：*in* 谈的是**更大区域之内**的位置。British Council：谈的是在箱子、房子、城市、国家这类「里面」。
+- ***at***：点（point）  
+- ***on***：面（surface）  
+- ***in***：区域 / 盒子内部（within a larger area / inside）
 
-请读这些句子，感受「在里面 / 在区域里」：
+### 2.1 *at*：钉住一个点，或某个活动场所
 
-- *The clothes are in the wardrobe.*  
-- *The children are playing in the park.*  
-- *My grandmother was born in Sweden.*  
-- *I know my book is somewhere in this room.*
+Cambridge：把位置看成 **point**；也用于公司、聚会、地址、治疗场所等。British Council：常用于「为某活动所在的地方」。
 
-工作场所如果被看成**物理空间**，也常用 *in*：
+- *I was sitting at my desk.*  
+- *See you at the train station.*  
+- *Were you at Lisa’s party?*  
+- *They lived at number 12 South George’s Street.*
 
-- *She works in an open-plan office.*  
-- *He found it difficult to concentrate in class.*（注意：课上用 *in class*，不是 *at class*）[^cam-at]
+引申时，也常是「把力气对准一个点」：
 
-### 2.2 *on*：在表面上；也可在线、岸、楼层、交通工具上
+- *stare at*：视线钉在一点上  
+- *yell at*：冲着对方发火（对准人这个靶）  
+- 时间上：*at midnight*、*at five o’clock*——时间轴上的刻度点[^cam-time]
 
-Cambridge / British Council 的核心是：**表面（surface）**。
+**学校：** *do well at school* / *study at college* 很常见；教室里上课用 *in class*（不是 *at class*）。[^cam-at]  
+人在校园这个落点：*She’s at school now.*  
+强调在建筑内部：*She’s in the school library.*
+
+不要问「地方大还是小」，要问：你是在说**落点 / 活动场所**，还是**区域内部**。
+
+### 2.2 *on*：贴合、接触一个面
+
+Cambridge / British Council 的核心是 **surface**。
 
 - *I left my wallet on the table.*  
 - *There are pictures on the wall.*  
-- *They live on the 15th floor.*
+- *They live on the 15th floor.*  
+- *Dublin is on the east coast of Ireland.*（沿线 / 沿岸）  
+- *I was on the train when she phoned.*（身在交通工具上；出行方式则常说 *by train*）[^cam-place]
 
-也用于：
+画面一旦建立，「贴合」也能伸到抽象：
 
-- 河岸、海岸、路边、边界这类「沿线」：*Dublin is on the east coast of Ireland.*  
-- 身在公交类交通工具上：*I was on the train when she phoned.*  
-  （若说出行方式，通常改用 *by*：*I went to Rome by train.*）[^cam-place]
+- *a report on climate change*：内容贴着这个主题版面  
+- *on sale / on duty / on fire*：附着在某个状态或运转轨道上（具体义项以 Oxford 词条为准）[^ox-on]
 
-### 2.3 *at*：看成一个点，或某个活动发生的场所
+蜜蜂停在花上，是 *on the flower*（接触表面）；若说陷在花的结构里，才更接近 *in* 的包裹感——先看关系，再选词。
 
-Cambridge：把位置看成 **point（点）**；也用于公司、活动场所、地址等。British Council：常用于「为某活动所在的地方」。
+### 2.3 *in*：在更大空间 / 盒子里面
 
-- *I was sitting at my desk.*（钉在桌边这个点）  
-- *See you at the train station.*  
-- *Were you at Lisa’s party?*  
-- *They once lived at number 12 South George’s Street.*（地址用 *at*）  
-- *How many people are working at Microsoft?*（把公司当活动场所）
+Cambridge：*in* 谈**更大区域之内**。British Council：箱子、房子、城市、国家这类「里面」。
 
-**学校怎么说？**
+- *The clothes are in the wardrobe.*  
+- *The children are playing in the park.*  
+- *born in Sweden*  
+- *somewhere in this room*  
+- *works in an open-plan office*  
+- *concentrate in class*
 
-- 学业场所常用：*She always did well at school.* / *What did you study at college?*  
-- 教室里上课：*in class*  
-- 若强调人在校园这个点：*She’s at school now.*  
-- 若强调在校园场域里：*She’s in the school building.*（更偏物理内部）
+人也常被「包」进状态或服装里：*in trouble*、*the man in a suit*。时间上，较长时段也常作容器：*in July*、*in 1835*、*in three days*（在这段时间盒子里完成）。[^cam-time]
 
-不要问「学校大还是小」，要问：你是在说**活动场所/落点**，还是**区域内部**。
+### 2.4 同一场景，换介词，关系就变
 
-### 2.4 同一地点，换介词，关系就变（请出声读）
+1. *She’s at school.* → 落在学校这个活动点  
+2. *She’s in the school library.* → 在图书馆内部  
+3. *The notice is on the school gate.* → 贴在门表面上  
 
-场景：学校。
-
-1. *She’s at school.*  
-   → 人在学校这个活动点（上课/上学状态的落点）。  
-
-2. *She’s in the school library.*  
-   → 人在学校图书馆这个内部空间里。  
-
-3. *The notice is on the school gate.*  
-   → 通知贴在门表面上。
-
-三句中文都可能说成「在学校附近/学校里」，英语却必须先分关系。
+中文都可能说「在学校」，英语必须先分关系。
 
 ---
 
-## 3. 时间：*in / on / at* 怎么选
+## 3. 时间：*in / on / at*——同一套分辨率
 
 权威依据：Cambridge *At, on and in (time)*；British Council *Prepositions of time*。[^cam-time][^bc-time]
 
-口诀可以记，但请理解背后逻辑：
-
 > **点用 at，日子用 on，较长时段用 in。**
 
-### 3.1 *at*：钟点、节点、某些固定时段
+**at：** *at five o’clock* · *at midday* · *at night* · *at Christmas* · 英式 *at the weekend*（美式更常 *on the weekend*）
 
-- 钟点：*I’ll see you at five o’clock.*  
-- 正午等日节点：*at midday*  
-- 周末（英式常说）：*What are you doing at the weekend?*  
-  （美式更常 *on the weekend* / *on weekends*，British Council 与 Cambridge 都注明了。）[^bc-time][^cam-time]  
-- 夜间（泛指夜里）：*She works at night.*  
-- 跨多日的节日：*at Christmas* · *at Chinese New Year*
+**on：** *on Friday* · *on 25 October* · *on your birthday*  
+注意：跨多日的节日常用 *at Christmas*；具体到 *New Year’s Day* 用 *on*。[^cam-time]
 
-### 3.2 *on*：星期、日期、具体某一天
+**in：** *in the morning* · *in July* · *in spring* · *in 1835*  
+具体到某一天的早上，改用 *on*：*on the morning of 9 November*。  
+*at night* 泛指夜里；*in the night* 常指某一夜里的某个时刻。[^cam-time][^bc-time]
 
-- *I’ve got to go to London on Friday.*  
-- *We moved into this house on 25 October 1987.*  
-- *What do you normally do on your birthday?*
+**常不再加 at/on/in：** *every Saturday*、*next Monday*、*last summer*、*this week* 等。[^cam-time]
 
-注意 Cambridge 的对立：
-
-- 整个新年假期：*at the New Year*  
-- 元旦那一天：*On New Year’s Day…*[^cam-time]
-
-### 3.3 *in*：一天中的部分、月、季、年、较长时期
-
-- *I’ll come and see you in the morning.*  
-- *We usually go camping in July.*  
-- *The garden is wonderful in the spring.*  
-- *The house was built in 1835.*
-
-再记两个高频细节（Cambridge）：
-
-1. 泛说早上用 *in the morning*；说到**具体某一天的早上**用 *on*：  
-   *on the morning of the ninth of November*  
-2. *at night* = 夜里这个时段（泛指）；*in the night* = 某一夜里的某个时刻：  
-   *The baby often wakes up in the night.*[^cam-time][^bc-time]
-
-### 3.4 这些时间词前面常常**不加** *at/on/in*
-
-Cambridge 明确：*each / every / next / last / this / that / one…* 等开头的时间语，前面通常不再加 *at/on/in*：
-
-- *He plays football every Saturday.*（不是 *on every Saturday*）  
-- *Are you free next Monday?*  
-- *Last summer we rented a villa.*[^cam-time]
-
-### 3.5 跟练：把中文改成英语（先判关系）
+**跟练：**
 
 1. 我周一上班。→ *I work on Monday(s).*  
 2. 我七月出差。→ *I’m away in July.*  
@@ -167,148 +133,197 @@ Cambridge 明确：*each / every / next / last / this / that / one…* 等开头
 4. 周末我在家。（英式）→ *I stay home at the weekend.*  
 5. 元旦那天全家团聚。→ *On New Year’s Day the whole family gets together.*
 
-若你写了 *in Monday* 或 *at 25 October*，对照 Cambridge「典型错误」一节：日子用 *on*，日期不用 *at*。[^cam-time]
-
 ---
 
-## 4. *for*：不是只会「为了」
+## 4. *to* 与 *for*：抵达终点，还是朝向目标
 
-权威依据：Oxford Learner’s Dictionaries 词条 *for*。[^ox-for]
+权威依据：Oxford *for*；日常给予 / 朝向用法结合 Cambridge 介词总述。[^ox-for][^cam-prep]
 
-Oxford 给出的主线包括：
+中文都可能译成「给 / 向」，空间逻辑却不同。
 
-**① 预定给谁 / 给什么用**
+***to*：箭头落到终点**
 
-- *There’s a letter for you.*  
-- *It’s a book for children.*
+- *I sent the email to you.*（到你那儿了）  
+- *talk to him*（话语朝他而去）  
+- *the answer to the question*（严丝合缝对应问题）  
+- *go to school* · *from A to B*
 
-**② 帮助、目的、功能**
+***for*：预定给谁、为谁、为哪个目的；或持续多久**
 
+Oxford 主线包括：intended for、help、purpose、reason、duration 等。[^ox-for]
+
+- *There’s a letter for you.* / *a book for children*  
 - *What can I do for you?*  
-- *Are you learning English for pleasure or for your work?*  
-- *a machine for slicing bread*
+- *learning English for work*  
+- *famous for its cathedral*  
+- *away for a few days*  
+- *the bus for Chicago* · *an appointment for May 12*
 
-**③ 原因**
+对比最管用的一组：
 
-- *The town is famous for its cathedral.*  
-- *He got an award for bravery.*
+- *a gift for him*：礼物是给他的（可能还在你包里）  
+- *I gave the gift to him*：已经交到他手上  
+- *apologise to her for the delay*：向她（*to*），为延误（*for*）
 
-**④ 持续多久**
-
-- *I’m going away for a few days.*
-
-**⑤ 前往某地、约在某时**
-
-- *Is this the bus for Chicago?*  
-- *an appointment for May 12*
-
-你原文说「奔着谁、服务谁、给谁存在」——和 Oxford 的 intended for / purpose / benefit 是对齐的。不必每次都译成「为了」：
-
-- *wait for you*：等待的对象归向你  
-- *study for the exam*：学习指向考试这个目的
-
-**和 *to* 分一下：**
-
-- *talk to him*：话语朝他而去（对象 / 终点）  
-- *a gift for him*：礼物是给他的（预定归属）  
-- *apologise to her for the delay*：向她道歉（*to*），为延误这件事（*for*）
+不必每次都译成「为了」。先问：是**抵达对象**，还是**服务 / 目的 / 归属**。
 
 ---
 
-## 5. *like* 和 *as*：像，还是就是？
+## 5. *like* 与 *as*：像，还是就是
 
-权威依据：Cambridge *As or like?*；Oxford *like* 的 Which Word 说明。[^cam-aslike][^ox-like]
-
-Cambridge 一句定音：
+权威依据：Cambridge *As or like?*；Oxford *like*。[^cam-aslike][^ox-like]
 
 > ***as + 名词** = 以……身份 / 角色*  
 > ***like + 名词** = 类似 / 像……那样*
 
-请对比：
+- *As your father, I’ll help you…* → 说话人就是父亲  
+- *Like your father, I’ll help you…* → 不是父亲，只是像父亲那样帮  
 
-- *As your father, I’ll help you as much as I can.*  
-  → 说话人**就是**听者的父亲。  
-
-- *Like your father, I’ll help you as much as I can.*  
-  → 说话人**不是**父亲，只是愿意像父亲那样帮忙。[^cam-aslike]
-
-再记三条实战规则：
-
-1. 比较外观或行为，用 *like*：  
-   *That house looks like a castle.*（不能 *looks as a castle*）  
-2. 谈职业身份，用 *as*：  
-   *He worked as a teacher in Africa.*（正式里不要写成 *like a teacher* 表示职业）  
-3. *like* 多接名词 / 代词；*as* 常接小句：  
-   *He has blue eyes like me.*  
-   *She enjoys all kinds of music, as I do.*[^ox-like]
-
-口语里 *like* 有时会挤进 *as* 的位置，Cambridge / Oxford 都提醒：正式书面语要谨慎。
+外观或行为比较用 *like*：*looks like a castle*。  
+职业身份用 *as*：*worked as a teacher*。  
+*like* 多接名词；*as* 常接小句：*as I do*。正式书面语里，别用口语里的 *like* 随便替换 *as*。
 
 ---
 
-## 6. 其他几个每天都会碰到的介词（够用版）
+## 6. 「过」的三条路线：*across / through / by*
 
-### 6.1 *to*：朝向、到达、给予对象
+中文一个「过」，英语常要先画路径。
 
-- *go to school*  
-- *give it to her*  
-- *from A to B*
+***across*：在二维表面上横着切过去**
 
-### 6.2 *from*：从哪里来、从何时起、源自
+- 走过广场、游过湖面：从这边到那边  
+- *come across an old friend*：路线交叉，迎面碰上（引申）
 
-- *a flight from London*  
-- *from Monday to Friday*  
-- *made from recycled paper*（视具体搭配；细义以词典为准）
+***through*：从有介质的通道 / 体内部穿过去**
 
-### 6.3 *by*：施事、手段、截止、旁边
+- 水流过管子、阳光穿过玻璃  
+- *see through a trick*：视线穿透伪装  
+- *go through a tough time*：从隧道这头熬到那头
 
-- *a novel by Orwell*  
-- *send it by email*  
-- *finish by Friday*  
-- *stand by the window*
+***by*：贴在侧边，擦肩而过，或「触手可及的旁边」**
 
-### 6.4 *with*：一起、用某工具、带着某特征
+- *sit by the lake*  
+- *walk by the shop*  
+- *by the way*：顺着旁岔提一句  
+- 另有高频义：施事 *by Orwell*、手段 *by email*、截止 *by Friday*——仍常带「经由 / 旁侧」感，细义看 Oxford。
 
-- *come with a friend*  
-- *cut it with a knife*  
-- *a man with a beard*
-
-### 6.5 *of*：……的、关于所属与组成
-
-- *the roof of the house*  
-- *a cup of tea*  
-- *proud of you*
-
-这些词义项很多。**学习策略**：先会上面的主干，遇具体句子就去 Oxford 词条看例证，不要幻想一篇文章穷尽。
+选词时先问：是**横切表面**、**钻过内部**，还是**贴边经过**？
 
 ---
 
-## 7. 一整段跟练（请先自己填，再对答案）
+## 7. 垂直关系：*over / above*，*under / below*
+
+同样「在上方 / 下方」，英语常拆成两类画面。
+
+***above*：刻度更高，不强调罩住或接触**
+
+- *above sea level* · *above zero* · *above average*  
+  像尺子上的数字对比，偏冷、偏静态。
+
+***over*：从头顶跨过去、罩住、覆盖、翻转着处理**
+
+- *put a coat over your shoulders*  
+- *think it over*：翻来覆去想透  
+- *have control over the team*：权力从上往下罩住
+
+反过来：
+
+***below*：刻度更低**（*below zero*、*below average*）  
+
+***under*：在正下方承受遮挡、压力、管辖**
+
+- *under repair* · *under investigation* · *under pressure*  
+  头顶像压着东西，压迫感更实。
+
+不确定时：只比高低刻度，优先想 *above / below*；有覆盖、跨越、承受，优先想 *over / under*。再用词典例句核一次。
+
+---
+
+## 8. 分离：*off* 与 *out*
+
+二者都常作**小品词**，和动词绑得很紧；先抓画面，再记搭配。
+
+***off*：原本贴着，突然脱离表面或偏离轨道**
+
+- *cut off*：切断、剥离  
+- *lay off*：从岗位上剥离  
+- *put off*：从原定时间点挪开  
+- *take off*：离开表面起飞 / 脱下
+
+***out*：从内部出来，或直到掏空**
+
+- *figure out*：从乱麻里揪出真相  
+- *work out*：练出来 / 算出结果  
+- *run out of*：耗尽  
+- *go out of the room*：从盒子里出去
+
+一个是「揭下来 / 偏开」，一个是「破壳而出 / 用光」。
+
+---
+
+## 9. 能量与过程：*into / against / up / down*
+
+***into*：进入，常带撞击或状态蜕变**
+
+- *crash into a wall*  
+- *I’m really into hiking.*（整个人扎进去）  
+- *turn water into steam*（进入另一种状态）
+
+***against*：面对面顶上去、迎着干**
+
+- *lean against the wall*  
+- *race against the clock*  
+- *against the rules*（顶着规则）
+
+***up*：填满、升高、做完到顶**
+
+- *eat up* · *clean up* · *Time is up.*
+
+***down*：压低、落定、钉到面上**
+
+- *calm down* · *slow down* · *write down*
+
+这里最能看清 Talmy 说的那种英语习惯：**动词给一个粗动作，后面的关系词把过程的方向与结果补全。**
+
+---
+
+## 10. 介词背后的三种英语思维习惯
+
+学介词，本质不只是背词组，而是切换一套组织经验的方式。
+
+**第一，空间优先：习惯把抽象事物可视化。**  
+中文谈感受、处境，常直接给状态。英语常先借一个容器、点位或平面：*in trouble*、*on the agenda*、*at risk*。空间图像是理解抽象的底层载体。
+
+**第二，动作优先：习惯用过程描述状态。**  
+中文爱给结论；英语更爱写移动、进入、覆盖、脱离。动词提供基础动作，介词 / 小品词补「走到哪、贴着什么、穿过去没有」。所以几个基础动词能生出大量表达。
+
+**第三，逻辑优先：习惯把关系显式写出来。**  
+中文很多关系藏在意会里。英语更倾向写明：谁是目标、谁是参照，是紧贴还是包裹，是擦肩而过还是抵达终点。表达前先理清关系，再开口。
+
+> **学习介词 = 学着把抽象感受变成空间画面，用动态过程描述状态，把隐藏关系摆到明面上。**
+
+这就是介词的价值，也是英语思维最吃紧的地方之一。
+
+---
+
+## 11. 一整段跟练
 
 中文提示：  
-「我周一早上九点在图书馆。这本书是给你的。周末我通常在家。他以前当过老师，游泳却像鱼一样。」
+「我周一早上九点在图书馆。这本书是给你的。周末我通常在家。他以前当过老师，游泳却像鱼一样。别直接穿过草地，沿着湖边走；有问题再仔细想一遍。」
 
 参考答案：
 
-> *I’m at the library at nine on Monday morning. This book is for you. I usually stay at home at the weekend. He used to work as a teacher, but he swims like a fish.*
+> *I’m at the library at nine on Monday morning. This book is for you. I usually stay at home at the weekend. He used to work as a teacher, but he swims like a fish. Don’t walk across the grass; walk by the lake. If you have questions, think it over.*
 
-逐项核对：
-
-- 图书馆作活动落点 → *at the library*  
-- 九点 → *at nine*  
-- 周一早上：日子用 *on*，并落到具体早晨 → *on Monday morning*  
-- 给你 → *for you*  
-- 周末（英式）→ *at the weekend*  
-- 职业身份 → *as a teacher*  
-- 相似方式 → *like a fish*
+核对要点：*at* 落点与钟点；*on Monday morning*；*for you*；英式 *at the weekend*；*as* 身份 / *like* 相似；*across* 横切表面；*by* 贴边；*over* 翻覆着想透。
 
 ---
 
-## 8. 如何验证自己没写错（发表前必做）
+## 12. 如何验证自己没写错
 
 不要问「感觉对不对」，问「权威页怎么写」。
 
-### 8.1 三个首选权威站
+**三个首选站：**
 
 1. **Cambridge Dictionary · Grammar**  
    - 地点：<https://dictionary.cambridge.org/grammar/british-grammar/at-on-and-in-place>  
@@ -320,46 +335,20 @@ Cambridge 一句定音：
    - 地点：<https://learnenglish.britishcouncil.org/grammar/a1-a2-grammar/prepositions-of-place>  
    - 时间：<https://learnenglish.britishcouncil.org/grammar/a1-a2-grammar/prepositions-of-time-at-in-on>
 
-3. **Oxford Learner’s Dictionaries**（看词条义项 + 例句）  
-   - *in*：<https://www.oxfordlearnersdictionaries.com/definition/english/in_1>  
-   - *on*：<https://www.oxfordlearnersdictionaries.com/definition/english/on_1>  
-   - *at*：<https://www.oxfordlearnersdictionaries.com/definition/english/at>  
-   - *for*：<https://www.oxfordlearnersdictionaries.com/definition/english/for_1>  
-   - *like*：<https://www.oxfordlearnersdictionaries.com/definition/english/like_1>
+3. **Oxford Learner’s Dictionaries**  
+   - *in* / *on* / *at* / *for* / *like* 等词条：看义项顺序与例句  
+   - 入口：<https://www.oxfordlearnersdictionaries.com/>
 
-### 8.2 三分钟核对法
+**三分钟核对法：** 写句 → 抽出关系词 → 对照 Cambridge / BC 的点·面·内或钟点·日子·时段 → *for / like / as* 等到 Oxford 找同类例句 → 英式美式分歧（如 weekend）同一篇保持一致。
 
-1. 写出你的句子  
-2. 抽出介词，打开对应 Cambridge / BC 页面，看是否落在他们举的那一类（点 / 表面 / 内部；钟点 / 日子 / 时段）  
-3. 若是 *for / like / as* 等，打开 Oxford 词条，找**同类例句**  
-4. 英式 / 美式有分歧时（如 *at the weekend* vs *on the weekend*），两说都可，但同一篇文章里保持一致
-
-### 8.3 什么时候你的「关系直觉」不够用
-
-固定搭配和习语（如某些 *depend on*、短语动词）不能只靠空间想象。这时以 **Oxford 词条例句**为准，把整组一起记。
+固定搭配与短语动词（如部分 *depend on*、*put off*）不能只靠空间想象，以 Oxford 整组例句为准。
 
 ---
 
-## 9. 和你原文的关系（何取何慎）
+## 13. 参考文献
 
-**值得保留、且能与权威用法相印证的：**
-
-- 先看关系，不要先翻译  
-- *in* 常对应「被包在场域里」（空间、时段、状态都可能）  
-- *at* 常对应「钉住一个点 / 活动落点」，不看物体物理大小  
-- *for* 常对应「指向对象或目的」  
-- *like* vs *as* 常对应「相似」vs「身份」
-
-**需要收紧、避免说满的：**
-
-- 「老外永远不会错」「所有 for 只有一条逻辑」——真实英语有多义与例外；权威语法写的是**高频规则 + 典型对立**，不是神学教条  
-- 「跟中文的『里面』没有半点关系」——对初学有启发，但 British Council / Cambridge 仍会用 inside a space / within a larger area 来教 *in*；关系思维是升级，不是否认空间义  
-- 认知语言学专著（如 Tyler & Evans）适合进阶理解「为何能从空间扩到抽象」；**日常对错请先以 Cambridge / BC / Oxford 为准**[^tyler-evans]
-
----
-
-## 10. 参考文献（可核对）
-
+[^talmy2000]: Leonard Talmy, *Toward a Cognitive Semantics*, Vol. II, MIT Press, 2000（esp. motion-event typology: verb-framed vs satellite-framed）。概述亦见 Talmy 相关公开文稿。  
+[^talmy-main]: Leonard Talmy, “Properties of Main Verbs” 等后续讨论：Path 常落在 satellite and/or preposition；英语为 satellite-framed。  
 [^cam-prep]: Cambridge Dictionary Grammar, “Prepositions”. <https://dictionary.cambridge.org/grammar/british-grammar/prepositions_2>  
 [^cam-place]: Cambridge Dictionary Grammar, “At, on and in (place)”. <https://dictionary.cambridge.org/grammar/british-grammar/at-on-and-in-place>  
 [^cam-time]: Cambridge Dictionary Grammar, “At, on and in (time)”. <https://dictionary.cambridge.org/grammar/british-grammar/in-on-and-at-time>  
@@ -368,78 +357,11 @@ Cambridge 一句定音：
 [^bc-place]: British Council LearnEnglish, “Prepositions of place: 'in', 'on', 'at'”. <https://learnenglish.britishcouncil.org/grammar/a1-a2-grammar/prepositions-of-place>  
 [^bc-time]: British Council LearnEnglish, “Prepositions of time: 'at', 'in', 'on'”. <https://learnenglish.britishcouncil.org/grammar/a1-a2-grammar/prepositions-of-time-at-in-on>  
 [^ox-for]: Oxford Learner’s Dictionaries, “for”. <https://www.oxfordlearnersdictionaries.com/definition/english/for_1>  
-[^ox-like]: Oxford Learner’s Dictionaries, “like” (incl. as/like note). <https://www.oxfordlearnersdictionaries.com/definition/english/like_1>  
-[^ox-in]: Oxford Learner’s Dictionaries, “in”. <https://www.oxfordlearnersdictionaries.com/definition/english/in_1>  
+[^ox-like]: Oxford Learner’s Dictionaries, “like”. <https://www.oxfordlearnersdictionaries.com/definition/english/like_1>  
 [^ox-on]: Oxford Learner’s Dictionaries, “on”. <https://www.oxfordlearnersdictionaries.com/definition/english/on_1>  
-[^ox-at]: Oxford Learner’s Dictionaries, “at”. <https://www.oxfordlearnersdictionaries.com/definition/english/at>  
-[^tyler-evans]: Andrea Tyler & Vyvyan Evans, *The Semantics of English Prepositions*, Cambridge University Press, 2003.（进阶：空间场景如何扩展到抽象义）  
-[^dixon2021]: R. M. W. Dixon, *English Prepositions: Their Meanings and Uses*, Oxford University Press, 2021.（进阶专书）
+[^tyler-evans]: Andrea Tyler & Vyvyan Evans, *The Semantics of English Prepositions*, Cambridge University Press, 2003.  
+[^dixon2021]: R. M. W. Dixon, *English Prepositions: Their Meanings and Uses*, Oxford University Press, 2021.
 
-**声明：** 本文是面向学习者的用法教程，例句与规则以上述公开语法页 / 学习者词典为准。发表或转载时，建议在文内保留权威链接，并自行用 §8 方法抽查关键句子。
-
----
-
-## 11. 原文存档（原封不动）
-
-> **以下为用户原文，不做删改。**
-
-介词，是英语的底层世界观！我们在学介词的时候有一个巨大的误区：我们在用中文思维“翻译意思”，母语者在用英语思维“捕捉关系”。
-
-今天我想站在“母语者看世界的视角”，把介词如何使用与如何理解分享一下。第一层升维：中英文最大的思维对立（关键核心）中文是：结果语言、画面语言中国人看世界：我只看最终位置、最终状态、最终结果。我在房间、我在门口、我为了你、我像你。中文不需要逻辑连接词，不需要定义关系，意会即可。
-
-英语是：关系语言、“监控器”语言母语者看世界，不先看在哪、不先看是什么。老外大脑第一秒：这两个东西，是什么逻辑关系？
-
-介词，根本不是“地点词、助词、搭配词”。介词 = 英语世界的逻辑坐标轴英语所有句子，必须靠介词，把万物的关系钉死。
-
-一句话升维总结：中国人看画面，老外看结构。中国人看结果，老外看关系。这就是介词永远学不对的本质。
-
-第二层：母语者视角重新定义四大核心介词1、IN —— 母语者真正逻辑：【包裹关系】中国人记忆：in=在里面母语者大脑：是否被圈层、边界、容器包裹老外根本不分空间、时间、情绪！在他们眼里逻辑完全统一：
-
-房间包裹人 → in the room
-年份包裹日子 → in 2026
-困境包裹人 → in trouble
-只要是“被笼罩、被包含、被困住、处于圈层内”，统一 IN
-跟中文的“里面”没有半点关系，只跟包裹关系有关系。
-2、AT —— 母语者真正逻辑：【聚焦点位关系】中国人记忆：at=在母语者大脑：忽略大小，只锁定坐标靶点中国人纠结：门口小、学校大、城市大老外完全不看大小！老外只看：我现在要不要精准锁定这个位置当一个落点。
-
-我瞄准门口这个点 → at the door
-我瞄准八点这个时间点 → at 8:00
-我瞄准你这个人 → look at you
-AT的本质：精准锚定，无视体积。
-这就是为什么大地点也能用at，因为我把它当坐标，不当范围。
-3、FOR —— 母语者真正逻辑：【服务指向关系】中国人记忆：for=为了母语者大脑：动作、事物的终极服务对象、归宿、目标是谁根本没有“为了”这个中文含义！所有for全部统一一条逻辑：这件事，是奔着谁、服务谁、给谁存在的。
-
-礼物是奔着你去的 → for you
-学习是奔着考试去的 → for exam
-等待是奔着你来的 → wait for you
-中文翻译千变万化，母语者逻辑万年不变：指向归宿。
-4、LIKE / AS —— 母语者终极思维：【身份判定关系】中国人记忆：like=像 as=作为母语者大脑一秒区分：是不是同一个身份、是不是同一本体
-
-LIKE：假性重合（气质像、状态像、模仿像）
-只是观感相似，本质是两个独立个体
-AS：真性重合（岗位是、身份是、角色就是）
-直接等同于对方，本体重合
-老外不需要口诀，看身份关系直接秒选。
-第三层：介词是英语的“世界观底层代码”中文靠动词改变意思。英语靠介词改变世界关系。中文：我在学校、我去学校、我到学校全靠动词变化。英语母语视角：动词不变，介词重塑整个逻辑
-
-in school 被学校环境包裹（在上学）
-at school 锁定学校点位（只是人在那）
-动词只是动作，介词才是真相。
-这就是为什么你单词全认识，句子读不懂：
-你在读单词，母语者在读关系结构。
-第四层：母语者的思考公式永远不翻译！永远不看中文！母语者造句、读句，固定脑回路：1. 找出两个主体：A主体 / B参照物2. 判断二者唯一关系：
-
-包裹包围 → IN
-定点锚定 → AT
-服务指向 → FOR
-表面依附 → ON
-假性相似 → LIKE
-真实身份 → AS
-3. 关系锁定，直接选词
-4. 最后一步，才翻译成中文
-关系决定介词，不是翻译决定介词。
-总结：我们学介词，是用中文结果去套英文单词，所以永远混乱。母语者学介词，是用底层关系去构建整个英文世界，所以永远不会错。
-
-英语没有翻译逻辑，英语只有关系逻辑。看懂了介词的关系，你才算真正看懂英语的思维。
+**声明：** 本文是学习者用法与思维教程。Talmy 提供类型学框架；日常对错以 Cambridge / British Council / Oxford 公开页为准。空间画面是助记，不是否认多义与例外。发表前请用 §12 抽查关键句。
 
 ---
