@@ -16,7 +16,7 @@
 > **补强于本文** — 成熟度五维独立演进、TVP 持续变薄、强制控制而非强制采用、交互模式演进。  
 > **不作** — 不把某一厂商工具栈写成唯一标准；不把「智能体 IDP」写成已统一生产范式。
 
-**20-architecture 位置：** 本文是 [21](./21-service-architecture-evolution.md) §8.1 的专论（编号 21a）；[23](./23-kubernetes-control-plane-doctrine.md) 写编排控制面；本文写**平台产品层**。代理 / VIP 入口见 [28a](./28a-haproxy-nginx-envoy-treatise.md)，与服务通信 [28](./28-http-rpc-microservice-communication-treatise.md) 同族，不挂在 21 下。
+**20-architecture 位置：** 本文是 [21](./21-service-architecture-evolution.md) §8.1 的专论（编号 21a）；[23](./23-kubernetes-control-plane-doctrine.md) 写编排控制面；本文写**平台产品层**。规划交付与架构重构见姊妹篇 [21b](./21b-platform-engineering-planning-rearchitecture-treatise.md)。代理 / VIP 入口见 [28a](./28a-haproxy-nginx-envoy-treatise.md)，与服务通信 [28](./28-http-rpc-microservice-communication-treatise.md) 同族，不挂在 21 下。
 
 ## 摘要
 
