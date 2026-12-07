@@ -8,7 +8,7 @@
 
 > **机器学习没有脱离数学的「黑箱天赋」。** 感知、分类、生成与决策，都可以拆成三类操作：**表示**（世界如何成为可计算对象）、**计算 / 优化**（参数如何沿误差下降）、**度量**（好坏、不确定与泛化如何被定义）。线性代数、微积分、概率统计与优化理论是四根支柱，不是装饰。所谓「美」，不是公式好看，而是**以统一对象包容多元模态、以迭代收敛替代穷尽规则、以概率语言承认噪声与未知**。掌握这套骨架，才能从「会调参」走到「会诊断失效」。
 
-**40-paradigm 位置：** [41](./41-ai-engineering-paradigm.md) 写组织如何承接吞吐；[47](./47-no-silver-bullet-ai-essential-difficulty-philosophy.md) 写偶然 / 本质之难；本文写智能系统的**数学认识论前置**——先分清表示、损失与度量，再谈模型与产品。符号如何从实物脱水为音符，见 [60](../60-culture/60-latin-alphabet-pictographic-fossils-treatise.md)。编年侧见 [12](../10-chronicle/12-artificial-intelligence-chronicle.md)。
+**40-paradigm 位置：** [41](./41-ai-engineering-paradigm.md) 写组织如何承接吞吐；[47](./47-no-silver-bullet-ai-essential-difficulty-philosophy.md) 写偶然 / 本质之难；本文写智能系统的**数学认识论前置**——先分清表示、损失与度量，再谈模型与产品。符号如何从实物脱水为音符，见 [60](../60-languages/60-latin-alphabet-pictographic-fossils-treatise.md)。编年侧见 [12](../10-chronicle/12-artificial-intelligence-chronicle.md)。
 
 ## 摘要
 

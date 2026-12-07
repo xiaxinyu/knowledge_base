@@ -99,8 +99,7 @@ knowledge_base/
 ├── 30-governance/      明道 · 治
 ├── 40-paradigm/        优术 · 智
 ├── 50-strategy/        优术 · 略
-├── 60-culture/         优术 · 文
-└── 90-method/          优术 · 法
+└── 60-languages/       优术 · 语
 ```
 
 | 区号 | 目录 | 境界 | 线索 | 所问 |
@@ -110,8 +109,7 @@ knowledge_base/
 | **30** | `30-governance/` | 明道 | 治 | 技术如何可信？ |
 | **40** | `40-paradigm/` | 优术 | 智 | 智能如何协作？复杂系统如何被分析？ |
 | **50** | `50-strategy/` | 优术 | 略 | 价值如何取胜？ |
-| **60** | `60-culture/` | 优术 | 文 | 符号、叙事与文化意义如何跨语境传递？ |
-| **90** | `90-method/` | 优术 | 法 | 元技能与学习方法如何立？ |
+| **60** | `60-languages/` | 优术 | 语 | 自然语言的字形、语法与学习方法如何立？ |
 
 此序即本末：
 
@@ -129,8 +127,9 @@ knowledge_base/
 |------|------|------|
 | **70–79** | 运营与质量 | — |
 | **80–89** | 安全与风险 | — |
+| **90–99** | 方法与元知识 | 语言学习已迁入 `60-languages`；本区留给非语言类学习方法 / 元认知 |
 
-`60-culture`、`90-method` 已启用。字源 / 符号类入 60；品牌译介仍可暂留 `50-strategy`（如 [51](./50-strategy/51-brand-cultural-translation.md)），积累后再迁。方法与元知识入 90（如 [91](./90-method/91-english-prepositions-relational-logic-treatise.md)）。
+`60-languages` 已启用：自然语言字形、语法与学习方法入 60。品牌跨文化译介仍属战略（[51](./50-strategy/51-brand-cultural-translation.md)）；大语言模型编年属取势（[17](./10-chronicle/17-large-language-model-chronicle.md)），不入本域。
 
 同域内按认知依赖递增：先概念，后演进，再原则，再落地。域简介如下（与 §3.1 索引表一致；冲突以索引表为准）：
 
@@ -139,8 +138,7 @@ knowledge_base/
 - **`30`**：`30` IT 治理（COBIT）；`31` 平台质量实证；`32` 项目管理 / PMBOK 价值交付。域薄，空号留给后续控制 / 审计专题。  
 - **`40`**：智能协作与横切镜片。`40`–`42` 工具哲学 → 组织范式 → 运维落地；`44`–`45` 产业前沿与多 Agent 协作；`43` / `46` 为熵与系统思维（横切）；`47` 以 Brooks「无银弹」重读 AI 提效（偶然 / 本质）；`48` 为 AI 数学骨架（表示 / 计算 / 度量）。  
 - **`50`**：同一问的多个切面，不是上下卷。公开索引：`50` 局、`51` 译、`52` 币、`53` 配、`54` 人、`55` 迁、`57` 环、`58` 特许公司（东印度）。口诀 **局、迁、译、币、配、人** 仍只记前六切面的检索习惯，不是文件顺序；`57`/`58` 另记。**`56`、`59` 有本地稿但不入库、不进公开索引**（`.gitignore`），公开地图留空该号，勿占用。  
-- **`60`**：文化符号与跨语境意义。`60` 拉丁字母象形字源与一词一钩；品牌译介暂见 [51](./50-strategy/51-brand-cultural-translation.md)。  
-- **`90`**：方法与元知识。`91` 英语介词：关系逻辑优于中文对译；空号留给后续语言 / 学习方法专论。
+- **`60`**：自然语言。`60` 拉丁字母象形字源与一词一钩；`61` 英语介词关系逻辑；空号留给词根、时态、读写方法等。
 
 ---
 
@@ -222,17 +220,12 @@ knowledge_base/
 | 57 | [Dollar System Division of Labor](./50-strategy/57-dollar-system-division-of-labor-treatise.md) | 三层环流（资源—制造—消费）与四层利润金字塔；实物向消费端，美元回流美国；升级=向上跃迁 | 美元环流、美债回流、储备货币、国际分工、利润金字塔 |
 | 58 | [East India Company Corporate Colonialism](./50-strategy/58-east-india-company-corporate-colonialism-treatise.md) | 特许贸易公司渐进吸收主权职能；Diwani 质变；军税正反馈；约束来自外部主权 | 东印度公司、普拉西、Diwani、公司军、渐进越界、成本外化 |
 
-#### 60 · 优术 · 文
+#### 60 · 优术 · 语
 
 | 编号 | 文稿 | 核心命题 | 触发器（何时读） |
 |------|------|----------|------------------|
-| 60 | [Latin Alphabet Pictographic Fossils](./60-culture/60-latin-alphabet-pictographic-fossils-treatise.md) | 拉丁字母是腓尼基象形的化石；四棒接力；一字钩住一画，钩住词根与地中海前史 | 字母字源、腓尼基、Aleph、象形、一词一钩、拉丁字母 |
-
-#### 90 · 优术 · 法
-
-| 编号 | 文稿 | 核心命题 | 触发器（何时读） |
-|------|------|----------|------------------|
-| 91 | [English Prepositions · How to Use](./90-method/91-english-prepositions-relational-logic-treatise.md) | 卫星框架思维+空间画面；in/on/at、to/for、across/through 等可跟练；对齐 Cambridge/BC/Oxford | 介词、小品词、Talmy、in/on/at、英语思维 |
+| 60 | [Latin Alphabet Pictographic Fossils](./60-languages/60-latin-alphabet-pictographic-fossils-treatise.md) | 拉丁字母是腓尼基象形的化石；四棒接力；一字钩住一画，钩住词根与地中海前史 | 字母字源、腓尼基、Aleph、象形、一词一钩、拉丁字母 |
+| 61 | [English Prepositions · Relational Logic](./60-languages/61-english-prepositions-relational-logic-treatise.md) | 卫星框架思维+空间画面；in/on/at、to/for、across/through 等可跟练；对齐 Cambridge/BC/Oxford | 介词、小品词、Talmy、in/on/at、英语思维 |
 
 ### 3.2 概念反查
 
@@ -288,7 +281,7 @@ knowledge_base/
 | AI 提效 ↔ 偶然/本质 ↔ 组织承接 | 47 / 41 |
 | AI 数学骨架 ↔ 编年机制 ↔ 无银弹 | 48 / 12 / 47 |
 | AI 产业冲击、护城河、**死亡之谷**、2026 交叠点、智能体入口 | 50 |
-| 英语介词、关系逻辑、trajector/landmark、in/on/at/for、like/as、中英思维差异 | 91 |
+| 英语介词、关系逻辑、trajector/landmark、in/on/at/for、like/as、中英思维差异 | 61 |
 | 品牌、文化译介、文化折扣 / 溢价、符号—叙事—价值 | 51 |
 | Token、智能经济计量 | 52 |
 | 资本配置、周期、特许权 | 53 |
@@ -386,6 +379,15 @@ AI 如何改变工程组织、如何承接被放大的速度。
 9. **54** 经理人如何在压力中被选出  
 10. **11** 信息如何被度量  
 
+#### 语言学习 / 英语读写
+
+自然语言字形与语法；勿与 AI「语言模型」编年混读。
+
+1. **60** 拉丁字母象形字源与一词一钩  
+2. **61** 英语介词：先判关系再选词  
+3. **51**（可选）品牌跨文化译介——战略侧，不是语法课  
+4. **17**（对照）大语言模型编年——取势侧 AI，不是学英语方法  
+
 #### 速览
 
 只读各篇摘要与开篇判断，约三十分钟可扫完全库；引起兴趣者再沿目录深入。
@@ -410,7 +412,7 @@ AI 如何改变工程组织、如何承接被放大的速度。
 | 一级标题 | 与文件名同向：文件名是检索键，标题是阅读入口，不必逐字相同，不得指到另一篇 |
 | 摘要 | 目录前用一段话交代问题、主线与结论，不替代正文论证 |
 
-新增时：先定区号，再取该域下一个**公开索引**空序号，最后用「主题 + 体裁」命名。例如史域下一空号为 `19`，治理域下一篇为 `32-…-framework.md`。战略域：`56`、`59` 有本地不入库稿（见 `.gitignore`），公开地图留空该号；已用公开号含 `58`（东印度公司），勿把 `56`/`59` 写进 §3.1，也不要另起同号覆盖本地稿。
+新增时：先定区号，再取该域下一个**公开索引**空序号，最后用「主题 + 体裁」命名。例如史域下一空号为 `19`，治理域下一篇为 `33-…-framework.md`，语言域下一篇为 `62-…-treatise.md`。战略域：`56`、`59` 有本地不入库稿（见 `.gitignore`），公开地图留空该号；已用公开号含 `58`（东印度公司），勿把 `56`/`59` 写进 §3.1，也不要另起同号覆盖本地稿。
 
 ### 4.2 体裁
 
@@ -520,16 +522,16 @@ AI 如何改变工程组织、如何承接被放大的速度。
 | **优术** | 遗忘有时强于记忆；个人写出代码变快之后，组织交付未必变快 | [40](./40-paradigm/40-unix-agent-stateless-philosophy.md) / [41](./40-paradigm/41-ai-engineering-paradigm.md) |
 | **优术** | AI 主清偶然之难；本质之难仍在；难的是精确决定要构建什么；局部十倍不是银弹 | [47](./40-paradigm/47-no-silver-bullet-ai-essential-difficulty-philosophy.md) |
 | **优术** | 智能落地是表示、计算、度量；线代 / 微积分 / 概率 / 优化是支柱，不是调参附属 | [48](./40-paradigm/48-ai-mathematical-foundations-treatise.md) |
-| **优术** | 拉丁字母是腓尼基象形的化石；一字钩住一画，钩住词根与地中海前史 | [60](./60-culture/60-latin-alphabet-pictographic-fossils-treatise.md) |
+| **优术** | 拉丁字母是腓尼基象形的化石；一字钩住一画，钩住词根与地中海前史 | [60](./60-languages/60-latin-alphabet-pictographic-fossils-treatise.md) |
 | **优术** | 控制是搬运熵；系统是要素、连接与目标；堆 Agent 不是加法 | [43](./40-paradigm/43-entropy-complex-systems-philosophy.md) / [46](./40-paradigm/46-systems-thinking-philosophy.md) / [45](./40-paradigm/45-agent-teams-collaboration-treatise.md) |
 | **优术** | 2026 是基础设施刚熟、智能体刚开场的交叠点，不是爆发之年；预测变便宜不等于好决策；护城河在专有数据与主流程 | [50](./50-strategy/50-ai-industry-disruption-strategy.md) |
 | **优术** | 品牌走出国门：少打折扣、多造溢价；符号—叙事—价值三层译介 | [51](./50-strategy/51-brand-cultural-translation.md) |
 | **优术** | 制造业迁移改的是重心与环节，不是前任归零；无法被 Token 化的判断、创意与信任，才有剩余溢价 | [55](./50-strategy/55-global-manufacturing-migration-chronicle.md) / [52](./50-strategy/52-token-economics-treatise.md) |
 | **优术** | 实物向消费端、美元回流美国是近四十年分工主轴的教学像；升级是金字塔上跃迁，去美元缓慢、替代未成型 | [57](./50-strategy/57-dollar-system-division-of-labor-treatise.md) / [13](./10-chronicle/13-world-hegemony-transfer-chronicle.md) |
 | **优术** | 特许贸易公司可渐进吸收税收与武力；Diwani 后成本外化；内部难自刹，约束来自外部主权 | [58](./50-strategy/58-east-india-company-corporate-colonialism-treatise.md) |
-| **优术** | 英语介词先判关系再选词；空间→时间→抽象；勿用中文结果去套英文单词 | [91](./90-method/91-english-prepositions-relational-logic-treatise.md) |
+| **优术** | 英语介词先判关系再选词；空间→时间→抽象；勿用中文结果去套英文单词 | [61](./60-languages/61-english-prepositions-relational-logic-treatise.md) |
 
-运维侧可核对的价值，是压缩 MTTR 中可并行、可检索、可证据化的时间段，而不是承诺无人值守自愈——见 [42](./40-paradigm/42-agentic-sre-operations-playbook.md)、[44](./40-paradigm/44-agentic-ops-frontier-treatise.md)。编排平台是持续收敛的控制计算机；节点即路由器，或 eBPF 换数据面底座——见 [23](./20-architecture/23-kubernetes-control-plane-doctrine.md)、[24](./20-architecture/24-calico-l3-dataplane-treatise.md)、[24a](./20-architecture/24a-cilium-ebpf-dataplane-treatise.md)。单机一次 Load 的虚实翻译与 Cache 链路见 [26](./20-architecture/26-cpu-memory-access-treatise.md)；指令流水线、冒险与乱序见 [26a](./20-architecture/26a-cpu-instruction-pipeline-treatise.md)。资本配置可带走的是三问，选人三则合验于烂摊子——见 [53](./50-strategy/53-li-ka-shing-capital-allocation-treatise.md)、[54](./50-strategy/54-ning-gaoning-talent-selection-treatise.md)。特许公司如何渐进吸收主权职能见 [58](./50-strategy/58-east-india-company-corporate-colonialism-treatise.md)。品牌走出去，目标是少打折扣、多造溢价——见 [51](./50-strategy/51-brand-cultural-translation.md)。智能体编年见 [12](./10-chronicle/12-artificial-intelligence-chronicle.md)。AI 数学骨架（表示 / 计算 / 度量）见 [48](./40-paradigm/48-ai-mathematical-foundations-treatise.md)。拉丁字母象形字源与「一词一钩」见 [60](./60-culture/60-latin-alphabet-pictographic-fossils-treatise.md)。互联网编年见 [14](./10-chronicle/14-internet-history-chronicle.md)。浏览器代管与沙盒规矩见 [15](./10-chronicle/15-browser-custody-chronicle.md)。HTTP 从 0.9 到 QUIC 见 [16](./10-chronicle/16-http-protocol-chronicle.md)。MQTT over QUIC 与弱网传输层替换见 [27](./20-architecture/27-mqtt-over-quic-treatise.md)。微服务里 HTTP 与 RPC 慢在哪见 [28](./20-architecture/28-http-rpc-microservice-communication-treatise.md)。入口与网格数据面：HAProxy / Nginx / Envoy 对照见 [28a](./20-architecture/28a-haproxy-nginx-envoy-treatise.md)。Kafka 事件日志与解耦 / 削峰见 [29](./20-architecture/29-kafka-event-streaming-treatise.md)。WAL / MVCC 与 MySQL·PG·Oracle·Redis·etcd 对照见 [29a](./20-architecture/29a-data-store-wal-mvcc-treatise.md)。Brooks「无银弹」与 AI 偶然 / 本质之难见 [47](./40-paradigm/47-no-silver-bullet-ai-essential-difficulty-philosophy.md)。
+运维侧可核对的价值，是压缩 MTTR 中可并行、可检索、可证据化的时间段，而不是承诺无人值守自愈——见 [42](./40-paradigm/42-agentic-sre-operations-playbook.md)、[44](./40-paradigm/44-agentic-ops-frontier-treatise.md)。编排平台是持续收敛的控制计算机；节点即路由器，或 eBPF 换数据面底座——见 [23](./20-architecture/23-kubernetes-control-plane-doctrine.md)、[24](./20-architecture/24-calico-l3-dataplane-treatise.md)、[24a](./20-architecture/24a-cilium-ebpf-dataplane-treatise.md)。单机一次 Load 的虚实翻译与 Cache 链路见 [26](./20-architecture/26-cpu-memory-access-treatise.md)；指令流水线、冒险与乱序见 [26a](./20-architecture/26a-cpu-instruction-pipeline-treatise.md)。资本配置可带走的是三问，选人三则合验于烂摊子——见 [53](./50-strategy/53-li-ka-shing-capital-allocation-treatise.md)、[54](./50-strategy/54-ning-gaoning-talent-selection-treatise.md)。特许公司如何渐进吸收主权职能见 [58](./50-strategy/58-east-india-company-corporate-colonialism-treatise.md)。品牌走出去，目标是少打折扣、多造溢价——见 [51](./50-strategy/51-brand-cultural-translation.md)。智能体编年见 [12](./10-chronicle/12-artificial-intelligence-chronicle.md)。AI 数学骨架（表示 / 计算 / 度量）见 [48](./40-paradigm/48-ai-mathematical-foundations-treatise.md)。拉丁字母象形字源与「一词一钩」见 [60](./60-languages/60-latin-alphabet-pictographic-fossils-treatise.md)。英语介词关系逻辑见 [61](./60-languages/61-english-prepositions-relational-logic-treatise.md)。互联网编年见 [14](./10-chronicle/14-internet-history-chronicle.md)。浏览器代管与沙盒规矩见 [15](./10-chronicle/15-browser-custody-chronicle.md)。HTTP 从 0.9 到 QUIC 见 [16](./10-chronicle/16-http-protocol-chronicle.md)。MQTT over QUIC 与弱网传输层替换见 [27](./20-architecture/27-mqtt-over-quic-treatise.md)。微服务里 HTTP 与 RPC 慢在哪见 [28](./20-architecture/28-http-rpc-microservice-communication-treatise.md)。入口与网格数据面：HAProxy / Nginx / Envoy 对照见 [28a](./20-architecture/28a-haproxy-nginx-envoy-treatise.md)。Kafka 事件日志与解耦 / 削峰见 [29](./20-architecture/29-kafka-event-streaming-treatise.md)。WAL / MVCC 与 MySQL·PG·Oracle·Redis·etcd 对照见 [29a](./20-architecture/29a-data-store-wal-mvcc-treatise.md)。Brooks「无银弹」与 AI 偶然 / 本质之难见 [47](./40-paradigm/47-no-silver-bullet-ai-essential-difficulty-philosophy.md)。
 
 ### 6.2 态度
 
