@@ -99,7 +99,8 @@ knowledge_base/
 ├── 30-governance/      明道 · 治
 ├── 40-paradigm/        优术 · 智
 ├── 50-strategy/        优术 · 略
-└── 60-culture/         优术 · 文
+├── 60-culture/         优术 · 文
+└── 90-method/          优术 · 法
 ```
 
 | 区号 | 目录 | 境界 | 线索 | 所问 |
@@ -110,6 +111,7 @@ knowledge_base/
 | **40** | `40-paradigm/` | 优术 | 智 | 智能如何协作？复杂系统如何被分析？ |
 | **50** | `50-strategy/` | 优术 | 略 | 价值如何取胜？ |
 | **60** | `60-culture/` | 优术 | 文 | 符号、叙事与文化意义如何跨语境传递？ |
+| **90** | `90-method/` | 优术 | 法 | 元技能与学习方法如何立？ |
 
 此序即本末：
 
@@ -127,18 +129,18 @@ knowledge_base/
 |------|------|------|
 | **70–79** | 运营与质量 | — |
 | **80–89** | 安全与风险 | — |
-| **90–99** | 方法与元知识 | — |
 
-`60-culture` 已启用：字源 / 符号类入 60；品牌译介仍可暂留 `50-strategy`（如 [51](./50-strategy/51-brand-cultural-translation.md)），积累后再迁。
+`60-culture`、`90-method` 已启用。字源 / 符号类入 60；品牌译介仍可暂留 `50-strategy`（如 [51](./50-strategy/51-brand-cultural-translation.md)），积累后再迁。方法与元知识入 90（如 [91](./90-method/91-english-prepositions-relational-logic-treatise.md)）。
 
 同域内按认知依赖递增：先概念，后演进，再原则，再落地。域简介如下（与 §3.1 索引表一致；冲突以索引表为准）：
 
-- **`10`**：技术与秩序长河 + 读史方法。`10`–`12` 计算 / 信息 / 智能；`13` 霸权与工业革命（与 [55](./50-strategy/55-global-manufacturing-migration-chronicle.md) 互参）；`14`–`16` 互联网 → 浏览器 → HTTP/QUIC；`17` 语言模型；`18` 历史认识论（读编年的方法篇，不是又一段国别史）。  
-- **`20`**：系统如何立身，内分三簇（编号不重排，阅读可按簇跳）：**企业与服务** `20`–`21`、`25`、`28`–`29`（`28` 同步调用，`29` 异步事件日志）；**分布式平台** `22`–`24`；**机器与传输** `26`–`27`（`27` 与史域 [16](./10-chronicle/16-http-protocol-chronicle.md) 同谈 QUIC，一史一用）。  
-- **`30`**：`30` IT 治理（COBIT）；`31` 平台质量实证。域薄，空号留给后续控制 / 审计专题。  
+- **`10`**：技术与秩序长河 + 读史方法。`10`–`12` 计算 / 信息 / 智能；`13` 霸权与工业革命（与 [55](./50-strategy/55-global-manufacturing-migration-chronicle.md) 互参）；`14`–`16` 互联网 → 浏览器 → HTTP/QUIC；`16a` TCP/IP 栈专论、`16b` 消息分帧 / 粘包半包（接 14/16）；`17` 语言模型；`18` 历史认识论（读编年的方法篇，不是又一段国别史）。  
+- **`20`**：系统如何立身，内分三簇（编号不重排，阅读可按簇跳）：**企业与服务** `20`–`21`、`25`、`28`–`29`（`21a` IDP 概念，`21b` 规划与架构重构；`28` 同步调用，`29` 异步事件日志）；**分布式平台** `22`–`24`；**机器与传输** `26`–`27`（`27` 与史域 [16](./10-chronicle/16-http-protocol-chronicle.md) 同谈 QUIC，一史一用）。  
+- **`30`**：`30` IT 治理（COBIT）；`31` 平台质量实证；`32` 项目管理 / PMBOK 价值交付。域薄，空号留给后续控制 / 审计专题。  
 - **`40`**：智能协作与横切镜片。`40`–`42` 工具哲学 → 组织范式 → 运维落地；`44`–`45` 产业前沿与多 Agent 协作；`43` / `46` 为熵与系统思维（横切）；`47` 以 Brooks「无银弹」重读 AI 提效（偶然 / 本质）；`48` 为 AI 数学骨架（表示 / 计算 / 度量）。  
 - **`50`**：同一问的多个切面，不是上下卷。公开索引：`50` 局、`51` 译、`52` 币、`53` 配、`54` 人、`55` 迁、`57` 环、`58` 特许公司（东印度）。口诀 **局、迁、译、币、配、人** 仍只记前六切面的检索习惯，不是文件顺序；`57`/`58` 另记。**`56`、`59` 有本地稿但不入库、不进公开索引**（`.gitignore`），公开地图留空该号，勿占用。  
-- **`60`**：文化符号与跨语境意义。`60` 拉丁字母象形字源与一词一钩；品牌译介暂见 [51](./50-strategy/51-brand-cultural-translation.md)。
+- **`60`**：文化符号与跨语境意义。`60` 拉丁字母象形字源与一词一钩；品牌译介暂见 [51](./50-strategy/51-brand-cultural-translation.md)。  
+- **`90`**：方法与元知识。`91` 英语介词：关系逻辑优于中文对译；空号留给后续语言 / 学习方法专论。
 
 ---
 
@@ -159,6 +161,8 @@ knowledge_base/
 | 14 | [Internet History Chronicle](./10-chronicle/14-internet-history-chronicle.md) | 谁定义协议，谁就定义架构；谁卡入口，谁就收流量；2026 是智能体入口的交叠点；完整任务才是分水岭 | ARPANET、TCP/IP、搜索、微信、智能体、曾鸣、比雅虎更早、60 分奇点 |
 | 15 | [Browser Custody Chronicle](./10-chronicle/15-browser-custody-chronicle.md) | 浏览器代管陌生人的程序；扩大代管范围，被迫补规矩；产品是「可点陌生链接」 | 浏览器、同源策略、沙盒、JavaScript、Flash、权限、Chromium、引擎集中、Electron、Manifest V3 |
 | 16 | [HTTP Protocol Chronicle](./10-chronicle/16-http-protocol-chronicle.md) | HTTP 语义连续，承载与并发代际替换；队头阻塞换层不消失 | HTTP、HTTP/2、HTTP/3、QUIC、队头阻塞、TLS、HTTPS |
+| 16a | [TCP/IP Illustrated Treatise](./10-chronicle/16a-tcp-ip-illustrated-treatise.md) | 四层封装；IP 尽力而为；跨网 LPM/IGP/BGP；TCP 与 socket/NAPI | TCP/IP、IP、ICMP、UDP、TCP、MTU、CIDR、BGP、OSPF、socket、NAPI、CUBIC、BBR |
+| 16b | [TCP Message Framing Treatise](./10-chronicle/16b-tcp-message-framing-treatise.md) | 应用要消息、TCP 给字节流；粘包/半包同源；定长·分隔符·长度字段分帧 | message framing、粘包、半包、长度前缀、Netty、Nagle |
 | 17 | [Large Language Model Chronicle](./10-chronicle/17-large-language-model-chronicle.md) | 语言建模从循环网络走到 Transformer；预训练、规模与对齐把续写变成产品 | LLM、Transformer、注意力、GPT、BERT、缩放律、RAG、ChatGPT、Decoder-Only |
 | 18 | [Historiography Reconstruction Treatise](./10-chronicle/18-historiography-reconstruction-treatise.md) | 历史不是过去本身；史料·解释·限制下的有边界重建；选择与记忆改写问题 | 历史认识论、史料、解释、丝绸之路、工业革命、海地革命、记忆、纽伦堡 |
 
@@ -167,15 +171,21 @@ knowledge_base/
 | 编号 | 文稿 | 核心命题 | 触发器（何时读） |
 |------|------|----------|------------------|
 | 20 | [Enterprise Architecture Treatise](./20-architecture/20-enterprise-architecture-treatise.md) | 战略译成可执行安排；教学四大域、实践六层；实践不是照搬某一框架 | EA、四大域、六层域、CSVLOD |
-| 21 | [Service Architecture Evolution](./20-architecture/21-service-architecture-evolution.md) | 复杂度不会消失，只会代际转移 | 单体→微服务→无服务 |
+| 21 | [Service Architecture Evolution](./20-architecture/21-service-architecture-evolution.md) | 复杂度转移；Newman最后手段+Team Topologies；选型×组织；展望对齐CNCF Survey/Ambient/cell | 五域→代际→决策→下一波 |
+| 21a | [Platform Engineering · IDP Treatise](./20-architecture/21a-platform-engineering-idp-treatise.md) | 21§8.1专论：TVP+CNCF成熟度；强制控制非强制采用；五平面；黄金路径+护栏 | 平台工程、IDP、TVP、CNCF成熟度、黄金路径、Team Topologies |
+| 21b | [Platform Engineering · Planning & Re-architecture](./20-architecture/21b-platform-engineering-planning-rearchitecture-treatise.md) | 长期规划+KTLO/强制任务/系统改进；成果与挑战；架构重构优于2.0；安全韧性 | 平台规划、KTLO、架构重构、第二系统效应、FinOps、铺就的路径 |
 | 22 | [Distributed Consistency Treatise](./20-architecture/22-distributed-consistency-treatise.md) | 跨节点之后，强一致与持续可用如何取舍 | CAP、共识、一致性 |
-| 23 | [Kubernetes Control-Plane Doctrine](./20-architecture/23-kubernetes-control-plane-doctrine.md) | 编排平台是持续收敛的分布式控制计算机 | K8s 控制面、声明式收敛 |
+| 23 | [Kubernetes Control-Plane Doctrine](./20-architecture/23-kubernetes-control-plane-doctrine.md) | 声明式协调 + Label 契约 + 网络合同 / CIDR + 同一循环 | K8s 控制面、CNI、Pod CIDR、Service CIDR、Label |
 | 24 | [Calico L3 Dataplane Treatise](./20-architecture/24-calico-l3-dataplane-treatise.md) | 节点即路由器：控制面写表、内核转发；Service 虚地址经 DNAT / conntrack 到达 Endpoint | Calico、Pod 网络、Service |
+| 24a | [Cilium eBPF Dataplane Treatise](./20-architecture/24a-cilium-ebpf-dataplane-treatise.md) | eBPF 换底座：身份策略、替代 kube-proxy、Hubble；iptables 规模痛在结构 | Cilium、eBPF、kube-proxy replacement、Hubble、Gateway API |
 | 25 | [Architecture Thinking (CTO) Treatise](./20-architecture/25-architecture-thinking-cto-treatise.md) | 架构师靠决策生存；价值是第一性；五级跳是跨维不是把写代码卷满 | 架构思维、郭东白、价值思维、从程序员到 CTO |
 | 26 | [CPU Memory Access Treatise](./20-architecture/26-cpu-memory-access-treatise.md) | 语句→指令→数据通路；一次 Load：VA→TLB/页表→PA→Cache（局部性/AMAT）→DRAM；慢常在链路 | 虚拟地址、MMU、TLB、页表、Cache、SRAM/DRAM、局部性、AMAT、流水线 |
+| 26a | [CPU Instruction Pipeline Treatise](./20-architecture/26a-cpu-instruction-pipeline-treatise.md) | 流水线抬吞吐非缩单指令延迟；冒险→转发/预测；乱序执行、按序退休、超标量 | 流水线、吞吐/延迟、冒险、转发、分支预测、推测执行、乱序、退休、超标量、ILP |
 | 27 | [MQTT over QUIC Treatise](./20-architecture/27-mqtt-over-quic-treatise.md) | MQTT 语义不变，传输换 QUIC；压失联窗口与重连风暴；单 Stream 主流；RFC/草案/产品能力须分开读 | MQTT、QUIC、连接迁移、队头阻塞、0-RTT、弱网、车联网 |
 | 28 | [Microservice Communication Treatise](./20-architecture/28-http-rpc-microservice-communication-treatise.md) | 比的是组合不是四字对立；慢常在 JSON/头/连接模型；gRPC 也是 HTTP/2；通信占比低则不必换栈 | HTTP、RPC、gRPC、REST、JSON、Protobuf、Dubbo、OpenFeign |
+| 28a | [HAProxy · Nginx · Envoy Treatise](./20-architecture/28a-haproxy-nginx-envoy-treatise.md) | 代理 L4–L7；VIP 入口 L2–L3；五种机制（ADC/VRRP/K8s LB/ECMP/云）；与 28 同属流量路径 | HAProxy、Nginx、Envoy、L4、L7、VIP、VRRP、MetalLB、ECMP、ADC |
 | 29 | [Kafka Event Streaming Treatise](./20-architecture/29-kafka-event-streaming-treatise.md) | 分布式事件日志：解耦、削峰、多订阅管道；分区内有序；不是数据库/同步 RPC | Kafka、Topic、Partition、Offset、Consumer Group、削峰、至少一次 |
+| 29a | [Storage Contracts: WAL · MVCC · Consensus Log](./20-architecture/29a-data-store-wal-mvcc-treatise.md) | 耐久·可见·集群保证；RDBMS/Redis/etcd/ES 与 WAL/MVCC/Raft 分叉 | WAL、MVCC、etcd、Elasticsearch、translog、Raft |
 
 #### 30 · 明道 · 治
 
@@ -183,6 +193,7 @@ knowledge_base/
 |------|------|----------|------------------|
 | 30 | [COBIT IT Governance Framework](./30-governance/30-cobit-it-governance-framework.md) | 技术是否创造可验证的经营结果 | COBIT、IT 治理 |
 | 31 | [Platform Service Quality Case Study](./30-governance/31-platform-service-quality-case-study.md) | 平台质量如何被定义、证明并改成经营结果 | 平台质量、SERVQUAL |
+| 32 | [Project Management · PMBOK Value Delivery](./30-governance/32-project-management-pmbok-value-delivery-treatise.md) | 第6–8版骨架+第8版40过程全表；PMP ECO与PMBOK两套坐标系；成功=价值+执行 | PMBOK、PMP、ECO、价值交付、绩效域、关注领域、ITTO、混合方法 |
 
 #### 40 · 优术 · 智
 
@@ -217,6 +228,12 @@ knowledge_base/
 |------|------|----------|------------------|
 | 60 | [Latin Alphabet Pictographic Fossils](./60-culture/60-latin-alphabet-pictographic-fossils-treatise.md) | 拉丁字母是腓尼基象形的化石；四棒接力；一字钩住一画，钩住词根与地中海前史 | 字母字源、腓尼基、Aleph、象形、一词一钩、拉丁字母 |
 
+#### 90 · 优术 · 法
+
+| 编号 | 文稿 | 核心命题 | 触发器（何时读） |
+|------|------|----------|------------------|
+| 91 | [English Prepositions · How to Use](./90-method/91-english-prepositions-relational-logic-treatise.md) | 卫星框架思维+空间画面；in/on/at、to/for、across/through 等可跟练；对齐 Cambridge/BC/Oxford | 介词、小品词、Talmy、in/on/at、英语思维 |
+
 ### 3.2 概念反查
 
 按概念找编号（姊妹篇用「/」）：扫表 → 开对应文的「直接答案 / 摘要」→ 感兴趣再沿目录深入。
@@ -230,22 +247,34 @@ knowledge_base/
 | 互联网史、ARPANET、TCP/IP、浏览器、门户、搜索、微信、推荐算法、ChatGPT、智能体、曾鸣、比雅虎更早、60 分奇点、支付宝 | 14 |
 | 浏览器史、代管、同源策略、沙盒、CORS、CSP、JavaScript、Flash、权限提示、Chromium、Blink、引擎集中、Electron、WebView、Manifest V3 | 15 |
 | HTTP、HTTP/1.1、HTTP/2、HTTP/3、QUIC、SPDY、队头阻塞、TLS、HTTPS、ALPN、Alt-Svc、HPACK、多路复用 | 16 |
+| TCP/IP、四层模型、IP、ICMP、UDP、TCP、MTU、路径 MTU、分片、子网、CIDR、最长前缀匹配、IGP、OSPF、BGP、自治系统、Ping、Traceroute、滑动窗口、慢启动、socket、listen、accept、NAPI、CUBIC、BBR | 16a |
+| message framing、粘包、半包、拆包、长度前缀、定长、分隔符、Netty、Nagle、TCP_NODELAY、PSH | 16b |
 | 大语言模型、LLM、Transformer、注意力、QKV、GPT、BERT、T5、缩放律、RAG、ChatGPT、Decoder-Only、幻觉、对齐 | 17 |
 | 历史是什么、史料、解释、限制、有边界的重建、丝绸之路、海地革命、记忆与历史、纽伦堡、工厂法 | 18 |
 | 企业架构、TOGAF、四大域、**六层域**、CSVLOD、科图采夫 | 20 |
-| 服务架构代际、复杂度转移 | 21 |
+| 服务架构代际、复杂度转移、微服务最后手段、Team Topologies、选型决策、平台工程、Ambient Mesh、cell-based、Database per Service、Saga、CQRS | 21 |
+| 平台工程、IDP、TVP、CNCF成熟度、黄金路径、自服务与护栏、平台即产品、五平面、认知负荷下移 | 21a |
+| 平台规划、KTLO、强制任务、系统改进、成果与挑战、架构重构、第二系统效应、FinOps、迁移成本 | 21b |
+| 服务代际 ↔ 平台工程 / IDP / 规划重构 | 21 / 21a / 21b |
 | 服务代际 ↔ 服务间通信选型 | 21 / 28 |
+| HAProxy、Nginx、Envoy、VIP、VRRP、ECMP、anycast、Keepalived、MetalLB、kube-vip、PureLB、F5、Kemp、Citrix、ADC、云 LB | 28a |
+| 服务间通信 ↔ 入口代理 / VIP | 28 / 28a |
 | CAP、共识、强一致 vs 可用 | 22 |
-| Kubernetes 控制面、声明式、调谐 | 23 |
+| Kubernetes 控制面、声明式、调谐、Label / Annotation、分组契约 | 23 |
 | Calico、L3、Service/DNAT | 24 |
 | 架构思维、价值思维、实证思维、从程序员到 CTO、生存法则 | 25 |
 | 虚拟地址、MMU、TLB、页表、Page Fault、Cache、SRAM、DRAM、局部性、AMAT、Cache Line、L1D、Working Set、数据通路、流水线、tag/set/offset | 26 |
+| 指令流水线、吞吐 vs 延迟、冒险、转发、分支预测、推测执行、乱序执行、退休、超标量、ILP | 26a |
 | MQTT、MQTT over QUIC、Connection ID、连接迁移、0-RTT、Stream、Keep Alive、弱网、车联网、重连风暴 | 27 |
 | HTTP vs RPC、gRPC、REST、JSON、Protobuf、Dubbo、Triple、OpenFeign、微服务通信、序列化 | 28 |
 | Kafka、事件流、提交日志、Topic、Partition、Offset、Consumer Group、削峰、异步解耦、至少一次 | 29 |
 | 同步 RPC ↔ 异步事件日志 | 28 / 29 |
+| STEAL、NO-FORCE、WAL、ARIES、MVCC、translog、refresh、flush、Elasticsearch、revision、Raft、etcd | 29a |
+| 恢复理论 ↔ 共识提交 ↔ 事件日志产品 | 29a / 22 / 29 |
 | COBIT、治理 vs 管理 | 30 |
 | 平台服务质量、期望—感知差距 | 31 |
+| 铁三角、三基准、五大过程组、十大知识领域、PMBOK、PMP、ECO、价值交付、绩效域、关注领域、ITTO、混合方法 | 32 |
+| IT 治理 ↔ 平台质量 ↔ 项目价值交付 | 30 / 31 / 32 |
 | Unix 哲学、无状态 Agent、可组合 | 40 |
 | AI 工程组织、5+2、提效承接 | 41 |
 | Agentic SRE、MTTR、运维手册 | 42 |
@@ -259,6 +288,7 @@ knowledge_base/
 | AI 提效 ↔ 偶然/本质 ↔ 组织承接 | 47 / 41 |
 | AI 数学骨架 ↔ 编年机制 ↔ 无银弹 | 48 / 12 / 47 |
 | AI 产业冲击、护城河、**死亡之谷**、2026 交叠点、智能体入口 | 50 |
+| 英语介词、关系逻辑、trajector/landmark、in/on/at/for、like/as、中英思维差异 | 91 |
 | 品牌、文化译介、文化折扣 / 溢价、符号—叙事—价值 | 51 |
 | Token、智能经济计量 | 52 |
 | 资本配置、周期、特许权 | 53 |
@@ -294,23 +324,26 @@ knowledge_base/
 2. **14** 互联网如何成为网络之网络（协议、入口、收束与外溢）  
 3. **15** 浏览器如何代管陌生人的程序（同源、沙盒、权限）  
 4. **16** HTTP 如何从 0.9 走到 QUIC（队头阻塞换层）；物联网侧接同一传输见 **27**  
-5. **11** 信息如何被度量  
-6. **12** 人工智能如何走到大模型  
-7. **17** 语言侧如何从循环网络走到 Transformer  
-8. **13** 五百年霸权转移与四次工业革命（取势）  
-9. **20** 战略如何翻译为可执行安排  
-10. **21** 架构代际迁移  
-11. **28** 服务间通信：HTTP 与 RPC 慢在哪（接 21 的选型自由）  
-12. **29** 异步事件日志：Kafka 解耦、削峰与多订阅（接 28）  
-13. **25** 架构师如何决策：价值、六条法则与五级跳  
-14. **43** 熵与复杂度如何转移（一般原理）  
-15. **46** 系统思维：要素、连接、目标与反馈  
-16. **22** 跨节点一致性取舍  
-17. **23** 编排控制面原则  
-18. **24** 数据面如何写表转发  
-19. **26** 一次 Load 如何从虚地址走到 DRAM  
-20. **27** MQTT 如何接到 QUIC（弱网传输；史见 16）  
-21. **40** 回到无状态与可组合  
+5. **16a** TCP/IP 栈如何分工：IP 尽力而为、TCP 端到端可靠（接 14/16）；**16b** 消息分帧（粘包 / 半包）
+6. **11** 信息如何被度量  
+7. **12** 人工智能如何走到大模型  
+8. **17** 语言侧如何从循环网络走到 Transformer  
+9. **13** 五百年霸权转移与四次工业革命（取势）  
+10. **20** 战略如何翻译为可执行安排  
+11. **21** 架构代际迁移；**21a** 平台工程与 IDP；**21b** 规划交付与架构重构  
+12. **28** 服务间通信：HTTP 与 RPC 慢在哪（接 21 的选型自由）；**28a** 代理与 VIP 入口  
+13. **29** 异步事件日志：Kafka 解耦、削峰与多订阅（接 28）  
+14. **25** 架构师如何决策：价值、六条法则与五级跳  
+15. **43** 熵与复杂度如何转移（一般原理）  
+16. **46** 系统思维：要素、连接、目标与反馈  
+17. **22** 跨节点一致性取舍  
+18. **23** 编排控制面：声明式协调、分组契约与控制循环  
+19. **24** 数据面如何写表转发（Calico）  
+20. **24a** eBPF 换底座（Cilium）  
+21. **26** 一次 Load 如何从虚地址走到 DRAM  
+22. **26a** 指令如何叠进流水线：吞吐、冒险、乱序与按序退休（接 26）  
+23. **27** MQTT 如何接到 QUIC（弱网传输；史见 16）  
+24. **40** 回到无状态与可组合  
 
 #### IT 治理 / CIO / 审计
 
@@ -319,7 +352,8 @@ knowledge_base/
 1. **20** 战略如何翻译为安排（四大域 / 六层）  
 2. **30** COBIT 如何落地  
 3. **31** 平台质量如何度量与改进  
-4. **50** AI 对治理与竞争的冲击（交叠点、死亡之谷）  
+4. **32** 项目如何从过程共同语言走向价值交付（PMBOK 6→8）  
+5. **50** AI 对治理与竞争的冲击（交叠点、死亡之谷）  
 
 #### AI 工程负责人 / 研发管理者
 
@@ -464,16 +498,25 @@ AI 如何改变工程组织、如何承接被放大的速度。
 | **取势** | 互联网的权力在协议与入口；捆绑 + 免费反复上演；收束与外溢互为下一阶段；2026 缺的是智能体的浏览器 | [14](./10-chronicle/14-internet-history-chronicle.md) |
 | **取势** | 浏览器代管陌生人的程序；产品是「可点陌生链接」，不是速度；规矩多半先出事再补 | [15](./10-chronicle/15-browser-custody-chronicle.md) |
 | **取势** | HTTP 语义连续，换的是承载与并发；队头阻塞换层不消失；HTTP/3 定稿于 2022 | [16](./10-chronicle/16-http-protocol-chronicle.md) |
+| **取势** | TCP/IP 四层封装；IP 尽力而为；跨网 LPM 与 IGP/BGP；TCP 窗口与拥塞 | [16a](./10-chronicle/16a-tcp-ip-illustrated-treatise.md) |
+| **取势** | 应用要消息、TCP 给字节流；粘包/半包同源；对策是 message framing | [16b](./10-chronicle/16b-tcp-message-framing-treatise.md) |
 | **取势** | 大语言模型的核心是条件续写；Transformer 之后是预训练、规模、对齐与产品破圈 | [17](./10-chronicle/17-large-language-model-chronicle.md) |
 | **取势** | 历史不是过去本身；史料·解释·限制下的有边界重建；选择与记忆改写问题 | [18](./10-chronicle/18-historiography-reconstruction-treatise.md) |
 | **明道** | 企业架构把战略译成可执行安排并持续约束该建什么；教学用四大域，实践常见六层；不是照搬某一框架 | [20](./20-architecture/20-enterprise-architecture-treatise.md) |
 | **明道** | 写代码是架构师的必要能力，不是 CTO 的充分条件；价值思维是第一性 | [25](./20-architecture/25-architecture-thinking-cto-treatise.md) |
 | **明道** | 一次 Load：虚地址经 TLB/页表到物理地址，再经 Cache（局部性 / AMAT）才可能到 DRAM；慢常在链路 | [26](./20-architecture/26-cpu-memory-access-treatise.md) |
+| **明道** | 流水线抬吞吐而非把单指令延迟÷N；冒险→转发/预测；乱序执行、按序退休、超标量 | [26a](./20-architecture/26a-cpu-instruction-pipeline-treatise.md) |
 | **明道** | MQTT 语义可不变；弱网下换的是传输——QUIC 压失联窗口与重连风暴，单 Stream 尚未等于业务无阻塞 | [27](./20-architecture/27-mqtt-over-quic-treatise.md) |
 | **明道** | 「HTTP vs RPC」比的是组合；慢常在序列化与连接模型；gRPC 也是 HTTP/2；多数业务通信不是瓶颈 | [28](./20-architecture/28-http-rpc-microservice-communication-treatise.md) |
 | **明道** | Kafka 是可回放的分布式事件日志：解耦、削峰、多订阅；不是数据库，也不是同步 RPC | [29](./20-architecture/29-kafka-event-streaming-treatise.md) |
+| **明道** | WAL/MVCC 是合同；etcd 逐写 Raft，ES 用 translog+refresh，共识只钉 cluster state | [29a](./20-architecture/29a-data-store-wal-mvcc-treatise.md) |
+| **明道** | Calico：节点即路由器；Cilium：eBPF 换底座，身份策略与替代 kube-proxy | [24](./20-architecture/24-calico-l3-dataplane-treatise.md) / [24a](./20-architecture/24a-cilium-ebpf-dataplane-treatise.md) |
 | **明道** | 复杂度不会消失，只会转移；跨节点之后，强一致与持续可用必须取舍 | [21](./20-architecture/21-service-architecture-evolution.md) / [22](./20-architecture/22-distributed-consistency-treatise.md) |
+| **明道** | 平台工程=TVP+IDP 产品化；强制控制非强制采用；CNCF 五维成熟度；K8s 是地基 | [21a](./20-architecture/21a-platform-engineering-idp-treatise.md) |
+| **明道** | 平台长期交付靠提案与自下而上路线图；演进优先架构重构而非绿地 2.0 | [21b](./20-architecture/21b-platform-engineering-planning-rearchitecture-treatise.md) |
+| **明道** | 代理在 L4–L7，VIP 入口在 L2–L3；分叉在共享域；五种入口机制与代理正交 | [28a](./20-architecture/28a-haproxy-nginx-envoy-treatise.md) |
 | **明道** | 治理与管理必须分离；平台质量是期望与感知的差距 | [30](./30-governance/30-cobit-it-governance-framework.md) / [31](./30-governance/31-platform-service-quality-case-study.md) |
+| **明道** | 项目管理主线从「按过程做完」转向「交付可感知价值」；第8版是原则精炼+过程回嵌，不是退回第6版 | [32](./30-governance/32-project-management-pmbok-value-delivery-treatise.md) |
 | **优术** | 遗忘有时强于记忆；个人写出代码变快之后，组织交付未必变快 | [40](./40-paradigm/40-unix-agent-stateless-philosophy.md) / [41](./40-paradigm/41-ai-engineering-paradigm.md) |
 | **优术** | AI 主清偶然之难；本质之难仍在；难的是精确决定要构建什么；局部十倍不是银弹 | [47](./40-paradigm/47-no-silver-bullet-ai-essential-difficulty-philosophy.md) |
 | **优术** | 智能落地是表示、计算、度量；线代 / 微积分 / 概率 / 优化是支柱，不是调参附属 | [48](./40-paradigm/48-ai-mathematical-foundations-treatise.md) |
@@ -484,8 +527,9 @@ AI 如何改变工程组织、如何承接被放大的速度。
 | **优术** | 制造业迁移改的是重心与环节，不是前任归零；无法被 Token 化的判断、创意与信任，才有剩余溢价 | [55](./50-strategy/55-global-manufacturing-migration-chronicle.md) / [52](./50-strategy/52-token-economics-treatise.md) |
 | **优术** | 实物向消费端、美元回流美国是近四十年分工主轴的教学像；升级是金字塔上跃迁，去美元缓慢、替代未成型 | [57](./50-strategy/57-dollar-system-division-of-labor-treatise.md) / [13](./10-chronicle/13-world-hegemony-transfer-chronicle.md) |
 | **优术** | 特许贸易公司可渐进吸收税收与武力；Diwani 后成本外化；内部难自刹，约束来自外部主权 | [58](./50-strategy/58-east-india-company-corporate-colonialism-treatise.md) |
+| **优术** | 英语介词先判关系再选词；空间→时间→抽象；勿用中文结果去套英文单词 | [91](./90-method/91-english-prepositions-relational-logic-treatise.md) |
 
-运维侧可核对的价值，是压缩 MTTR 中可并行、可检索、可证据化的时间段，而不是承诺无人值守自愈——见 [42](./40-paradigm/42-agentic-sre-operations-playbook.md)、[44](./40-paradigm/44-agentic-ops-frontier-treatise.md)。编排平台是持续收敛的控制计算机，节点即路由器——见 [23](./20-architecture/23-kubernetes-control-plane-doctrine.md)、[24](./20-architecture/24-calico-l3-dataplane-treatise.md)。单机一次 Load 的虚实翻译与 Cache 链路见 [26](./20-architecture/26-cpu-memory-access-treatise.md)。资本配置可带走的是三问，选人三则合验于烂摊子——见 [53](./50-strategy/53-li-ka-shing-capital-allocation-treatise.md)、[54](./50-strategy/54-ning-gaoning-talent-selection-treatise.md)。特许公司如何渐进吸收主权职能见 [58](./50-strategy/58-east-india-company-corporate-colonialism-treatise.md)。品牌走出去，目标是少打折扣、多造溢价——见 [51](./50-strategy/51-brand-cultural-translation.md)。智能体编年见 [12](./10-chronicle/12-artificial-intelligence-chronicle.md)。AI 数学骨架（表示 / 计算 / 度量）见 [48](./40-paradigm/48-ai-mathematical-foundations-treatise.md)。拉丁字母象形字源与「一词一钩」见 [60](./60-culture/60-latin-alphabet-pictographic-fossils-treatise.md)。互联网编年见 [14](./10-chronicle/14-internet-history-chronicle.md)。浏览器代管与沙盒规矩见 [15](./10-chronicle/15-browser-custody-chronicle.md)。HTTP 从 0.9 到 QUIC 见 [16](./10-chronicle/16-http-protocol-chronicle.md)。MQTT over QUIC 与弱网传输层替换见 [27](./20-architecture/27-mqtt-over-quic-treatise.md)。微服务里 HTTP 与 RPC 慢在哪见 [28](./20-architecture/28-http-rpc-microservice-communication-treatise.md)。Kafka 事件日志与解耦 / 削峰见 [29](./20-architecture/29-kafka-event-streaming-treatise.md)。Brooks「无银弹」与 AI 偶然 / 本质之难见 [47](./40-paradigm/47-no-silver-bullet-ai-essential-difficulty-philosophy.md)。
+运维侧可核对的价值，是压缩 MTTR 中可并行、可检索、可证据化的时间段，而不是承诺无人值守自愈——见 [42](./40-paradigm/42-agentic-sre-operations-playbook.md)、[44](./40-paradigm/44-agentic-ops-frontier-treatise.md)。编排平台是持续收敛的控制计算机；节点即路由器，或 eBPF 换数据面底座——见 [23](./20-architecture/23-kubernetes-control-plane-doctrine.md)、[24](./20-architecture/24-calico-l3-dataplane-treatise.md)、[24a](./20-architecture/24a-cilium-ebpf-dataplane-treatise.md)。单机一次 Load 的虚实翻译与 Cache 链路见 [26](./20-architecture/26-cpu-memory-access-treatise.md)；指令流水线、冒险与乱序见 [26a](./20-architecture/26a-cpu-instruction-pipeline-treatise.md)。资本配置可带走的是三问，选人三则合验于烂摊子——见 [53](./50-strategy/53-li-ka-shing-capital-allocation-treatise.md)、[54](./50-strategy/54-ning-gaoning-talent-selection-treatise.md)。特许公司如何渐进吸收主权职能见 [58](./50-strategy/58-east-india-company-corporate-colonialism-treatise.md)。品牌走出去，目标是少打折扣、多造溢价——见 [51](./50-strategy/51-brand-cultural-translation.md)。智能体编年见 [12](./10-chronicle/12-artificial-intelligence-chronicle.md)。AI 数学骨架（表示 / 计算 / 度量）见 [48](./40-paradigm/48-ai-mathematical-foundations-treatise.md)。拉丁字母象形字源与「一词一钩」见 [60](./60-culture/60-latin-alphabet-pictographic-fossils-treatise.md)。互联网编年见 [14](./10-chronicle/14-internet-history-chronicle.md)。浏览器代管与沙盒规矩见 [15](./10-chronicle/15-browser-custody-chronicle.md)。HTTP 从 0.9 到 QUIC 见 [16](./10-chronicle/16-http-protocol-chronicle.md)。MQTT over QUIC 与弱网传输层替换见 [27](./20-architecture/27-mqtt-over-quic-treatise.md)。微服务里 HTTP 与 RPC 慢在哪见 [28](./20-architecture/28-http-rpc-microservice-communication-treatise.md)。入口与网格数据面：HAProxy / Nginx / Envoy 对照见 [28a](./20-architecture/28a-haproxy-nginx-envoy-treatise.md)。Kafka 事件日志与解耦 / 削峰见 [29](./20-architecture/29-kafka-event-streaming-treatise.md)。WAL / MVCC 与 MySQL·PG·Oracle·Redis·etcd 对照见 [29a](./20-architecture/29a-data-store-wal-mvcc-treatise.md)。Brooks「无银弹」与 AI 偶然 / 本质之难见 [47](./40-paradigm/47-no-silver-bullet-ai-essential-difficulty-philosophy.md)。
 
 ### 6.2 态度
 

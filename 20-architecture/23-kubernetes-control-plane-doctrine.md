@@ -1,20 +1,20 @@
-# Kubernetes 控制面原则：声明式 API、控制循环与分层自愈
+# Kubernetes 控制面原则：声明式协调、分组契约与控制循环
 
 > Kubernetes 之名源于希腊语，意为「舵手 / 飞行员」。Google 于 2014 年开源该项目，将十余年 Borg / Omega 生产经验凝练为可对外使用的容器编排平台。社区简称 **K8s**；七边形 logo 致敬内部代号 Project Seven of Nine。[1][6][27]
 
 先记住总纲：
 
 > **Kubernetes 不是一次性编排脚本，而是一台「分布式控制计算机」：**  
-> 以 etcd 为真相源，以声明式 API 为协调语言，以可失败的控制循环持续逼近期望态；控制面短暂失联时，数据面尽量按上次指令继续服务。  
-> 调度、自愈、服务发现、滚动发布，并不是四套魔法——**驱动这一切的，是同一个调谐循环。**[1][11][12][18]
+> 以 etcd 为真相源，以声明式 API 为协调语言，以 Label / Selector 做查询式分组，以可失败的控制循环持续逼近期望态；控制面短暂失联时，数据面尽量按上次指令继续服务。  
+> 调度、自愈、服务发现、滚动发布，并不是四套魔法——**驱动这一切的，是同一个调谐循环。**[1][11][12][18][46]
 
-全文可与本库 [《服务架构演进》](./21-service-architecture-evolution.md)（复杂度如何转移）、[《分布式一致性》](./22-distributed-consistency-treatise.md)（CAP / Raft）、[《Calico 三层数据面》](./24-calico-l3-dataplane-treatise.md)（网络控制面如何写表；kubelet 经 CNI 调用插件）对照阅读。更长的容器与云原生时间线见 [《计算与云编年》](../10-chronicle/10-computing-cloud-chronicle.md) §8。关键史实与论断尽量对齐一手文献，文末附参考文献。
+全文可与本库 [《服务架构演进》](./21-service-architecture-evolution.md)（复杂度如何转移）、[《分布式一致性》](./22-distributed-consistency-treatise.md)（CAP / Raft）、[《数据存储：WAL · MVCC》](./29a-data-store-wal-mvcc-treatise.md)（etcd 引擎与 RDBMS/Redis 对照）、[《Calico 三层数据面》](./24-calico-l3-dataplane-treatise.md) / [《Cilium》](./24a-cilium-ebpf-dataplane-treatise.md)（CNI 如何兑现网络合同）、[《TCP/IP 协议栈》](../10-chronicle/16a-tcp-ip-illustrated-treatise.md)（跨网转发与地址空间）对照阅读。更长的容器与云原生时间线见 [《计算与云编年》](../10-chronicle/10-computing-cloud-chronicle.md) §8。关键史实与论断尽量对齐一手文献，文末附参考文献。
 
 ## 摘要
 
-Kubernetes 应被理解为持续收敛的分布式控制计算机，而不是一次性编排脚本。etcd 为真相源，声明式 API 为协调语言；每个控制器只问「世界应该什么样 / 现在实际上什么样」，不一致就走一步，然后永远再问一遍。调度、自愈、服务发现与滚动发布，都是这同一个调谐循环作用在不同对象上。控制面可以短暂失败，数据面按上次指令尽量保持静态稳定。全文分三篇：上篇划定问题域与 Borg → Omega 谱系；中篇收束控制模型（一份真相、同一循环、静态稳定、平台的平台）；下篇落到分层高可用、控制面入口、CRD / Operator 与能力边界。可与本库 21、22、24 对照：编排原则、一致性取舍与网络写表是同一台控制计算机的不同平面。
+Kubernetes 应被理解为持续收敛的分布式控制计算机，而不是一次性编排脚本。etcd 充当真相源，声明式 API 充当协调语言；Label / Selector 则是松耦合的核心分组原语——先问「需要被 Selector 选中吗」以区分 Label 与 Annotation，再承认**一旦被读取即成公共契约**，因而只宜承载有限、稳定、可分组的维度；讨论高基数时，还须分清对象层治理成本与指标映射层的时间序列膨胀。每个控制器只反复追问「世界应该什么样 / 现在实际上什么样」，发现偏差就走一步，然后再问——调度、自愈、服务发现与滚动发布，都是这同一个调谐循环作用在不同对象上。控制面可以短暂失败，数据面则尽量按上次指令保持静态稳定；API 入口除 L4 高可用外，还须以 RBAC 约束「谁能对哪些资源做什么」。网络侧，核心只规定**扁平可达的 Pod IP 合同**与 **Service / ClusterIP** 稳定入口；Pod / Service / Node 三类地址空间须事先划分且互不重叠，节点级子网常由 Node IPAM 从 cluster CIDR 切出，再由 CNI 兑现到接口——细节实现留给插件（Calico / Cilium 等）。全文分三篇：上篇划定问题域与 Borg → Omega 谱系；中篇收束控制模型（含网络合同与地址划分）；下篇落到分层高可用、入口与 RBAC、CRD / Operator 与能力边界。可与本库 21、22、24 / 24a、16a 对照。
 
-**关键词：** Kubernetes；声明式 API；调谐循环；etcd；静态稳定；CNCF
+**关键词：** Kubernetes；声明式 API；调谐循环；etcd；Label / Selector；CNI；Pod CIDR；Service CIDR；Node IPAM；ClusterIP；NetworkPolicy；RBAC；静态稳定；CNCF
 
 ---
 
@@ -33,15 +33,20 @@ Kubernetes 应被理解为持续收敛的分布式控制计算机，而不是一
 
 4. [前提与核心理念](#4-前提与核心理念)
 5. [一份真相与松耦合协调](#5-一份真相与松耦合协调)
+    - [5.1 真相源](#51-一份共享真相源cp) · [5.2 API 松耦合](#52-唯一协调语言api-松耦合) · [5.3 Label / Selector](#53-label--selector核心分组原语)
+      - [5.3.1 怎么选](#531-选择器语法与谁在读) · [5.3.2 Label 还是 Annotation](#532-label-还是-annotation先问需要被选中吗) · [5.3.3 公共契约](#533-标签一旦被读取即成公共契约) · [5.3.4 危险标签与基数](#534-危险标签与两层基数风险) · [5.3.5 推荐标签与审计](#535-推荐标签与上线前审计)
 6. [持续收敛与静态稳定](#6-持续收敛与静态稳定)
     - [6.1 持续收敛](#61-持续收敛而非一次成功的剧本) · [6.2 调谐循环](#62-调谐循环驱动一切的同一个循环) · [6.3 静态稳定](#63-静态稳定static-stability)
 7. [控制平面与设计原则](#7-控制平面与设计原则)
     - [7.1 组件](#71-组件与高可用形态) · [7.2 设计原则](#72-设计原则精要) · [7.3 同一循环](#73-同一循环从-apply-到自愈)
+    - [7.4 网络模型与地址空间](#74-网络模型与地址空间划分)
+      - [7.4.1 网络合同](#741-网络模型合同) · [7.4.2 三类 CIDR](#742-三类地址空间须事先划分) · [7.4.3 节点子网](#743-节点级子网划分与-ipam) · [7.4.4 CNI 与策略](#744-cni-兑现与-networkpolicy)
 
 **下篇 · 工程落地**
 
 8. [分层高可用](#8-分层高可用)
 9. [控制面入口](#9-控制面入口)
+    - [9.1–9.3 入口工程](#91-入口约束) · [9.4 RBAC](#94-接口权限rbac) · [9.5 集群内 UI](#95-web-界面集群内-ui-与权限同构)
 10. [扩展模型：CRD 与 Operator](#10-扩展模型crd-与-operator)
 11. [能力边界与检查清单](#11-能力边界与检查清单)
 
@@ -50,14 +55,14 @@ Kubernetes 应被理解为持续收敛的分布式控制计算机，而不是一
 12. [总结](#12-总结)
 13. [参考文献](#13-参考文献)
 
-全文按「问题域 → 控制模型 → 工程落地」展开。原则先于技巧——否则容易把 YAML、组件名与营销口号当成定律。
+全文按「问题域 → 控制模型 → 工程落地」展开。原则先于技巧——否则容易把 YAML、组件名与营销口号当成定律。读中篇时抓住三条纪律：**一份真相、同一循环、静态稳定**；Label/Selector 是循环如何圈定作用域的寻址语言；§7.4 则补上循环之外的另一条基础设施合同——**Pod 如何在扁平地址空间里可达、三类 CIDR 如何划分**；RBAC 是入口如何约束主体的门禁。
 
 ```mermaid
 %% K8s 设计全景：问题域约束原则，原则约束落地
 flowchart TB
   Ctx["上篇 · 问题域<br/>时代条件 · 谱系 · 定位"]
-  Prin["中篇 · 控制模型<br/>真相源 · 同一循环 · 静稳 · 平台"]
-  Eng["下篇 · 工程落地<br/>分层 HA · 入口 · Operator"]
+  Prin["中篇 · 控制模型<br/>真相 · 分组 · 循环 · 静稳"]
+  Eng["下篇 · 工程落地<br/>分层 HA · 入口/RBAC · Operator"]
 
   Ctx -->|"明确问题域"| Prin
   Prin -->|"约束工程选择"| Eng
@@ -142,7 +147,7 @@ Brian Grant 指出：Kubernetes「更像开源的 Omega，而非开源的 Borg�
 | **Pod** | 最小调度单元：可容纳一个或多个紧密协作容器 |
 | **Node** | 一台工作机器（物理或虚拟） |
 | **Service** | 变化的一组 Pod 前面的稳定访问点 |
-| **Label / Selector** | 给对象打标签再按标签过滤 |
+| **Label / Selector** | 给对象打标签再按标签过滤；被读取后即成公共契约 |
 | **声明式 API** | 声明期望副本数，由系统收敛，而非手工 SSH |
 
 人们后来习以为常的 Deployment、DaemonSet、StatefulSet、Ingress、成熟 RBAC，都是 1.0 之后长出来的。1.0 更像「可用的最小闭环」：证明编排可以成为平台。
@@ -203,34 +208,31 @@ CRD 由 ThirdPartyResource 重设计而来，1.7 入 beta，1.16（2019）以 `a
 
 ### 3.1 定义
 
-Kubernetes 是可移植、可扩展的**开源平台**，用于管理容器化工作负载与服务，同时支持**声明式配置**与**自动化**。[1]
-
-生产集群由**控制平面**与多台**工作节点**组成；二者均横向复制，以提供容错与高可用。[18]
+官方定义可收束为一句：Kubernetes 是可移植、可扩展的**开源平台**，用于管理容器化工作负载与服务，并支持**声明式配置**与**自动化**。[1] 生产集群由**控制平面**与多台**工作节点**组成；二者均可横向复制，以提供容错与高可用。[18] 上篇回答「为何与从何而来」，本节钉住「它声称管什么、明确不管什么」，以免后文把插件能力误当成核心定律。
 
 ### 3.2 核心能力（节选）
 
 | 能力 | 含义 |
 |------|------|
-| 服务发现与负载均衡 | DNS / VIP；分散流量 |
-| 存储编排 | 自动挂载所选存储 |
+| 服务发现与负载均衡 | DNS / VIP；把流量分散到健康后端 |
+| 存储编排 | 按声明挂载所选存储 |
 | 自动发布与回滚 | 按期望态受控推进；回滚是再次改期望，而非失败即自动 undo |
-| 自动装箱 | 按资源请求摆放容器 |
+| 自动装箱 | 按资源请求在节点间摆放 |
 | 自愈 | 重启、替换、按健康检查摘流 |
 | 水平扩展 | 命令、UI 或指标驱动扩缩 |
-| 可扩展设计 | 不必改上游即可扩展 |
+| 可扩展设计 | 不必改上游即可扩展（CRI/CNI/CSI、CRD） |
 
 ### 3.3 明确边界
 
-- **不是**大而全 PaaS——提供积木，保留用户选择权。[1]
-- **不是**传统编排器——编排是「先 A 再 B 再 C」；Kubernetes 是独立可组合的控制过程，持续把当前态推向期望态。[1]
+它**不是**大而全 PaaS：提供积木，保留用户对网络、存储、发布策略的选择权。[1] 它也**不是**传统意义上的编排器——传统编排常指「先 A 再 B 再 C」的步骤剧本；Kubernetes 是一组可组合的控制过程，持续把当前态推向期望态。[1]
 
 | 类别 | 典型组件 | 边界 |
 |------|----------|------|
-| 网络 / DNS | Calico、Cilium、CoreDNS | 插件实现；kubelet 经 CNI 调用。Calico 合同见 [《Calico 三层数据面》](./24-calico-l3-dataplane-treatise.md) §2.5 |
-| 工作负载入口 | Ingress、**Gateway API**、云 LB、MetalLB | 业务流量，**非**控制面入口。Gateway API 为下一代入口，见 §2.2 |
-| 可观测 / 网格 | Prometheus、Istio | 周边生态 |
+| 网络 / DNS | Calico、Cilium、CoreDNS | 核心定网络合同与 CIDR 账本（§7.4）；插件兑现。见 [24](./24-calico-l3-dataplane-treatise.md) / [24a](./24a-cilium-ebpf-dataplane-treatise.md) |
+| 工作负载入口 | Ingress、**Gateway API**、云 LB、MetalLB | 业务流量，**非**控制面入口（§9）。Gateway API 见 §2.2 |
+| 可观测 / 网格 | Prometheus、Istio | 周边生态，非控制面内核 |
 
-> **要点**：Kubernetes 管「如何声明与收敛」；生态管「具体实现插件」。核心价值是**同一个调谐循环**（§6.2 / §7.3），而非中心化剧本。
+> **要点**：核心管「如何声明与收敛」；生态管「具体用哪块积木」。价值在**同一个调谐循环**（§6.2 / §7.3），不在中心化剧本。
 
 ---
 
@@ -262,32 +264,158 @@ Kubernetes 的定位是 **Platform for Platform**——官方表述为：提供�
 
 ## 5. 一份真相与松耦合协调
 
-若只用「容器编排」理解 Kubernetes，会错过真正难点。它首先是一台**分布式控制系统**。
+若只用「容器编排」理解 Kubernetes，会错过真正难点：它首先是一台**分布式控制系统**。系统要在故障与并发下仍可协调，至少同时满足三件事——**状态有唯一真相、组件经统一语言对话、对象以可查询方式成组**。本节依次对应 etcd、API，以及 Label / Selector。
 
 ### 5.1 一份共享真相源（CP）
 
-全部对象落在 **etcd**（强一致键值存储）。[18][19]
-
-- 共识：**Raft**；写入须多数派确认（quorum = \(\lfloor n/2\rfloor + 1\)）；[20][21]
-- CAP 语言下偏向 **CP**：多数派不可达时，**宁可停写，也不交出两份互相矛盾的真相**。[19][20]
+全部集群对象落在 **etcd**（强一致键值存储）中。[18][19] 成员间以 **Raft** 达成共识，写入须多数派确认（quorum = \(\lfloor n/2\rfloor + 1\)）。[20][21] 用 CAP 语言表述：多数派不可达时，控制面**宁可停写，也不交出两份互相矛盾的真相**——这是刻意的 CP 偏向，而非运维疏忽。[19][20]
 
 > **纪律一**：关于「集群应该是什么样」的真相，只能有一份。
 
 ### 5.2 唯一协调语言（API 松耦合）
 
-Omega 曾让受信组件直连存储；Kubernetes 改为：**仅 API Server 访问 etcd**，其余一律经 API。[2][12]
+Omega 曾允许受信组件直连共享存储；Kubernetes 改为：**仅 API Server 访问 etcd**，其余组件一律经 API。[2][12] 于是控制逻辑松耦合、状态却强一致共享：组件互不直连，只通过对象的 `spec` / `status` 对话；可独立升级、失败与重启；新控制器只要理解 API，即可加入协调网络。对象结构统一为 `apiVersion` / `kind` / `metadata` / `spec` / `status`，横切策略可忽略具体资源语义；控制面保持透明，无隐藏内部 API。[12][17]
 
-- 组件**互不直连**，只通过 `spec` / `status` 对话；
-- 可独立升级、失败、重启；
-- 新控制器理解 API 即可加入协调网络。
+> **所以 · 边界在哪：** 真相在 etcd，对话在 API——二者缺一，要么脑裂，要么把控制逻辑重新焊死成单体。有了统一语言之后，还须回答：控制器如何在规模下圈定「属于自己的那一群」——这便是下一节 Label / Selector。
 
-模式：**控制逻辑松耦合 + 状态强一致共享**。结构统一（`apiVersion` / `kind` / `metadata` / `spec` / `status`），横切策略可忽略资源语义差异；控制面透明，无隐藏内部 API。[12][17]
+### 5.3 Label / Selector：核心分组原语
+
+松耦合进一步要求：**作用域不能绑死在对象名字上**。官方将 **Label Selector** 称为核心分组原语（core grouping primitive）：对象携带短键值标签，选择器圈出子集；Deployment、Service、调度与策略据此识别「属于自己的那一群」，而不是写死 Pod 名。这与 Borg 时代相对僵硬的 Job 分组形成对照——Burns 等文亦强调 Label 带来的组织灵活性。[2][46]
+
+读本节时抓住一条因果链，勿把后文当成彼此无关的名词表：
+
+```text
+怎么选（Selector）→ 什么进「可被选中」的身份（Label vs Annotation）
+                 → 一旦被读，便签成公共契约 → 危险键 / 基数 → 词典与审计
+```
+
+#### 5.3.1 选择器语法与谁在读
+
+先回答「怎么选」。选择器有等值与集合两层表面：API 中的 `LabelSelector` 由 `matchLabels` 与 `matchExpressions` 组成，二者及各项之间均为逻辑 **AND**（无逻辑 OR）。就 `metav1.LabelSelector` 而言，空选择器匹配全部对象，`null` 选择器不匹配任何对象——具体 API 字段若另有约定，以该类型文档为准。[46][48] `matchLabels` 的每一对 `{key: value}` 等价于一条 `operator: In` 且 `values` 仅含该值的表达式；`matchExpressions` 支持 **`In` / `NotIn` / `Exists` / `DoesNotExist`**（前两者要求 `values` 非空，后两者不填 `values`）。列表过滤的查询字符串（`=` / `in` / `exists` 等）与对象字段中的表达式，是同一思想的不同表面。[46]
+
+```yaml
+# 逻辑：app=nginx 且 env∈{dev,test} 且不存在 tier 键
+selector:
+  matchLabels:
+    app: nginx
+  matchExpressions:
+    - key: env
+      operator: In
+      values: ["dev", "test"]
+    - key: tier
+      operator: DoesNotExist
+```
+
+这些选择器并非抽象语法游戏，而是控制面里真实的「读者」：Deployment / ReplicaSet / StatefulSet 靠 selector 锁定受管 Pod；Service 靠标签发现后端并生成 EndpointSlice（§7.3）；NetworkPolicy、部分调度规则（`nodeSelector` / `nodeAffinity`，常与污点/容忍并用）以及 GitOps / 内部平台，亦按标签切片。在 `apps/v1` 中，**`.spec.selector` 创建后不可变**，且必须与 `.spec.template.metadata.labels` 匹配，否则 API 拒绝；模板标签与 selector 不一致时，控制器无法认领 Pod——这是清单层的结构性错误。若必须更换选择器，通常只能重建 Deployment（例如以 orphan 策略保留旧 Pod 后再接新控制器）。[42][46]
+
+知道「谁在读」之后，下一个问题才变得具体：**某条元数据，要不要放进这些读者能够查询的身份空间？**
+
+#### 5.3.2 Label 还是 Annotation？先问「需要被选中吗」
+
+Label 与 Annotation 都挂在对象的 `metadata` 上，容易被当成两种「备注」。官方分界却很硬：Label 用于表达**识别属性（identifying attributes）**，供组织、查询与选中子集；**非识别信息应记入 Annotation**——Annotation 可以很大、可结构化，但**不能**用来 identify / select 对象。[46][47]
+
+因此，选型时只先问一句：
+
+> **需要被 Selector（或等价查询）选中吗？**  
+> 需要 → 放 **Label**（进入可被选中的身份空间）；  
+> 不需要 → 放 **Annotation**（附带说明、构建信息、工具私有配置）。
+
+| | **Label** | **Annotation** |
+|--|-----------|----------------|
+| 官方定位 | 识别属性；可查询、可分组 | 任意非识别元数据 |
+| 能否被 Label Selector 选中 | **能** | **不能** |
+| 体量 / 字符集 | key/value 偏短（见 §5.3.5） | 值可含空白、JSON 等；单对象全部注解合计通常 ≤ **256 KiB** |
+| 典型内容 | 应用名、实例、环境、组件角色 | Git SHA、变更说明、镜像仓库地址、控制器私有状态 |
+
+这里有一个常见误解：**Annotation ≠「只给人看」**。控制器、Webhook、Ingress Controller、Service Mesh 都可以读取 Annotation；区别只在于——读 Annotation 是「取附加数据」，不能把它写进 Selector 去圈选对象。[47] 反过来，Git SHA 也并非绝对不能做 Label：若发布系统确实要按构建版本**选择** Pod，它可以进 Label；若只用于审计追溯，放 Annotation 更合适。
+
+```yaml
+# 同一对象上并存：能被选中的进 labels；只需附带的进 annotations
+metadata:
+  labels:
+    app.kubernetes.io/name: checkout          # Service / Deployment 可能按它选
+    platform.example.com/environment: prod    # NetworkPolicy / 平台策略可能按它选
+  annotations:
+    build.example.com/git-sha: "a1b2c3d"      # 工具可读，但不能写进 Selector
+    change.example.com/summary: "修复结算超时"
+```
+
+```mermaid
+flowchart TD
+  Q{"这条信息需要被<br/>Selector 选中吗？"}
+  Q -->|需要| L["写入 Label<br/>进入可查询身份"]
+  Q -->|不需要| A["写入 Annotation<br/>附带非识别元数据"]
+  L --> C["若确有消费者读取<br/>→ 视为公共契约（§5.3.3）"]
+```
+
+把信息放进 Label，只是打开了「可被选中」的大门；下一小节说明：门一旦被真实消费者推开，标签就不再是私人备注。
+
+#### 5.3.3 标签一旦被读取，即成公共契约
+
+§5.3.1 列出的读者——Service、Deployment、NetworkPolicy、调度规则、平台脚本——可以同时依赖**同一张** Label。于是 `environment=prod` 的修改，往往不再是「改了一个字段」，而可能同时改变流量落点、策略边界与调度结果。
+
+这便是公共契约的含义：**Label 的价值不取决于你贴了多少，而取决于是否有系统稳定地依赖它。** 新增之前，先写出消费者——哪个 Selector、策略、脚本或平台会读？若答案是「暂时没有，只是怕以后用到」，它大概率不该成为 Label，而应留在 Annotation，或干脆不写。[46][47]
+
+进入 Label 空间的键，宜只回答**有限、稳定、可分组**的问题：
+
+| 维度 | 示例键 | 为何适合做 Label |
+|------|--------|------------------|
+| 应用身份 | `app.kubernetes.io/name=checkout` | 值域有限，工具与平台可复用 |
+| 部署实例 | `app.kubernetes.io/instance=checkout-prod` | 同应用多实例可区分 |
+| 组成角色 | `app.kubernetes.io/component=api` | 架构切片稳定 |
+| 环境边界 | `platform.example.com/environment=prod` | 策略与路由常依赖 |
+
+```yaml
+metadata:
+  labels:
+    app.kubernetes.io/name: checkout
+    app.kubernetes.io/instance: checkout-prod
+    app.kubernetes.io/component: api
+    platform.example.com/environment: prod
+    platform.example.com/team: payments
+```
+
+#### 5.3.4 危险标签与两层基数风险
+
+把不该进身份空间的东西硬塞进 Label，常见有三类后果：
+
+1. **无人读取**——没有任何 Selector、策略或工具使用，只会增加认知成本。  
+2. **频繁变化**——如负责人姓名；团队一调整就批量改标，若消费者依赖它，变更风险会持续放大。  
+3. **值几乎唯一**——请求 ID、精确时间戳、随机流水号等，难以形成有意义的分组。
+
+讨论高基数时，还须分清两层。在 Kubernetes 对象层，高基数 Label 会抬高治理、审计与查询成本；但它不会凭空让 Prometheus 产生海量时间序列。真正的监控风险出现在采集链路把 Kubernetes Label **映射为指标标签**之时——例如 kube-state-metrics 的 `--metric-labels-allowlist`，或 Prometheus relabeling。kube-state-metrics 自 v2 起逐步收紧该路径：现行默认下 `kube_*_labels` 类指标**本身也不暴露**，须经 allowlist 显式放开；对某一资源使用 `*` 放开全部标签，会有严重性能影响。[55] 一旦映射打开，几乎唯一的对象标签就可能被复制进大量指标，时间序列才会快速增长。因此不要只问「能不能贴」，还要问「它会不会被带进别的系统」。[55][56]
+
+#### 5.3.5 推荐标签与上线前审计
+
+`app.kubernetes.io/*` 是**共同词典，不是强制套餐**：它便于 Helm Chart、GitOps、监控配置与内部平台复用，但官方明确——推荐标签**并非**任何核心工具的硬性要求，也不意味着「每个字段都填满，工具就会零配置识别」。[54] 实践上可分成两层：通用应用语义使用 `app.kubernetes.io/*`（`name` / `instance` / `version` / `component` / `part-of` / `managed-by`）；企业特有维度使用自己控制的 DNS 前缀，例如 `platform.example.com/team`。无前缀的键视为用户私有约定；`kubernetes.io/` 与 `k8s.io/` 前缀保留给核心组件。[46][54]
+
+语法约束（大小写敏感）：key 的名称段最长 **63** 字符，可选 DNS 前缀最长 **253** 字符；value 最长 **63** 字符，也可为空。[46]
+
+```bash
+# 查看全部标签
+kubectl get pods --show-labels
+# 把指定标签展示为独立列
+kubectl get pods -L app.kubernetes.io/name,platform.example.com/environment
+```
+
+上线前可用六个问题做一次审计——前三问对应「谁读 / 稳不稳 / 会不会爆」，后三问对应「谁维护 / 改了伤谁 / 该不该进 Label」：
+
+| 问题 | 问什么 |
+|------|--------|
+| **用途** | 谁会读取它？（接 §5.3.1） |
+| **稳定性** | 值会频繁变化吗？ |
+| **基数** | 可能产生多少种值？会不会被映射进指标？ |
+| **所有权** | 哪个团队负责维护？ |
+| **兼容性** | 修改后会影响哪些消费者？（含不可变的 `.spec.selector`） |
+| **类型** | 应放 Label 还是 Annotation？（接 §5.3.2） |
+
+> **判断：** Label / Selector 是声明式控制面的**寻址语言**——把「谁管谁、谁给谁转发」从名字耦合改为查询耦合。先分清「能否被选中」，再承认「被选中即成契约」；没有稳定消费者的键，不应进入 Label 空间。
 
 ---
 
 ## 6. 持续收敛与静态稳定
 
-中篇的枢纽在这里。你在清单里写下工作负载的期望态——「这个镜像在负载均衡后面跑 3 个副本」——然后 Kubernetes 运行一组控制器，持续把集群的实际状态推向期望状态。后面所有组件、自愈与 Operator，都是这个循环的实例。[11][12][40]
+中篇的枢纽在这里。§5 解决了「真相在哪、如何对话、如何成组」；本节回答控制面如何运转——你在清单里写下工作负载的期望态（例如「这个镜像在负载均衡后面跑 3 个副本」），Kubernetes 便以一组控制器持续把实际状态推向期望状态。后面所有组件、自愈与 Operator，都是这个循环的实例。[11][12][40]
 
 ### 6.1 持续收敛，而非一次成功的剧本
 
@@ -302,12 +430,12 @@ Omega 曾让受信组件直连存储；Kubernetes 改为：**仅 API Server 访�
 
 ### 6.2 调谐循环：驱动一切的同一个循环
 
-控制器是一个「只关心一件事」的小程序。它监视集群中某类对象——Deployment、Node、PersistentVolumeClaim、Job……每当对象变化（也会周期性 resync），它只问自己两件事：[11]
+控制器是一个「只关心一件事」的小程序：监视某类对象（Deployment、Node、PersistentVolumeClaim、Job……），在对象变化或周期性 resync 时反复追问两件事——[11]
 
 1. **这个对象的世界应该是什么样？**（`spec`）
 2. **它现在实际上是什么样？**（观测到的集群状态 / `status`）
 
-两个答案不一致，它就采取行动缩小差距，然后重新评估。一次调谐不必只改一处，但目标是**逼近**期望，而不是一次走完全部剧本。[11] Kubernetes 把许多这样的循环编进 `kube-controller-manager`（逻辑上各是独立控制器，为部署方便打成一个进程）：一个维持正确数量的 Pod，一个处理存储卷的挂载与卸除，一个维护 EndpointSlice，一个清理已完成的 Job。[11][18]
+两个答案不一致，就采取行动缩小差距，然后重新评估。一次调谐不必只改一处，但目标是**逼近**期望，而不是一次走完全部剧本。[11] Kubernetes 把许多这样的循环编进 `kube-controller-manager`（逻辑上各自独立，部署上打成一个进程）：一个维持正确数量的 Pod，一个处理卷的挂载与卸除，一个维护 EndpointSlice，一个清理已完成的 Job。[11][18]
 
 ```text
 for {
@@ -317,7 +445,7 @@ for {
 }
 ```
 
-> **要点**：这就是全部诀窍。调度、自愈、服务发现、滚动发布，并不是四套不同的魔法——它们是同一套 watch → diff → act 循环，作用在不同对象上。
+> **要点**：调度、自愈、服务发现、滚动发布并不是四套彼此无关的机制——它们是同一套 watch → diff → act 循环，作用在不同对象上。
 
 ```mermaid
 %% 调谐循环：观察 → 对比 → 行动 → 再观察；永不停止
@@ -358,7 +486,7 @@ flowchart LR
 
 ## 7. 控制平面与设计原则
 
-原则需要具体组件承载。
+原则需要落到具体组件上——否则「真相 / 循环 / 静稳」仍停留在口号。
 
 ### 7.1 组件与高可用形态
 
@@ -436,15 +564,13 @@ flowchart TB
 
 某节点失联，kubelet 不再上报。默认约 50 秒无心跳后，Node 的 `Ready` 变为 `Unknown`，并打上 `node.kubernetes.io/unreachable` 污点；默认再过约 5 分钟，不容忍该污点的 Pod 被驱逐。[44][45]
 
-ReplicaSet 控制器并不「处理节点火灾」。它只是一直盯着自己的对象：期望 3 个，现在只剩 2 个——于是再创建一个。scheduler 给新 Pod 找活着的节点，kubelet 拉起它。
-
-没人被呼叫。计数错了，然后计数对了。这仍是同一个循环。[11][13]
+ReplicaSet 控制器并不「处理节点火灾」。它只盯着自己的对象：期望 3 个，现在只剩 2 个——于是再创建一个；scheduler 为新 Pod 绑定存活节点，kubelet 拉起实例。无需中心值班剧本：偏差被观测到，计数随后被调谐回期望。这仍是同一个循环。[11][13]
 
 #### Pod 如何互相找到：Service 也是循环
 
-Pod 故意短命：每次重建换 IP，不能拿单个 Pod 当身份。[16] Service 是一层很薄的对象：标签选择器 + 虚拟 IP（ClusterIP）。EndpointSlice 控制器持续扫描匹配且已就绪的 Pod，维护端点切片；kube-proxy 在每个节点把发往虚 IP 的包转到活着的 Pod IP。[18][43]
+Pod 故意短命：每次重建换 IP，不能拿单个 Pod 当身份。[16] Service 是一层很薄的对象：**标签选择器**（§5.3）+ 虚拟 IP（ClusterIP）。EndpointSlice 控制器持续扫描匹配且已就绪的 Pod，维护端点切片；kube-proxy 在每个节点把发往虚 IP 的包转到活着的 Pod IP。后端发现靠标签解耦，不绑 Pod 名。[18][43][46]
 
-ClusterIP 是虚拟地址：iptables / nftables 模式下不必对应一块业务网卡；IPVS 模式会把各 Service IP 绑到本机 dummy 接口 `kube-ipvs0`，好让内核把包交给 IPVS。无论哪种，流量都由节点上的代理规则转发，而不是由一块「Service 网卡」终结连接。[43]
+ClusterIP 是虚拟地址：iptables / nftables 模式下不必对应一块业务网卡；IPVS 模式会把各 Service IP 绑到本机 dummy 接口 `kube-ipvs0`，好让内核把包交给 IPVS。无论哪种，流量都由节点上的代理规则转发，而不是由一块「Service 网卡」终结连接。[43] 这些机制成立的前提，是集群已具备扁平可达的 Pod 网络，以及互不重叠的地址划分——见 §7.4。
 
 新 Pod 的就绪探针通过之前，不会进入端点列表——坏版本因此接不到流量。[14][43]
 
@@ -455,6 +581,68 @@ ClusterIP 是虚拟地址：iptables / nftables 模式下不必对应一块业�
 新 Pod 未就绪就不进 Service。若新版本一直不就绪，滚动会按 `maxUnavailable` 卡住，流量仍打在旧副本上——控制器**停住扩新，并不会自动 undo**；`kubectl rollout undo` 把期望态改回上一版，循环再走一遍。[42]
 
 > **判断**：Operator、服务网格、GitOps 同步器，都是这套循环的变体：把期望写给 apiserver，让控制器去调谐，让 kubelet 在节点上兑现。[15][36]
+
+### 7.4 网络模型与地址空间划分
+
+调度解决「谁跑在哪台机器」；网络必须再回答「跑起来之后，别人如何按 IP 找到它」。核心控制面**不实现**完整网络栈，但规定一套必须兑现的合同，并把实现交给 CNI 插件——这与 CRI / CSI 同属「平台的平台」（§3.3 / §4.2）。[29][57][58] 数据面如何写表，见本库 [24](./24-calico-l3-dataplane-treatise.md) / [24a](./24a-cilium-ebpf-dataplane-treatise.md)；IP 跨网转发一般原理见 [16a](../10-chronicle/16a-tcp-ip-illustrated-treatise.md)。
+
+#### 7.4.1 网络模型合同
+
+官方网络模型可收束为几条硬约束（barring 有意的 NetworkPolicy 分段）：[57]
+
+| 约束 | 含义 |
+|------|------|
+| **每 Pod 唯一集群 IP** | 每个地址族上，Pod 在集群范围内有唯一 IP；同 Pod 内容器共享网络命名空间，可用 `localhost` 互通 |
+| **Pod↔Pod 直接可达** | 任意节点上的 Pod 可与其他 Pod 通信，**无需 NAT**（也不依赖应用层代理） |
+| **身份一致** | Pod 看见自己的 IP，与其他主体看见的是同一地址——避免「内网一套、外看一套」的歧义 |
+| **节点 / 主机网络可达** | 节点代理与（在模型要求下的）主机网络主体，亦应能在无 NAT 前提下与 Pod 通信 |
+
+Service API 在此之上提供**稳定入口**：后端 Pod 集合随标签与就绪状态变化，客户端仍可使用长期存活的 ClusterIP 或 DNS 名；Gateway / Ingress（或云上的 `LoadBalancer`）再把集群外流量接到 Service。[43][57][38]
+
+> **所以 · 边界在哪：** Kubernetes 保证的是「扁平可达 + 稳定虚入口」的合同，不是某一种叠加网络或某一种 BGP 拓扑。换 CNI，换的是兑现方式，不是改写上述合同。
+
+#### 7.4.2 三类地址空间须事先划分
+
+集群要同时为 Pod、Service、Node 分配地址；官方要求这三类范围**互不重叠**，并分别由不同组件负责：网络插件（经 CNI）为 Pod 分配；kube-apiserver 为 Service（ClusterIP）分配；kubelet 或 cloud-controller-manager 为 Node 分配。[58] 工程上常见的三分法是：
+
+| 空间 | 典型配置入口 | 用途 |
+|------|--------------|------|
+| **Pod CIDR**（cluster CIDR） | `--cluster-cidr` / CNI 自身 IPAM | 真实工作负载地址；跨节点路由或封装的终点 |
+| **Service CIDR** | apiserver `--service-cluster-ip-range` | ClusterIP 虚地址池；**不是**某块业务网卡上的主机地址 |
+| **Node 地址** | 基础设施 / CCM | 节点互通、控制面与 kubelet 通道 |
+
+重叠的后果不是「慢一点」，而是路由歧义、Service 与 Pod 争抢同一前缀、排查时无法区分虚地址与真终点。ClusterIP 的动态分配另有防碰撞策略：控制面把 Service 范围按公式切成上下带，动态分配优先用上带，静态指定多用下带，以降低与保留地址冲突的概率。[59]
+
+双栈集群还须分别规划 IPv4 / IPv6 族，并保证各对象 `status` 中登记的地址族与模型一致——Kubernetes 只认对象上声明的地址，不认网卡上「多出来」却未登记的 IP。[58]
+
+#### 7.4.3 节点级子网划分与 IPAM
+
+「子网划分」在 Kubernetes 里通常指：**把整段 Pod CIDR 切成每节点一小段，再在节点内给 Pod 发地址**。
+
+当启用控制器侧 Node IPAM（`--allocate-node-cidrs=true`）时，`kube-controller-manager` 从 `--cluster-cidr` 按 `--node-cidr-mask-size`（常见如 `/24`）切块，写入 `Node.spec.podCIDR` / `podCIDRs`；并会把与 Service CIDR 重叠的区间从可分配池中滤掉。[58][60] 例如 `10.244.0.0/16` 配掩码 24，理论上下可支撑约 256 个节点、每节点约 256 个 Pod 地址（含网络 / 广播等开销后的可用主机数更少）——规划时必须按峰值 Pod 密度与节点规模反算，而不是沿用数据中心「一个大二层」的直觉。
+
+CNI 插件随后在该节点的 podCIDR（或插件自管的 IPAM，如部分云厂商 VPC CNI）内为每个沙箱分配地址、创建 veth、下发路由或封装。部分插件**不**依赖 Node IPAM，而自行向云 API 申请弹性网卡 / 辅助 IP；此时 `--cluster-cidr` 与 `podCIDR` 字段的语义以该插件文档为准，但「Pod / Service / Node 不重叠」的纪律不变。[58][57]
+
+单段 cluster CIDR 不够用、或不同节点组需要不同块大小时，社区以 **ClusterCIDR**（KEP-2593）等机制支持多段、可选择器绑定的 Pod 地址池——属于规模与多租户规划能力，不是改网络模型本身。[61]
+
+```text
+  cluster CIDR（如 10.244.0.0/16）
+        │  Node IPAM 按 mask 切分
+        ▼
+  Node A: 10.244.1.0/24    Node B: 10.244.2.0/24
+        │ CNI IPAM                 │
+        ▼                          ▼
+     Pod IPs                    Pod IPs
+  ── 与此并行 ──  Service CIDR（如 10.96.0.0/12）→ ClusterIP
+```
+
+#### 7.4.4 CNI 兑现与 NetworkPolicy
+
+**CNI（Container Networking Interface）** 规定运行时如何调用插件完成沙箱入网 / 出网（ADD / DEL / CHECK 等），是 kubelet ↔ 网络实现之间的二进制合同；Kubernetes 要求使用兼容的 CNI 插件来实现上述网络模型。[62][57] kubelet 读节点 `/etc/cni/net.d/` 配置并调用插件——控制面对象（Pod）被调度后，**网络兑现发生在节点循环里**，与 §7.1 的分工一致。
+
+**NetworkPolicy**（`networking.k8s.io/v1`）在模型之上叠加**意图级微隔离**：按标签选择 Ingress / Egress 允许集。策略对象由 apiserver 存真，由支持策略的 CNI / 代理在数据面执行；不支持策略的插件会让策略「写了却无效」——这是选型问题，不是 API 失效。[30][57] 默认（无策略命中时）行为取决于插件实现，不能假定「安装了 NetworkPolicy CRD 就等于默认拒绝」。
+
+> **要点**：网络是控制循环的**兑现层**——Service / EndpointSlice / kube-proxy 解决稳定虚入口；CNI 解决真实 Pod IP 与可达性；CIDR 规划是二者共用的地址账本。账本划错，循环再正确也救不回路由黑洞。
 
 ---
 
@@ -521,19 +709,13 @@ flowchart TB
 
 ### 8.4 为何抗造
 
-- 声明期望，失败后再调谐；[11][13]
-- 控制循环永不停止——apply、节点故障、服务发现、滚动发布走的是同一个循环；[11]
-- 多控制器可失败；[11]
-- 探针切开故障域；[14]
-- 控制面 / 数据面分离 + 静态稳定。[10][12]
-
-血统上，继承的是 Borg「规模下故障是常态」的假设，而非某次手工剧本。[2][3]
+抗造不是「组件永不挂」，而是故障被当作稳态输入后系统仍能收敛：声明期望并在失败后继续调谐；[11][13] apply、节点故障、服务发现与滚动发布走同一套循环；[11] 多控制器可独立失败而不拖垮全局；[11] 探针切开进程、摘流与启动等故障域；[14] 控制面与数据面分离并配合静态稳定，使短时失联不等于业务中断。[10][12] 血统上，这继承自 Borg「规模下故障是常态」的工程假设，而非某次手工 Runbook。[2][3]
 
 ---
 
 ## 9. 控制面入口
 
-多实例**不足以**构成入口高可用：所有客户端必须认**同一个稳定入口**。kubeadm 要求：先建 TCP 转发型 LB，设为 `controlPlaneEndpoint`，对 `:6443` 做健康检查，且与 endpoint 一致。[25]
+控制面入口要同时回答两件事：**流量如何稳定抵达 apiserver**，以及**抵达之后谁被允许做什么**。多实例本身不足以构成入口高可用——所有客户端必须认**同一个稳定入口**；kubeadm 要求先建 TCP 转发型负载均衡，设为 `controlPlaneEndpoint`，对 `:6443` 做健康检查，且与 endpoint 一致。[25] 入口工程（§9.1–9.3）解决可达与 TLS；RBAC（§9.4）解决授权；集群内 UI（§9.5）只是同一条链上的图形化客户端。
 
 ### 9.1 入口约束
 
@@ -581,20 +763,40 @@ backend apiservers
 
 > **要点**：云上 = NLB + DNS；裸机 = Keepalived + HAProxy 或 kube-vip；一律 **L4 passthrough**。[25][26]
 
+### 9.4 接口权限：RBAC
+
+入口在网络层稳定之后，必须立刻回答：**谁能对 API 做什么**。几乎一切集群操作都经 apiserver 的 REST 接口；默认授权模型是 **RBAC**（Role-Based Access Control）——在某一作用域内，某一主体能否对某类资源执行某类动词。[30][49]
+
+请求在 apiserver 上按固定顺序处理。**认证**确认身份（证书、OIDC、ServiceAccount Token 等），得到用户名、组与额外属性；**授权**（RBAC / Node / Webhook 等）判断该身份是否被允许执行该动词；**准入控制**在写路径上校验或改写对象内容，且**不拦截**纯 `get` / `list` / `watch`。[50] RBAC 只做授权，不负责「登录」。多授权模块并存时，常见策略是任一模块允许即可通过，全部拒绝则返回 403。内置组 `system:masters` 可绕过常规授权限制，生产上应避免把日常账号塞入该组。[49][50]
+
+接口语义可压缩为「资源 + 动词」。常用动词包括 `get`、`list`、`watch`、`create`、`update`、`patch`、`delete`、`deletecollection`。资源分命名空间级（Pod、Deployment、Service、ConfigMap、Role 等）与集群级（Node、PersistentVolume、ClusterRole 等）。RBAC 用四个对象表达授意：
+
+| 对象 | 作用 | 作用域 |
+|------|------|--------|
+| **Role** | 权限规则（apiGroups / resources / verbs） | 单个 namespace |
+| **ClusterRole** | 同样是规则集合 | 集群范围定义；可绑到全局或某一 ns |
+| **RoleBinding** | 将 Role **或** ClusterRole 授给主体 | 仅在该 Binding 所在 namespace 生效 |
+| **ClusterRoleBinding** | 将 ClusterRole 授给主体 | 集群全局 |
+
+工程上常用 **RoleBinding 引用 ClusterRole**：在集群级维护一份「只读 / 编辑」规则，再按命名空间绑定，避免复制多份 Role。[49] 主体（Subject）有三类——**User**（外部身份，API 不持久化用户对象）、**Group**（如 `system:serviceaccounts:<ns>`）、**ServiceAccount**（供 Pod 调 apiserver；未指定 `serviceAccountName` 时使用该 ns 的 `default`）。[49][51] 生产纪律是为应用配置**专用 SA + 最小权限**，而不是抬高 `default` 或全体 SA 的权限。[49]
+
+> **判断：** 只做 L4 高可用、不做 RBAC，等于把「稳定的特权门」交给所有持证者。权限是入口工程的组成部分，不是附加选修。
+
+### 9.5 Web 界面：集群内 UI 与权限同构
+
+集群内 Web UI（历史上以 **Kubernetes Dashboard** 为代表）把图形操作翻译为对 apiserver 的调用：浏览器 → UI 后端 → apiserver（认证 + RBAC）。集群默认不安装此类组件；权限完全复用 Kubernetes 身份与绑定——Bearer Token 对应主体有什么权限，界面就能看或改什么。UI **不另建权限体系**，只是代理。[52][53]
+
+因此安全边界与 kubectl 同构：应按最小权限签发短期 Token，示例「集群管理员」Token 仅供教学；勿将 UI 裸露公网。Dashboard 适合查看工作负载状态、事件与日志，以及快速编辑清单排错；多集群治理、告警与深度可观测通常另选平台。须注意官方文档已标明 **Dashboard 项目归档、不再积极维护**，新装可考虑 **Headlamp** 等替代——正文保留它，是为了说明「任何走 apiserver 的 UI，权限模型必与控制面同构」这一结构事实。[52]
+
+> **所以 · 边界在哪：** 入口、认证、授权是一条链；UI 不创造权限，Token 与 RBAC 才创造权限。
+
 ---
 
 ## 10. 扩展模型：CRD 与 Operator
 
-若止于内置资源，Kubernetes 已是工作负载编排器（Deployment、Job、Service……），但还不是「平台的平台」。Platform for Platform 靠**同一套收敛模型可被领域复用**：
+若止于内置资源，Kubernetes 已是工作负载编排器，但还不是「平台的平台」。§4.2 的定位要落地，靠的是**同一套收敛模型可被领域复用**：用 **CRD** 让领域对象获得声明式外表（由 TPR 重设计而来，1.16 以 `apiextensions.k8s.io/v1` 达 GA），用 **Operator**（Controller + CRD）把部署、备份、故障转移等专家经验编进持续调谐——CoreOS 于 2016-11 提出该模式，CRD 成熟后成为主路。[15][30][35][36]
 
-| 机制 | 作用 |
-|------|------|
-| **CRD** | 领域对象获得声明式外表。由 TPR 重设计而来，1.7 入 beta，1.16 以 `apiextensions.k8s.io/v1` 达 GA。[30][35] |
-| **Operator** | 运维知识编码为持续调谐（Controller + CRD）。CoreOS 于 2016-11 提出；早期依赖 TPR，CRD 成熟后成为主路。[15][36] |
-
-集群里许多「高级能力」并不是突然写进内核的：有人用 CRD 教集群认识一个新对象，再写一个 controller 去实现它。Deployment 让「三个相同的 Web 副本」保持存活；Operator 让「这个有状态系统以专家期望的方式保持存活」——二者跑的是**同一个调谐循环**，只是「收敛什么」换成了领域知识。[15][36]
-
-> **工程含义**：先统一「如何描述、如何共识、如何在故障下收敛」，再让各领域填写「收敛什么」——「通用软件控制平面」不过是同一控制模型的外推。
+谱系史见 §2.2；此处只收工程含义：Deployment 维持「三个相同 Web 副本」；Operator 维持「该有状态系统按专家期望存活」——二者跑的是**同一个调谐循环**，区别只在「收敛什么」。先统一「如何描述、如何共识、如何在故障下收敛」，再让各领域填写内容——「通用软件控制平面」不过是同一控制模型的外推。[15][36]
 
 ---
 
@@ -607,6 +809,7 @@ backend apiservers
 | etcd / 控制面 | quorum 内不脑裂；L4 LB 稳定入口 | quorum 丢失停写；不替代备份；LB 单点仍拖垮入口 |
 | 工作负载自愈 | 替换实例、维持副本 | 修不好错误配置、业务 bug、容量不足[13] |
 | 静态稳定 | 控制面短失联时维持存量服务 | 无控制面时无限期扩缩 / 调度 / 发布 |
+| 网络合同（§7.4） | 扁平 Pod IP + Service 虚入口的模型；CIDR 账本由控制面/IPAM 划定 | 不自带某一种 CNI；CIDR 重叠 / 耗尽；策略插件不支持时 NetworkPolicy「写了无效」 |
 
 > **公式**：高可用 ≈ 正确的一致性边界 × 分层冗余 × 正确的期望声明 × 合理的容量与探针。
 
@@ -619,6 +822,10 @@ backend apiservers
 5. LB 双活或云托管
 6. 控制面与 LB 跨故障域
 7. 监控后端状态与延迟（常受 etcd 牵动）
+8. RBAC 默认开启；应用使用专用 ServiceAccount + 最小 Role/Binding
+9. 集群内 UI（若部署）仅用短期 Token，勿裸露公网；新装注意 Dashboard 已归档停维
+10. Label 上线前完成 §5.3.5 六问审计；勿把无消费者 / 高基数键写进公共契约；指标侧用 kube-state-metrics allowlist 显式放开
+11. Pod / Service / Node 三类 CIDR 事先划定且互不重叠；按节点规模与 Pod 密度核算 `--cluster-cidr` 与 `--node-cidr-mask-size`；CNI 须兑现扁平可达合同，NetworkPolicy 须选支持策略的插件
 
 ---
 
@@ -627,8 +834,8 @@ backend apiservers
 | 层次 | 命题 | 要点 |
 |------|------|------|
 | **上篇** | 时代与谱系 | 云可编程 × 容器不可变 × 复杂度下沉；Borg/Omega 经验外溢，非 Borg 开源版；CNCF 治理 + 可插拔接口使其成为默认底座[2][6] |
-| **中篇** | 可久约束 | 一份真相 · API 松耦合 · **同一个调谐循环** · 静态稳定 · Platform for Platform[11][12][19] |
-| **下篇** | 工程工艺 | L1–L5 分层 HA；L4 入口；CRD/Operator 外推；边界清晰[13][25] |
+| **中篇** | 可久约束 | 一份真相 · API 松耦合 · **Label/Selector 分组（公共契约）** · **同一个调谐循环** · 静态稳定 · **网络合同与 CIDR 账本** · Platform for Platform[11][12][19][46][54][57] |
+| **下篇** | 工程工艺 | L1–L5 分层 HA；L4 入口 + **RBAC**；CRD/Operator 外推；边界清晰[13][25][49] |
 
 | 偏废 | 后果 |
 |------|------|
@@ -638,7 +845,7 @@ backend apiservers
 
 > **收束**  
 > Docker 把软件变成标准集装箱；Kubernetes 把「如何调度这些箱子」写成云原生的共同语言。  
-> 接受「故障是常态」的生产假设；守住「一份真相、同一循环、静态稳定」；把原则落成「分层高可用与可扩展控制平面」。  
+> 接受「故障是常态」；守住「一份真相、查询式分组（公共契约）、同一循环、静态稳定」；把扁平网络合同与互不重叠的地址账本交给 CNI 兑现；把原则落成「分层高可用、受控入口与可扩展控制平面」。  
 > 舵手之意，不在无风浪，而在有原则可依、有工艺可操，于故障中仍能指向可用。
 
 ---
@@ -692,3 +899,20 @@ backend apiservers
 | [43] | Kubernetes Documentation, *Service*. https://kubernetes.io/docs/concepts/services-networking/service/ | ClusterIP、EndpointSlice、kube-proxy |
 | [44] | Kubernetes Documentation, *Nodes*. https://kubernetes.io/docs/concepts/architecture/nodes/ | Ready=`Unknown`；默认约 5 分钟后驱逐 |
 | [45] | Kubernetes Documentation, *Taints and Tolerations*. https://kubernetes.io/docs/concepts/scheduling-eviction/taint-and-toleration/ | `unreachable` 污点；默认 `tolerationSeconds=300` |
+| [46] | Kubernetes Documentation, *Labels and Selectors*. https://kubernetes.io/docs/concepts/overview/working-with-objects/labels/ | 核心分组原语；等值 / 集合选择器；key 名称段 ≤63、前缀 ≤253、value ≤63；非识别信息用 Annotation |
+| [47] | Kubernetes Documentation, *Annotations*. https://kubernetes.io/docs/concepts/overview/working-with-objects/annotations/ | 不可用于 Selector；值可结构化；单对象全部注解合计通常 ≤ 256 KiB |
+| [48] | Kubernetes API, *LabelSelector*. https://kubernetes.io/docs/reference/kubernetes-api/definitions/label-selector-v1-meta/ | `matchLabels` 与 `matchExpressions` AND；空匹配全部、null 匹配无（就该类型而言） |
+| [49] | Kubernetes Documentation, *Using RBAC Authorization*. https://kubernetes.io/docs/reference/access-authn-authz/rbac/ | Role / ClusterRole / Binding；Subject；RoleBinding 引用 ClusterRole |
+| [50] | Kubernetes Documentation, *Controlling Access to the Kubernetes API*；*Authorization*. https://kubernetes.io/docs/concepts/security/controlling-access/ ；https://kubernetes.io/docs/reference/access-authn-authz/authorization/ | 认证 → 授权 → 准入顺序；准入不挡只读；`system:masters` 警示 |
+| [51] | Kubernetes Documentation, *Service Accounts*. https://kubernetes.io/docs/concepts/security/service-accounts/ | 默认 SA；最小权限绑定 |
+| [52] | Kubernetes Documentation, *Deploy and Access the Kubernetes Dashboard*. https://kubernetes.io/docs/tasks/access-application-cluster/web-ui-dashboard/ | 非默认安装；Bearer Token；**项目已归档停维**，新装可考虑 Headlamp |
+| [53] | Kubernetes Dashboard（归档说明 / 访问控制）. https://github.com/kubernetes/dashboard ；历史访问控制说明见项目文档 | UI 作 apiserver 代理；权限复用 RBAC |
+| [54] | Kubernetes Documentation, *Recommended Labels*. https://kubernetes.io/docs/concepts/overview/working-with-objects/common-labels/ | `app.kubernetes.io/*` 为推荐而非强制；`name` / `instance` / `version` / `component` / `part-of` / `managed-by` |
+| [55] | Kubernetes Blog, *kube-state-metrics goes v2.0* (2021-04-13). https://kubernetes.io/blog/2021/04/13/kube-state-metrics-v-2-0/ ；v2.10.0 release notes（默认不再暴露 label/annotation metrics）. https://github.com/kubernetes/kube-state-metrics/releases/tag/v2.10.0 ；cli：`--metric-labels-allowlist` | v2 起收紧 Label→指标映射；现行默认下 `kube_*_labels` 须 allowlist 才暴露；`*` 有严重性能影响 |
+| [56] | Grafana Labs / CNCF 等关于 Prometheus 高基数的实践综述（如 Grafana Blog *How to manage high cardinality metrics in Prometheus and Kubernetes*）. https://grafana.com/blog/how-to-manage-high-cardinality-metrics-in-prometheus-and-kubernetes/ | 无界标签值（user/session/request id）会笛卡尔式放大时间序列；与 K8s 对象层基数是两层问题 |
+| [57] | Kubernetes Documentation, *Services, Load Balancing, and Networking*；*Cluster Networking*. https://kubernetes.io/docs/concepts/services-networking/ ；https://kubernetes.io/docs/concepts/cluster-administration/networking/ | 网络模型：每 Pod 唯一 IP、Pod↔Pod 无 NAT；CNI 兑现；Service / NetworkPolicy |
+| [58] | Kubernetes Documentation, *Cluster Networking*（地址分配段落）. https://kubernetes.io/docs/concepts/cluster-administration/networking/ | Pod / Service / Node 地址来源；三类范围勿重叠；双栈注意事项 |
+| [59] | Kubernetes Documentation, *Service ClusterIP allocation*. https://kubernetes.io/docs/concepts/services-networking/cluster-ip-allocation/ | ClusterIP 动态/静态分配；上下带策略降低碰撞 |
+| [60] | Kubernetes `nodeipam`（`pkg/controller/nodeipam`）. https://github.com/kubernetes/kubernetes/tree/master/pkg/controller/nodeipam | `--allocate-node-cidrs` / `--cluster-cidr` / `--node-cidr-mask-size`；滤除 Service 重叠区间 |
+| [61] | Kubernetes KEP-2593, *Multiple Cluster CIDRs*；`kubernetes-sigs/node-ipam-controller`. https://www.kubernetes.dev/resources/keps/2593/ ；https://github.com/kubernetes-sigs/node-ipam-controller | 多段 / 不连续 Pod CIDR；按节点选择器与 perNodeHostBits 划分 |
+| [62] | CNI Specification（containernetworking/cni）. https://www.cni.dev/docs/spec/ ；https://github.com/containernetworking/cni/blob/main/SPEC.md | 运行时↔插件合同（ADD/DEL/CHECK 等）；Kubernetes 经此调用网络插件 |
