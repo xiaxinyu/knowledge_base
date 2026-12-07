@@ -10,15 +10,7 @@
 
 按技术演进组织：目录 → 联邦 → OAuth / OIDC → JWT → SCIM → RBAC → IAM。
 
-**你们这套栈（一句话）：**  
-员工在 **Entra / Microsoft 365** 证明身份（常含 **Authenticator MFA**）→ **Keycloak** 作自研系统门岗并发自己的 **JWT** → 业务用 **OAuth2/OIDC + RBAC**。细节：**§13** 拼装；**§15.2** 员工侧认证；协议共性 **§7～9、§11**。
-
-| 先搞清 | 别搞混 |
-|--------|--------|
-| Office 365 / M365 = 办公套件；**Entra = 真正 IdP** | 「上了 Keycloak = Outlook 也改 Keycloak 登录」 |
-| MFA / Authenticator 配在 **Entra** | 在 Keycloak 再叠一套微软 MFA（Broker 用户通常不必） |
-| 业务 API 只验 **Keycloak** JWT（`iss`） | 登录走 Keycloak、验签却验 Entra token |
-| 权限优先 Entra **App roles** → 映射 Keycloak 角色 | 把用户**全量 groups** 塞进 token 当权限 |
+**与本文落地相关的产品栈：** Microsoft Entra ID / Microsoft 365（员工认证，常含 Authenticator MFA，§15.2）→ Keycloak Identity Brokering（§13）→ 业务 OIDC Client 使用 Keycloak 签发的 JWT 做 RBAC（§13.5、§11）。协议基础见 §7～9。
 
 **关键词：** Keycloak；Entra ID；Microsoft 365 / Office 365；Microsoft Authenticator；MFA；Conditional Access；OAuth 2.1；PKCE；OIDC；JWT；RBAC；Identity Brokering；Realm；IAM
 
@@ -56,13 +48,13 @@
   - [补注：RBAC 解决什么——和 OAuth scope 怎么叠](#补注rbac-解决什么和-oauth-scope-怎么叠)
 - [12. IAM 与 IDaaS](#12-iam-与-idaas)
 - [13. Keycloak](#13-keycloak)
-  - [13.1 核心对象](#131-核心对象)
-  - [13.2 你们这套栈怎么叠](#132-你们这套栈怎么叠)
+  - [13.1 核心概念（官方术语）](#131-核心概念官方术语)
+  - [13.2 Identity Brokering](#132-identity-brokering)
   - [13.3 OIDC 端点](#133-oidc-端点)
-  - [13.4 业务应用接入（授权码 + PKCE）](#134-业务应用接入授权码--pkce)
-  - [13.5 JWT 里角色长什么样（对接 RBAC）](#135-jwt-里角色长什么样对接-rbac)
-  - [13.6 案例：Office 365 / Entra 登录 → Keycloak → 业务 RBAC](#136-案例office-365--entra-登录--keycloak--业务-rbac)
-  - [13.7 运维与常见坑](#137-运维与常见坑)
+  - [13.4 创建与配置 OIDC Client](#134-创建与配置-oidc-client)
+  - [13.5 Token 中的角色映射](#135-token-中的角色映射)
+  - [13.6 对接 Microsoft Entra ID / Microsoft 365](#136-对接-microsoft-entra-id--microsoft-365)
+  - [13.7 常见误配](#137-常见误配)
   - [13.8 适用边界](#138-适用边界)
 - [14. 选型与安全基线](#14-选型与安全基线)
   - [14.1 协议与合同对照](#14-1-协议与合同对照)
@@ -205,31 +197,11 @@ flowchart TB
 
 ### 0.6 怎么读
 
-**两条读法（选一条）：**
+- **现网（Keycloak + Entra/M365）：** [§13](#13-keycloak)（Brokering、Client、token 角色、接 Entra）→ [§15.2](#15-2-microsoftentra-id--microsoft-365-认证)（员工认证与 Authenticator）→ 必要时回 §7～9、§11。  
+- **按协议演进：** §1→§12，再进 §13 / §15。  
+- **安全清单：** §14.4。
 
-| 你的情况 | 路径 |
-|----------|------|
-| 就要搞懂**公司现网栈** | **§13.2 → §13.6 → §15.2 → §13.5/13.7**；卡住再回 §7～9、§11 |
-| 要从协议**按演进学** | §1→§12 顺序读；落到产品时进 §13 / §15 |
-| 时间紧 | **摘要表 → §13.6 时序图 → §14.4 清单** |
-
-**本章最容易卡的四处（对照摘要表）：**
-
-1. **名字：** 登录 Office 365 ≠ Office 另有一套认证，背后是 Entra（§15.2.1）。  
-2. **分层：** Authenticator MFA 在 Entra；Keycloak 信上游结果（§15.2.5、§13.6）。  
-3. **验签：** 业务只信 Keycloak 的 `iss` / JWKS（§13.5、§13.7）。  
-4. **授权：** OAuth scope ≠ 业务菜单权限；细权看 RBAC / 角色 claim（§11、§13.5）。
-
-**练什么：**
-
-| 练 | 目的 |
-|----|------|
-| Entra + Authenticator 真实登录一次 | 看清 MFA 发生在哪一层 |
-| Keycloak Broker → 业务拿 JWT | 端到端（§13.6） |
-| 解码 access token 看 `realm_access` | 对接 RBAC |
-| 微信等开放平台（对照） | 感受「非标准 OIDC」 |
-
-Implicit、Password：**只当反例，不要照做。**
+Implicit、Password：只作反例，不要新做。
 
 ### 0.7 容易漏的几件事
 
@@ -885,7 +857,7 @@ flowchart LR
 
 **无状态 vs 可撤销：** 自包含 JWT access 难「立刻作废」→ 短过期 + refresh 轮换，或黑名单/版本号（原文 Redis），或改不透明 token + 内省；进阶还有 DPoP / mTLS 发送方约束。
 
-**Keycloak 提示：** 业务 API 验的是 Keycloak 签发的 access token（`iss` 指向 `/realms/{realm}`），角色多在 `realm_access` / `resource_access`；样例与 Entra Broker 分工见 [§13.5～13.6](#135-jwt-里角色长什么样对接-rbac)。
+**Keycloak：** 业务 API 验 Keycloak 签发的 access token（`iss` → `/realms/{realm}`）；角色默认在 `realm_access` / `resource_access`（官方 Role mappings）。见 [§13.5](#135-token-中的角色映射)、接 Entra 见 [§13.6](#136-对接-microsoft-entra-id--microsoft-365)。
 
 
 ## 10. SCIM
@@ -1010,7 +982,7 @@ flowchart LR
 
 **何时不够：** 权限取决于资源属性（密级、部门、协作关系）→ 考虑 **ABAC / ReBAC**（§14.2）。互斥角色（出纳≠会计）是 RBAC2/3 的约束，别只建「大而全超级角色」。
 
-**Keycloak：** realm role ≈ 人格，client role ≈ API 权限点；先从 JWT claim 做 RBAC，再考虑 Authorization Services。见 [§13.5](#135-jwt-里角色长什么样对接-rbac)。
+**Keycloak：** realm role ≈ 人格，client role ≈ API 权限点；先从 JWT claim 做 RBAC，再考虑 Authorization Services。见 [§13.5](#135-token-中的角色映射)。
 
 
 ## 12. IAM 与 IDaaS
@@ -1062,99 +1034,125 @@ IAM主要分为以下几种类型：
 
 ## 13. Keycloak
 
-Keycloak 是开源 **IdP / IAM**（Red Hat 主导，现属 IBM 生态）：统一登录、发 **OIDC / OAuth 2.0 / SAML**、接目录、做身份代理。当前发行版默认 **Quarkus**。[官方文档](https://www.keycloak.org/documentation)
+[Keycloak](https://www.keycloak.org/) 是开源 **单点登录 / IAM** 服务器：用 **OpenID Connect、OAuth 2.0、SAML** 保护 Web 与 REST 应用；可联邦 LDAP/AD；可把认证委托给外部 IdP（Identity Brokering）或社交登录。当前发行版基于 **Quarkus** 运行。权威文档：
 
-**本章回答：** 自研系统怎么以 Keycloak 为门岗，接上 Entra/Office 365，再用 JWT 做 RBAC。  
-**本章不回答：** Outlook/Teams 怎么登录（那是 Entra，见 [§15.2](#15-2-microsoftentra-id--microsoft-365-认证)）；OAuth/OIDC 协议课（见 §7～8）。
+- [Documentation 总览](https://www.keycloak.org/documentation)
+- [Server Administration Guide](https://www.keycloak.org/docs/latest/server_admin/)（概念、Realm、Client、Brokering、角色）
+- [Securing apps · OIDC](https://www.keycloak.org/securing-apps/oidc-layers)（应用对接端点）
+- [Authorization Services](https://www.keycloak.org/docs/latest/authorization_services/)（细粒度授权，可选）
 
-| 小节 | 你带走什么 |
-|------|------------|
-| 13.1 | Realm / Client / 角色对象 |
-| 13.2 | **总图：谁认证、谁发 JWT、谁做 RBAC** |
-| 13.3～13.4 | 端点与授权码 + PKCE |
-| 13.5 | JWT 里角色 claim 怎么读 |
-| 13.6 | **端到端案例（含 Authenticator）** |
-| 13.7～13.8 | 坑与边界 |
+官方功能摘要（Server Admin · Features）：浏览器 SSO / 单点登出；OIDC / OAuth 2.0 / SAML；**Identity Brokering**；Social Login；**User Federation**（LDAP/AD）；Admin / Account Console；主题；灵活认证（含 passkey、口令、证书、step-up）；双因素（passkey、恢复码、TOTP/HOTP）；Token / Protocol mappers；SPI 扩展等。
 
-协议共性 §7～9、§11；员工 MFA / Authenticator 细节 [§15.2](#15-2-microsoftentra-id--microsoft-365-认证)。
+> 产品形态：Keycloak 是**独立认证服务器**。应用把浏览器重定向到 Keycloak；应用**看不到用户密码**，只拿到经签名的 identity / access token（或 SAML assertion）。见 Server Admin · *Basic Keycloak operations*。
 
-### 13.1 核心对象
+### 13.1 核心概念（官方术语）
 
-| 对象 | 含义 | 类比 |
-|------|------|------|
-| **Realm** | 一套隔离的用户、客户端、角色、IdP 配置 | Entra 里的「一个租户空间」 |
-| **User** | 人（或服务账号主体） | 员工账号 |
-| **Client** | 接入的应用 / API | Entra App registration |
-| **Realm role** | 跨应用通用角色 | `admin`、`finance` |
-| **Client role** | 只属于某个 Client 的权限点 | `orders-api` 上的 `refund` |
-| **Group** | 用户集合，常挂角色 | 部门 / 项目组 |
-| **Identity Provider** | 上游登录源（Broker） | 「用 Office 365 登录」按钮背后的 Entra |
-| **User Federation** | 把 LDAP/AD 当用户库同步/校验 | 本地 AD 花名册 |
+下列定义摘自 Server Admin · *Core concepts and terms*（表述压缩，含义以官网为准）：
 
-客户端类型（控制台 **Client authentication**）：
+| 术语 | 官方含义 |
+|------|----------|
+| **Realm** | 管理一组用户、凭证、角色、组的隔离空间；用户登录到某个 realm |
+| **User** | 可登录主体；可有属性、组、角色 |
+| **Credentials** | 用于验证身份的数据（密码、OTP、证书等） |
+| **Role** | 用户类别（如 `admin`、`employee`）；应用常按角色授权 |
+| **User role mapping** | 用户与角色的绑定；可写入 token |
+| **Composite role** | 可包含其他角色的复合角色 |
+| **Group** | 用户集合；可挂属性与角色，成员继承 |
+| **Client** | 请求 Keycloak 认证用户的实体（多数是应用/服务）；也可只为了拿 token 调其他服务 |
+| **Client role** | 某 Client 自己的角色命名空间 |
+| **Client scope** | 可复用的 protocol mapper / role scope 配置；也可配合 `scope` 参数 |
+| **Protocol mapper** | 定制写入 OIDC token / SAML assertion 的声明 |
+| **Identity token / Access token** | OIDC 身份令牌 / 访问令牌 |
+| **Service account** | 每个 Client 内置的服务账号，可拿专属 access token（Client Credentials） |
+| **Direct grant** | 客户端用 REST 直接代用户换 token（即密码模式类能力） |
+| **User federation provider** | 对接外部用户库（LDAP/AD），校验凭证并拉取身份 |
+| **Identity provider (IDP)** | 能认证用户的服务；Keycloak 自身也是 IdP |
+| **Identity provider federation / Brokering** | 把认证委托给外部 OIDC/SAML IdP 或社交登录 |
+| **Identity provider mapper** | 把上游 token/断言映射到本地用户属性、角色等 |
 
-| 开关 | 类型 | 典型 | 换票时 |
-|------|------|------|--------|
-| OFF | 公开客户端 | SPA、移动 App | **必须 PKCE**；无 `client_secret` |
-| ON | 机密客户端 | BFF、传统 Web、M2M | 可用 secret；用户登录仍建议 PKCE |
+**OIDC Client 能力开关（Admin Console · Capability Config，官方说明摘要）：**
 
-常用流开关：**Standard flow** = 授权码（默认要开）；**Service account roles** = Client Credentials（机机）；**Direct access grants** = 密码模式（**勿对新系统打开**）；**Implicit** = 弃用。
+| 控制台项 | 含义 |
+|----------|------|
+| **Client authentication ON** | Confidential client（服务端可保管 secret） |
+| **Client authentication OFF** | Public client（SPA 等；靠精确 redirect URI，勿塞 secret） |
+| **Standard Flow** | 允许 Authorization Code Flow |
+| **Direct Access Grants** | 允许 Direct Access Grants（密码类直授） |
+| **Implicit Flow** | 允许 Implicit（现代应用勿开） |
+| **Service account roles** | 允许 Client Credentials Grant |
+| **PKCE method** | 要求的 PKCE 挑战方法（防授权码被截获后换票） |
+| **Valid Redirect URIs** | 回调白名单；生产勿用任意 `*` |
 
-### 13.2 你们这套栈怎么叠
+### 13.2 Identity Brokering
 
-人话：员工仍用 **Office 365 / Entra 工作账号**证明「我是谁」；**Keycloak** 当公司应用的统一门岗，对外发自己的 **JWT**；业务用 JWT 里的角色做 **RBAC**。OAuth2/OIDC 是门岗用的协议，不是第三套登录产品。
+官方定位：用户不必把凭证交给某个业务 realm 本地库；Keycloak 展示已配置的外部 IdP，用户在上游认证后，Keycloak **导入/链接用户**，并**签发自己的 token** 给业务 Client。业务 Client 只需信任 Keycloak，不必理解上游协议细节。见 Server Admin · *Identity brokering* / Red Hat 文档 *Integrating identity providers*。
+
+**官方描述的主流程（压缩）：**
+
+1. 未认证用户访问受保护资源。  
+2. Client 把用户重定向到 Keycloak。  
+3. Keycloak 登录页列出已配置 IdP（或默认 IdP / `kc_idp_hint`）。  
+4. 用户选择 IdP → Keycloak 向该 IdP 发起认证并重定向。  
+5. 用户在上游完成认证（含上游 MFA）。  
+6. 上游带着认证响应回到 Keycloak；Keycloak 校验后做 **identity federation**（无则建用户）或 **account linking**。  
+7. Keycloak 完成本地认证会话，向 Client **签发 Keycloak 自己的 token**。  
+8. Client 用该 token 访问资源。
 
 ```mermaid
-flowchart TB
-  U[员工] --> Auth[Microsoft Authenticator<br/>第二因素]
-  U --> Entra[Entra ID<br/>员工身份 + MFA 策略]
-  Auth <--> Entra
-  U --> App[业务 SPA / 后台]
-  App -->|① OIDC 授权码+PKCE| KC[Keycloak<br/>门岗 · 发业务 JWT]
-  KC -->|② Broker 跳转登录| Entra
-  Entra -->|③ 已认证回跳| KC
-  KC -->|④ access / id_token| App
-  App -->|⑤ 读角色 claim| RBAC[应用 RBAC]
-  API[业务 API] -->|Bearer · 验 Keycloak JWKS| KC
-  Mail[Outlook / Teams] -->|不经 Keycloak| Entra
+sequenceDiagram
+  actor U as User
+  participant App as Client (RP)
+  participant KC as Keycloak
+  participant IdP as External IdP
+  U->>App: 访问受保护资源
+  App->>KC: 重定向认证
+  KC->>U: 选择 Identity Provider
+  U->>IdP: 上游登录（可含 MFA）
+  IdP->>KC: 认证响应 / token
+  KC->>KC: 校验 · 导入或链接用户 · 映射
+  KC->>App: 签发 Keycloak token
 ```
 
-| 组件 | 在栈里的职责 |
-|------|----------------|
-| **Entra / Office 365** | 员工身份真相；密码 + **Authenticator MFA**（或通行密钥等）；邮箱/Teams 仍直接信 Entra（§15.2） |
-| **Keycloak** | 自研/第三方业务的 OP；Broker 到 Entra；签发 realm 自己的 token |
-| **OAuth2 / OIDC** | 浏览器拿 code、服务端换 token 的合同 |
-| **JWT** | access / ID token 的编码；API 验签 |
-| **RBAC** | 读 token 里的 `realm_access` / `resource_access`（或映射后的权限表）做细粒度控制 |
+两种接外部目录/身份的官方能力（勿混用概念）：
 
-两种常见接法（二选一或混用）：
+| 能力 | 用途 |
+|------|------|
+| **Identity Brokering** | 认证发生在外部 OIDC/SAML/社交 IdP；Keycloak 当中间 IdP |
+| **User Federation** | Keycloak 直连 LDAP/AD 等用户存储校验账密、同步用户 |
 
-1. **Broker（最常见）：** Keycloak → Identity providers → 添加 **OpenID Connect**（或内置 Microsoft/Azure AD 类提供者）指向 Entra。用户点「Office 365 登录」→ 跳 Entra → 回到 Keycloak → Keycloak 建/更新本地用户并签发**自己的** JWT。  
-2. **User Federation：** Keycloak 直连 LDAP/AD。纯云 Entra、无本地 AD 时通常用 Broker，而不是硬撑 LDAP。
-
-> **边界（最容易卡）：** Outlook / Teams / Azure Portal → **只走 Entra**（§15.2）。自研 ERP/后台 → **走 Keycloak**（可再 Broker 到 Entra）。不要指望「上了 Keycloak，Office 客户端也改成 Keycloak 登录」。
-
-读完总图 → 直接看 [§13.6 案例](#136-案例office-365--entra-登录--keycloak--业务-rbac)；员工侧密码 + Authenticator 细节再进 §15.2。
+行业常见落地（自研多系统 + 公司已用 Microsoft 365）：业务 Client → Keycloak（Broker）→ **Microsoft Entra ID**；Outlook/Teams 仍直连 Entra，不经 Keycloak。步骤见 [§13.6](#136-对接-microsoft-entra-id--microsoft-365)；微软侧认证见 [§15.2](#15-2-microsoftentra-id--microsoft-365-认证)。
 
 ### 13.3 OIDC 端点
 
-`{realm}` 换成你们的 realm 名：
+应用对接时优先拉 Discovery（[Securing apps · OIDC](https://www.keycloak.org/securing-apps/oidc-layers)）：
 
-| 用途 | 路径 |
-|------|------|
-| Discovery | `/realms/{realm}/.well-known/openid-configuration` |
-| 授权 | `/realms/{realm}/protocol/openid-connect/auth` |
-| 换票 | `/realms/{realm}/protocol/openid-connect/token` |
-| JWKS | `/realms/{realm}/protocol/openid-connect/certs` |
-| UserInfo | `/realms/{realm}/protocol/openid-connect/userinfo` |
-| 登出 | `/realms/{realm}/protocol/openid-connect/logout` |
+```text
+{base}/realms/{realm-name}/.well-known/openid-configuration
+```
 
-### 13.4 业务应用接入（授权码 + PKCE）
+相对路径（`{realm-name}` 换成 realm；根为 Keycloak 对外 base URL）：
 
-1. Realm → **Clients** → Create；登记精确 **Valid redirect URIs**。  
-2. SPA：Client authentication = OFF，强制 **PKCE S256**；带后端：ON + 建议仍用 PKCE。  
-3. 打开 Standard flow。  
-4. 授权请求示意：
+| 端点 | 路径 | 用途 |
+|------|------|------|
+| Authorization | `/realms/{realm-name}/protocol/openid-connect/auth` | 浏览器认证 / 授权码 |
+| Token | `/realms/{realm-name}/protocol/openid-connect/token` | code 换 token、刷新、Client Credentials 等 |
+| UserInfo | `/realms/{realm-name}/protocol/openid-connect/userinfo` | 用户声明（Bearer） |
+| Logout | `/realms/{realm-name}/protocol/openid-connect/logout` | 登出 |
+| Certs (JWKS) | `/realms/{realm-name}/protocol/openid-connect/certs` | 验签公钥 |
+| Revoke | `/realms/{realm-name}/protocol/openid-connect/revoke` | RFC 7009 撤销 |
+| Introspection | `/realms/{realm-name}/protocol/openid-connect/token/introspect` | 令牌自省（机密客户端） |
+
+Server Admin 还列出 Device、CIBA、backchannel-logout 等扩展端点，按需查同一章 *Keycloak server OIDC URI endpoints*。
+
+### 13.4 创建与配置 OIDC Client
+
+官方步骤（Server Admin · *Creating an OpenID Connect client*）：
+
+1. **Clients** → **Create client** → Client type = OpenID Connect。  
+2. 填写 **Client ID** → Save。  
+3. **Settings**：配置 **Valid Redirect URIs**（必填；生产用精确 URI）、Web Origins（CORS）等。  
+4. **Capability Config**：按客户端类型打开 Standard Flow；Public 客户端关 Client authentication，并配置 **PKCE**；机密后端可开 Client authentication；机机开 **Service account roles**。  
+5. 浏览器授权码示例：
 
 ```text
 https://keycloak.example.com/realms/acme/protocol/openid-connect/auth
@@ -1168,115 +1166,122 @@ https://keycloak.example.com/realms/acme/protocol/openid-connect/auth
   &code_challenge_method=S256
 ```
 
-5. 回调 `code` → POST `/token`（`grant_type=authorization_code` + `code_verifier`）。  
-6. 用 JWKS 验 **ID Token**；API 只收 **access token**（见 §9）。
+6. 回调 `code` → `POST .../token`（`grant_type=authorization_code`，Public 客户端带 `code_verifier`）。  
+7. 用 realm JWKS 校验 token；API 资源服务器校验 **access token**（见 §9）。
 
-机机：机密客户端勾选 **Service account roles**，`grant_type=client_credentials`，给服务账号最小 client/realm 角色。
+库与适配说明见 [Securing applications](https://www.keycloak.org/guides#securing-applications-and-services)。
 
-### 13.5 JWT 里角色长什么样（对接 RBAC）
+### 13.5 Token 中的角色映射
 
-Keycloak 默认（内置 `roles` client scope）把角色放进 **access token**：
+Server Admin · *Role mappings in the token*：
+
+- 默认 **Realm roles** → access token 的 `realm_access`。  
+- 默认 **Client roles** → `resource_access`。  
+- 实际进入 token 的角色 = **用户已有角色** ∩ **该 Client 的 role scope mappings**。  
+- 用户若属某些 **Group**，组上角色一并生效；**Composite role** 在 token 中展开为子角色列表。  
+- 内置 client scope **`roles`**（realm 默认 client scope）含 protocol mapper：`realm roles`、`client roles`、`audience resolve`。默认角色写入 **access token**（及 introspection）；ID Token 是否带角色可在 mapper 中改。
+
+官网示例形态：
 
 ```json
 {
-  "iss": "https://keycloak.example.com/realms/acme",
-  "sub": "f:…:user-uuid",
-  "aud": "account",
-  "realm_access": { "roles": ["employee", "finance"] },
-  "resource_access": {
-    "orders-api": { "roles": ["order:read", "order:refund"] }
+  "realm_access": {
+    "roles": ["role1", "role2"]
   },
-  "email": "ada@contoso.com"
+  "resource_access": {
+    "target-client1": {
+      "roles": ["target-client1-role"]
+    },
+    "account": {
+      "roles": ["manage-account", "manage-account-links"]
+    }
+  }
 }
 ```
 
-| Claim | 含义 | 应用怎么用 |
-|-------|------|------------|
-| `realm_access.roles` | 全 realm 通用角色 | 跨应用人格：`admin`、`employee` |
-| `resource_access.<clientId>.roles` | 某 Client 下的角色 | 该 API 的细权限 |
-| `iss` / `aud` / `exp` | 签发方、受众、过期 | **必须校验**；勿只解码不验签 |
-| `sub` | 稳定用户标识 | 本地用户表主键映射 |
+业务 RBAC：验签后读上述 claim（或你们用 Protocol mapper 改过的 claim 名）。需要 Keycloak 侧资源/策略引擎时再启用 [Authorization Services](https://www.keycloak.org/docs/latest/authorization_services/)，与「先吃透 token 角色」是两条路径。
 
-实践建议：
+### 13.6 对接 Microsoft Entra ID / Microsoft 365
 
-- **Realm role** = 少而稳的人格；**Client role** = 各 API 权限点。  
-- 可用 **Composite role** 把多个 client role 打成一包人格。  
-- 网关/服务：验签 JWKS → 读角色 → 执行 §11 的菜单/数据权限。  
-- 若要用 Keycloak **Authorization Services**（资源/策略/UMA）做中央判决，那是进阶能力；多数业务先吃透 token 角色即可。[Authorization Services](https://www.keycloak.org/docs/latest/authorization_services/)
+目标：员工用公司 Microsoft 工作账号登录自研应用；**认证在 Entra**（可含 Microsoft Authenticator MFA，见 §15.2）；**业务只验证 Keycloak 签发的 token**。
 
-### 13.6 案例：Office 365 / Entra 登录 → Keycloak → 业务 RBAC
+Keycloak 侧有两条官方入口，企业接 Entra 时都常见：
 
-**目标：** 员工用公司 Microsoft 账号进自研 ERP；ERP 不存密码；权限看 Keycloak 角色。
+| 方式 | 官方入口 | 说明 |
+|------|----------|------|
+| **Microsoft** 社交/微软提供者 | Identity Providers → **Microsoft** | 按文档在 Azure **App registrations** 登记 Redirect URI，回填 Client ID / Secret。[Server Admin · Microsoft](https://www.keycloak.org/docs/latest/server_admin/#microsoft) |
+| **OpenID Connect v1.0** | Identity Providers → **OpenID Connect v1.0** | 通用 OIDC Broker；可填 Discovery / Authorization / Token / JWKS 等。接 Entra 时 Discovery 常用：`https://login.microsoftonline.com/{tenant}/v2.0/.well-known/openid-configuration` |
+
+**Redirect URI 形态（Brokering）：**
+
+```text
+https://{keycloak-host}/realms/{realm}/broker/{alias}/endpoint
+```
+
+`{alias}` 为 IdP 别名；以 Admin Console 该 IdP 页顶部显示的 Redirect URI 为准（先建 IdP 再复制到 Entra）。
+
+**Entra（Azure）侧（与官网 Microsoft 提供者步骤一致，并补齐租户级字段）：**
+
+1. [Entra admin center](https://entra.microsoft.com/) → **App registrations** → New registration。  
+2. Redirect URI 选 **Web**，粘贴 Keycloak 给出的 Broker Redirect URI。  
+3. **Certificates & secrets** 新建 client secret；记下 **Application (client) ID**、**Directory (tenant) ID**、secret Value。  
+4. 登录所需权限/scope 至少覆盖 OIDC 登录（如 `openid` `profile` `email`）。  
+5. 授权声明：优先在应用中定义 **App roles** 并赋给用户/组；若导出 `groups` claim，注意 Entra 对组数量有 **overage** 行为（组过多时 token 内组列表会被省略，需改 Graph 查询或减少声明）。Keycloak **不会**自动替你补拉被省略的组。
+
+**Keycloak 侧（OIDC IdP 示例字段）：**
+
+| 项 | 典型值 |
+|----|--------|
+| Alias | 如 `entra`（进入 redirect 路径） |
+| Discovery endpoint | `https://login.microsoftonline.com/{tenant}/v2.0/.well-known/openid-configuration` |
+| Client ID / Secret | Entra 应用的 ID 与 secret |
+| Default Scopes | `openid email profile`（按需） |
+| Validate Signatures / JWKS | 建议开启并由 JWKS URL 取微软公钥 |
+
+**Identity provider mappers（官方能力）：** 把上游 claim 映到用户名、邮箱、**Claim to Role**（例如特定 app role / group object id → Keycloak realm/client role）。**Sync Mode = FORCE** 时，后续登录可强制用上游属性刷新（含邮箱信任等行为，见 IdP 配置说明）。
 
 ```mermaid
 sequenceDiagram
   actor U as 员工
-  participant ERP as ERP (RP)
+  participant App as 业务 Client
   participant KC as Keycloak
-  participant Entra as Entra ID
-  participant Auth as Microsoft Authenticator
-  U->>ERP: 打开受保护页
-  ERP->>KC: 302 /auth + PKCE
-  KC->>U: 显示「Office 365 登录」
-  U->>Entra: 工作账号 + 密码（或无密）
-  Entra->>Auth: MFA 推送 / 数字匹配 / TOTP
-  Auth->>U: 批准或输入验证码
-  U->>Entra: 完成第二因素
-  Entra->>KC: code / tokens（Broker 回跳）
-  KC->>KC: 建/更新用户 · 映射角色
-  KC->>ERP: redirect?code=
-  ERP->>KC: POST /token
-  KC->>ERP: access_token + id_token（JWT）
-  ERP->>ERP: 验签 · 读 realm_access / resource_access
+  participant Entra as Microsoft Entra ID
+  participant MA as Microsoft Authenticator
+  U->>App: 打开应用
+  App->>KC: OIDC 授权码 + PKCE
+  KC->>Entra: Broker 重定向
+  U->>Entra: 工作账号认证
+  Entra->>MA: 若策略要求 MFA
+  MA-->>Entra: 批准 / TOTP
+  Entra->>KC: 回跳 Broker endpoint
+  KC->>KC: First broker login / 链接 · IdP mappers
+  KC->>App: Keycloak code → token（含角色 claim）
 ```
 
-> **要点：** MFA 发生在 **Entra**，不是 Keycloak。Keycloak 只收到「上游已认证」的结果；业务 JWT 里通常也不会单独出现「Authenticator 已通过」字段——信任链是：业务信 Keycloak，Keycloak 信 Entra 会话。Authenticator 细节见 [§15.2.3](#15-23-认证因素与-microsoft-authenticator)。
+**验收（工程常识，对照官方模型）：**
 
-**Entra 侧（简述）：**
+- 禁用 Entra 账号后，无法再完成 Broker 登录换取新的 Keycloak 会话。  
+- Access token 的 `iss` 指向 Keycloak realm；API 用该 realm 的 JWKS 验签。  
+- 角色变更：改 Entra app role / Keycloak mapper 或 role mapping 后，需重新登录（或按你们 refresh / 会话策略）才能在新 token 中看到。
 
-1. Entra → App registrations → 注册应用（给 Keycloak Broker 用）。  
-2. 建 client secret（或证书）；记录 **Application (client) ID**、**Directory (tenant) ID**。  
-3. Redirect URI 填 Keycloak Broker 回调，形如：  
-   `https://keycloak.example.com/realms/acme/broker/entra/endpoint`  
-   （`entra` 为 IdP 别名，以控制台为准）  
-4. 权限/暴露：至少能完成 OIDC 登录（如 `openid`、`profile`、`email`）。授权模型优先 **App roles**，少依赖「用户所有组」进 token（组过多会被 Entra **省略 group claim**，Keycloak 不会自动去 Graph 拉回，易出现「能登录但没角色」）。
+### 13.7 常见误配
 
-**Keycloak 侧（简述）：**
+| 现象 / 做法 | 按官方模型应如何 |
+|-------------|------------------|
+| 打开 **Direct Access Grants**「图省事」 | 等同允许 Direct Grant；新系统默认应关，改走授权码 |
+| Public Client 塞 `client_secret` | Client authentication 保持 OFF + PKCE + 精确 Redirect URI |
+| 登录走 Keycloak Broker，API 却验 Entra access token | Client 拿到的是 **Keycloak** token；验 Keycloak `iss` / JWKS |
+| 依赖 Entra 全量 `groups` 进 token 再映射 | 注意 overage；改 App roles 或可控的 Claim to Role |
+| Client 勾选过宽的角色范围 | 使用 **Role scope mappings**，只放行该 Client 需要的角色 |
+| 只清应用 Cookie | 按 OIDC Logout / 会话管理清 Keycloak 会话；上游 Entra 登出按是否配置 IdP logout 决定 |
 
-1. Identity providers → 添加 **OpenID Connect**（或 Microsoft / Azure AD 类提供者）。  
-2. Authority / Discovery 指向该租户 v2 端点，例如：  
-   `https://login.microsoftonline.com/{tenant}/v2.0/.well-known/openid-configuration`  
-3. 填 Entra 的 client id/secret；开启 PKCE（若提供者支持）。  
-4. **Mappers：** 邮箱、姓名；把 Entra **app roles**（或精简后的组）映射到 Keycloak **realm/client roles**；同步模式常用强制刷新，使 Entra 撤权后下次登录即掉权。  
-5. 业务 Client（`erp-spa` / `orders-api`）按 §13.4 接入；API 验 Keycloak JWKS，**不要**改去验 Entra 的 token（除非你故意做成双发行方）。
-
-**验收：**
-
-- 仅 Entra 可登录的用户能进 ERP；禁用 Entra 账号后无法再换 Keycloak token。  
-- JWT 内角色与预期一致；改 Entra app role / Keycloak 映射后再次登录生效。  
-- API 拒绝篡改 token、过期 token、错误 `iss`/`aud`。
-
-### 13.7 运维与常见坑
-
-落地时优先排查下表前四行（验签层、角色来源、密钥、登出）。
-
-| 坑 | 正确做法 |
-|----|----------|
-| 打开 Direct access grants「图省事」 | 等同密码模式，别开 |
-| SPA 塞 `client_secret` | 改公开客户端 + PKCE |
-| 业务 API 验 Entra JWT、登录却走 Keycloak | 统一：业务只信 Keycloak `iss`；Entra 只当 Broker 上游 |
-| 靠 Entra 全量 `groups` 映射权限 | 用户组一多 claim 会空；改 App roles 或应用内组 |
-| Full scope allowed 乱开 | 显式 Role scope mapping，最小权限 |
-| 只清应用 Cookie、不清 Keycloak / Entra 会话 | 设计登出：应用会话 + Keycloak logout；上游 Entra SLO 按需 |
-
-高可用：多节点 + 共享 DB（及按版本文档配置缓存）；主题、密码策略、暴力检测、MFA、Admin REST API 按环境加固。
+集群、主题、密码策略、暴力检测、Admin REST 等见 Server Admin 对应章节；以当前发行版为准。
 
 ### 13.8 适用边界
 
-- **适合：** 自研多系统要统一 OP；必须 Broker Office 365；要开源可控、避免按 MAU 付 IdP。  
-- **不适合幻想：** 用 Keycloak 替换微软 365 客户端登录；或把 Keycloak 当业务数据库。  
-- **对照：** 全托管、少运维 → 直接 Entra 作业务 OP；要自建门岗 + 微软账号 → **Keycloak Broker Entra**（本章案例）。
-
+- **适合：** 需要自建 / 可控的 IdP；多应用统一 OIDC/SAML；Broker 到 Entra、LDAP 或其他 IdP；避免完全按 MAU 绑定单一商业 IDaaS。  
+- **不替代：** Microsoft 365 客户端（Outlook/Teams 等）的登录平面——它们直连 Entra。  
+- **对照：** 业务也愿意全部做 Entra App registration + MSAL → 可不用 Keycloak；要「自研统一门岗 + 微软账号」→ Keycloak Brokering（本节）。
 
 ## 14. 选型与安全基线
 
@@ -1400,16 +1405,7 @@ flowchart LR
 
 ### 15.2 Microsoft（Entra ID / Microsoft 365 认证）
 
-**和 §13 怎么分工：** §13 = Keycloak 门岗怎么接、JWT/RBAC 怎么用；**本节 = 员工在微软侧怎么被认证**（含 Authenticator）。先建立名字与分层，再碰 App registration。
-
-| 你要找 | 去哪 |
-|--------|------|
-| Office 365 和 Entra 谁干什么 | §15.2.1 |
-| 登录 + MFA 完整步骤 | §15.2.2～15.2.3 |
-| 谁强制必须刷 Authenticator | §15.2.4 |
-| 和 Keycloak 别双重 MFA | §15.2.5 |
-| authorize URL / MSAL | §15.2.6 |
-| 接到自研 ERP 的逐步配置 | [§13.6](#136-案例office-365--entra-登录--keycloak--业务-rbac) |
+本节依据 [Microsoft identity platform](https://learn.microsoft.com/entra/identity-platform/v2-overview)、[Entra MFA](https://learn.microsoft.com/entra/identity/authentication/concept-mfa-howitworks)、[Microsoft Authenticator](https://learn.microsoft.com/entra/identity/authentication/concept-authentication-authenticator-app)、[Microsoft 365 MFA](https://learn.microsoft.com/microsoft-365/admin/security-and-compliance/multi-factor-authentication-microsoft-365) 等官方材料，说明**员工在微软云上如何认证**。Keycloak 作为 Broker 接入 Entra 的配置见 [§13.6](#136-对接-microsoft-entra-id--microsoft-365)。
 
 #### 15.2.1 名字怎么叠：Office 365 · Microsoft 365 · Entra
 
@@ -1431,7 +1427,7 @@ flowchart TB
   Entra <--> Auth
 ```
 
-自研系统经 Keycloak Broker 复用的也是这套 **Entra + Authenticator**，总图见 [§13.2](#132-你们这套栈怎么叠)。
+自研系统经 Keycloak Broker 复用的也是这套 **Entra + Authenticator**，总图见 [§13.2](#132-identity-brokering)。
 
 #### 15.2.2 员工登录时实际发生了什么
 
@@ -1523,7 +1519,7 @@ flowchart TB
 | Keycloak 还要不要开自己的 OTP？ | 对「只允许微软账号登录」的用户通常**不必**再叠一层 Keycloak OTP，避免双重折磨；本地/破窗账号另说 |
 | 业务 API 怎么知道做过 MFA？ | 默认只信 Keycloak JWT；若合规要「认证强度」声明，需单独设计（映射 Entra `amr` 等进 Keycloak，或业务直接连 Entra）。多数企业 Broker 场景：**策略在 Entra 强制 MFA，业务只要求有效会话** |
 
-端到端案例仍见 [§13.6](#136-案例office-365--entra-登录--keycloak--业务-rbac)。
+端到端案例仍见 [§13.6](#136-对接-microsoft-entra-id--microsoft-365)。
 
 #### 15.2.6 应用注册与 Authorize URL（开发侧）
 
@@ -1594,7 +1590,7 @@ sequenceDiagram
 
 自研应用照抄骨架即可：换自己的 `client_id` / `redirect_uri` / `scope`（常先用 `openid profile offline_access` + 你的 API Audience）；库优先 [MSAL](https://learn.microsoft.com/entra/identity-platform/msal-overview)。Resource API 侧仍须验 **iss / aud / 签名 / exp**。
 
-与 Keycloak 对照：Entra 的 `/oauth2/v2.0/authorize` ≈ Keycloak 的 `/realms/{realm}/protocol/openid-connect/auth`；都是 **OIDC 授权码 + PKCE**（tenant ≈ realm）。若 Entra/Microsoft 365 只负责员工登录（含 Authenticator MFA）、自研系统统一走 Keycloak，用 **Identity Broker** 接法，完整案例见 [§13.6](#136-案例office-365--entra-登录--keycloak--业务-rbac)。
+与 Keycloak 对照：Entra 的 `/oauth2/v2.0/authorize` ≈ Keycloak 的 `/realms/{realm}/protocol/openid-connect/auth`；都是 **OIDC 授权码 + PKCE**（tenant ≈ realm）。若 Entra/Microsoft 365 只负责员工登录（含 Authenticator MFA）、自研系统统一走 Keycloak，用 **Identity Broker** 接法，完整案例见 [§13.6](#136-对接-microsoft-entra-id--microsoft-365)。
 
 ### 15.3 Google
 
@@ -1725,10 +1721,10 @@ sequenceDiagram
 | **飞书** | [open.feishu.cn/app](https://open.feishu.cn/app) | OAuth 2.0（可 PKCE） | authorize → user_access_token → 用户信息 |
 
 **建议练习顺序：**  
-1. 读 **§15.2**：弄清 Office 365 登录 = Entra +（常）**Authenticator MFA**；  
-2. 按 **§13.6** 搭通：Entra → Keycloak Broker → 业务 JWT / RBAC；  
-3. 对照 **§15.2.6** 读懂 authorize URL / MSAL；再用微信等对照非标准 OIDC。  
-对照 §14.4（redirect、`state`、PKCE、secret、登出）。
+1. 按 Keycloak 文档建 realm / OIDC client，打通授权码 + PKCE（§13.3～13.4）。  
+2. 按 §13.6 + 官网 Microsoft / OIDC IdP 接 Entra；对照 §15.2 完成一次含 Authenticator 的登录。  
+3. 解码 Keycloak access token，核对 `realm_access` / `resource_access`（§13.5）。  
+对照 §14.4。
 
 ---
 
@@ -1739,8 +1735,8 @@ sequenceDiagram
 2. **常见落地栈：** Entra/Microsoft 365 认证员工（常强制 **Authenticator MFA**，§15.2）→ Keycloak Broker → 业务 OIDC 拿 JWT → RBAC；细节 §13。  
 3. **SSO** 要设计登出；默认 **授权码 + PKCE**。  
 4. **JWT** 分清 ID / access / refresh；Keycloak 角色看 `realm_access` / `resource_access`。  
-5. **Entra groups 进 token 有数量上限**；权限映射优先 App roles。清单 §14.4。  
-6. **常见卡点：** 搞混 Office 365 与 Entra；MFA 配错层；业务验错 `iss`；用全量 groups 当权限。
+5. **Entra groups 进 token 有数量上限（overage）**；权限映射优先 App roles 或可控 Claim to Role。清单 §14.4。  
+6. **Keycloak 术语与端点以官网为准：** Server Admin + Securing apps（§13 已给链接）。
 
 
 ## 结束语
@@ -1766,7 +1762,7 @@ sequenceDiagram
 14. 微信开放平台登录指南 <https://developers.weixin.qq.com/doc/oplatform/Website_App/WeChat_Login/Wechat_Login.html>；QQ 互联 OAuth <https://wiki.connect.qq.com/oauth2-0%E5%BC%80%E5%8F%91%E6%96%87%E6%A1%A3/>；腾讯云 SSO 概览 <https://cloud.tencent.com/document/product/598/96014>  
 15. 支付宝获取会员信息 <https://opendocs.alipay.com/open/01emu5>；阿里云 IDaaS OIDC 接入 <https://help.aliyun.com/zh/idaas/eiam/developer-reference/integrate-sso-with-oidc>  
 16. 抖音网站登录授权 <https://developer.open-douyin.com/docs/resource/zh-CN/dop/develop/sdk/web-app/web/permission/>；飞书获取授权码 <https://open.feishu.cn/document/authentication-management/access-token/obtain-oauth-code>  
-17. Keycloak Securing Apps（OIDC 端点）：<https://www.keycloak.org/docs/latest/securing_apps/>  
+17. Keycloak Securing Apps · OIDC 端点：<https://www.keycloak.org/securing-apps/oidc-layers>  
 18. Microsoft 授权码流：<https://learn.microsoft.com/entra/identity-platform/v2-oauth2-auth-code-flow>
 19. Keycloak Server Admin（Identity Brokering / Roles）：<https://www.keycloak.org/docs/latest/server_admin/>  
 20. Keycloak Authorization Services：<https://www.keycloak.org/docs/latest/authorization_services/>  
