@@ -13,7 +13,7 @@
 | HTTP / HTTPS / HTTP/2 / HTTP/3 / QUIC（史） | [16](./16-http-protocol-chronicle.md) |
 | MQTT、弱网、MQTT over QUIC | [27](./27-mqtt-over-quic-treatise.md) |
 | gRPC / REST / 服务间怎么调 | [28](./28-http-rpc-microservice-communication-treatise.md) |
-| 登录、SSO、OAuth2、OIDC、SAML、CAS、JWT、LDAP、RBAC、IAM | [28b](./28b-identity-auth-sso-oauth-iam-treatise.md) |
+| 身份与访问：LDAP → SSO/CAS/SAML → OAuth/OIDC → IAM | [28b](./28b-identity-access-treatise.md) |
 
 ## 文稿
 
@@ -24,7 +24,7 @@
 | 16b | [TCP Message Framing](./16b-tcp-message-framing-treatise.md) | 字节流上如何切出消息 |
 | 27 | [MQTT over QUIC](./27-mqtt-over-quic-treatise.md) | 物联网语义；弱网可换 QUIC |
 | 28 | [Microservice Communication](./28-http-rpc-microservice-communication-treatise.md) | 比组合，不比四字对立 |
-| 28b | [Identity Auth · SSO / OAuth / IAM](./28b-identity-auth-sso-oauth-iam-treatise.md) | 身份栈：合同、令牌、目录、授权、平台 |
+| 28b | [Identity and Access](./28b-identity-access-treatise.md) | 身份与访问：目录、联邦、OAuth/OIDC、IAM |
 
 连读：`16` → `28` / `27`；身份与流量：`28` → [28a 入口](../20-architecture/edge/28a-haproxy-nginx-envoy-treatise.md) → `28b`。
 
@@ -39,5 +39,5 @@
 | 应用要消息、TCP 给字节流；粘包/半包同源；对策是 message framing | [16b](./16b-tcp-message-framing-treatise.md) |
 | MQTT 语义可不变；弱网下换的是传输——QUIC 压失联窗口与重连风暴 | [27](./27-mqtt-over-quic-treatise.md) |
 | 「HTTP vs RPC」比的是组合；慢常在序列化与连接模型；gRPC 也是 HTTP/2 | [28](./28-http-rpc-microservice-communication-treatise.md) |
-| 身份栈：SSO / OAuth / OIDC；含厂商实战（微软·Google·腾讯·阿里·字节官网对接） | [28b](./28b-identity-auth-sso-oauth-iam-treatise.md) |
+| 身份与访问：演进序 + 厂商实战（微软·Google·腾讯·阿里·字节） | [28b](./28b-identity-access-treatise.md) |
 
