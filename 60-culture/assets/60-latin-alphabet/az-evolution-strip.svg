@@ -1,0 +1,188 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1060" height="280" viewBox="0 0 1060 280">
+  <rect width="1060" height="280" fill="#F5EDE0"/>
+  <text x="530" y="28" text-anchor="middle" font-family="PingFang SC, Georgia, serif" font-size="16" font-weight="700" fill="#2E2620">26 字母 · 腓尼基 → 希腊 → 拉丁（象形 · 一字钩子）</text>
+  
+  <g transform="translate(20,40)">
+    <rect width="70" height="98" rx="6" fill="#FBF6EE" stroke="#C4B5A0"/>
+    <text x="35" y="22" text-anchor="middle" font-family="Georgia,serif" font-size="18" font-weight="700" fill="#2E2620">A</text>
+    <text x="35" y="48" text-anchor="middle" font-family="Segoe UI Historic, Noto Sans Phoenician, sans-serif" font-size="20" fill="#6B5A4A">𐤀</text>
+    <text x="35" y="68" text-anchor="middle" font-family="Georgia,serif" font-size="14" fill="#8A735A">Α→A</text>
+    <text x="35" y="88" text-anchor="middle" font-family="PingFang SC, sans-serif" font-size="11" fill="#2E2620">牛头·首</text>
+  </g>
+  <g transform="translate(98,40)">
+    <rect width="70" height="98" rx="6" fill="#FBF6EE" stroke="#C4B5A0"/>
+    <text x="35" y="22" text-anchor="middle" font-family="Georgia,serif" font-size="18" font-weight="700" fill="#2E2620">B</text>
+    <text x="35" y="48" text-anchor="middle" font-family="Segoe UI Historic, Noto Sans Phoenician, sans-serif" font-size="20" fill="#6B5A4A">𐤁</text>
+    <text x="35" y="68" text-anchor="middle" font-family="Georgia,serif" font-size="14" fill="#8A735A">Β→B</text>
+    <text x="35" y="88" text-anchor="middle" font-family="PingFang SC, sans-serif" font-size="11" fill="#2E2620">房屋·屋</text>
+  </g>
+  <g transform="translate(176,40)">
+    <rect width="70" height="98" rx="6" fill="#FBF6EE" stroke="#C4B5A0"/>
+    <text x="35" y="22" text-anchor="middle" font-family="Georgia,serif" font-size="18" font-weight="700" fill="#2E2620">C</text>
+    <text x="35" y="48" text-anchor="middle" font-family="Segoe UI Historic, Noto Sans Phoenician, sans-serif" font-size="20" fill="#6B5A4A">𐤂</text>
+    <text x="35" y="68" text-anchor="middle" font-family="Georgia,serif" font-size="14" fill="#8A735A">Γ→C</text>
+    <text x="35" y="88" text-anchor="middle" font-family="PingFang SC, sans-serif" font-size="11" fill="#2E2620">骆驼·驼</text>
+  </g>
+  <g transform="translate(254,40)">
+    <rect width="70" height="98" rx="6" fill="#FBF6EE" stroke="#C4B5A0"/>
+    <text x="35" y="22" text-anchor="middle" font-family="Georgia,serif" font-size="18" font-weight="700" fill="#2E2620">D</text>
+    <text x="35" y="48" text-anchor="middle" font-family="Segoe UI Historic, Noto Sans Phoenician, sans-serif" font-size="20" fill="#6B5A4A">𐤃</text>
+    <text x="35" y="68" text-anchor="middle" font-family="Georgia,serif" font-size="14" fill="#8A735A">Δ→D</text>
+    <text x="35" y="88" text-anchor="middle" font-family="PingFang SC, sans-serif" font-size="11" fill="#2E2620">门·门</text>
+  </g>
+  <g transform="translate(332,40)">
+    <rect width="70" height="98" rx="6" fill="#FBF6EE" stroke="#C4B5A0"/>
+    <text x="35" y="22" text-anchor="middle" font-family="Georgia,serif" font-size="18" font-weight="700" fill="#2E2620">E</text>
+    <text x="35" y="48" text-anchor="middle" font-family="Segoe UI Historic, Noto Sans Phoenician, sans-serif" font-size="20" fill="#6B5A4A">𐤄</text>
+    <text x="35" y="68" text-anchor="middle" font-family="Georgia,serif" font-size="14" fill="#8A735A">Ε→E</text>
+    <text x="35" y="88" text-anchor="middle" font-family="PingFang SC, sans-serif" font-size="11" fill="#2E2620">窗棂·窗</text>
+  </g>
+  <g transform="translate(410,40)">
+    <rect width="70" height="98" rx="6" fill="#FBF6EE" stroke="#C4B5A0"/>
+    <text x="35" y="22" text-anchor="middle" font-family="Georgia,serif" font-size="18" font-weight="700" fill="#2E2620">F</text>
+    <text x="35" y="48" text-anchor="middle" font-family="Segoe UI Historic, Noto Sans Phoenician, sans-serif" font-size="20" fill="#6B5A4A">𐤅</text>
+    <text x="35" y="68" text-anchor="middle" font-family="Georgia,serif" font-size="14" fill="#8A735A">Ϝ→F</text>
+    <text x="35" y="88" text-anchor="middle" font-family="PingFang SC, sans-serif" font-size="11" fill="#2E2620">钩·钩</text>
+  </g>
+  <g transform="translate(488,40)">
+    <rect width="70" height="98" rx="6" fill="#FBF6EE" stroke="#C4B5A0"/>
+    <text x="35" y="22" text-anchor="middle" font-family="Georgia,serif" font-size="18" font-weight="700" fill="#2E2620">G</text>
+    <text x="35" y="48" text-anchor="middle" font-family="Segoe UI Historic, Noto Sans Phoenician, sans-serif" font-size="20" fill="#6B5A4A">—</text>
+    <text x="35" y="68" text-anchor="middle" font-family="Georgia,serif" font-size="14" fill="#8A735A">—→G</text>
+    <text x="35" y="88" text-anchor="middle" font-family="PingFang SC, sans-serif" font-size="11" fill="#2E2620">骆驼加钩·钩</text>
+  </g>
+  <g transform="translate(566,40)">
+    <rect width="70" height="98" rx="6" fill="#FBF6EE" stroke="#C4B5A0"/>
+    <text x="35" y="22" text-anchor="middle" font-family="Georgia,serif" font-size="18" font-weight="700" fill="#2E2620">H</text>
+    <text x="35" y="48" text-anchor="middle" font-family="Segoe UI Historic, Noto Sans Phoenician, sans-serif" font-size="20" fill="#6B5A4A">𐤇</text>
+    <text x="35" y="68" text-anchor="middle" font-family="Georgia,serif" font-size="14" fill="#8A735A">Η→H</text>
+    <text x="35" y="88" text-anchor="middle" font-family="PingFang SC, sans-serif" font-size="11" fill="#2E2620">篱笆·栏</text>
+  </g>
+  <g transform="translate(644,40)">
+    <rect width="70" height="98" rx="6" fill="#FBF6EE" stroke="#C4B5A0"/>
+    <text x="35" y="22" text-anchor="middle" font-family="Georgia,serif" font-size="18" font-weight="700" fill="#2E2620">I</text>
+    <text x="35" y="48" text-anchor="middle" font-family="Segoe UI Historic, Noto Sans Phoenician, sans-serif" font-size="20" fill="#6B5A4A">𐤉</text>
+    <text x="35" y="68" text-anchor="middle" font-family="Georgia,serif" font-size="14" fill="#8A735A">Ι→I</text>
+    <text x="35" y="88" text-anchor="middle" font-family="PingFang SC, sans-serif" font-size="11" fill="#2E2620">手·手</text>
+  </g>
+  <g transform="translate(722,40)">
+    <rect width="70" height="98" rx="6" fill="#FBF6EE" stroke="#C4B5A0"/>
+    <text x="35" y="22" text-anchor="middle" font-family="Georgia,serif" font-size="18" font-weight="700" fill="#2E2620">J</text>
+    <text x="35" y="48" text-anchor="middle" font-family="Segoe UI Historic, Noto Sans Phoenician, sans-serif" font-size="20" fill="#6B5A4A">—</text>
+    <text x="35" y="68" text-anchor="middle" font-family="Georgia,serif" font-size="14" fill="#8A735A">—→J</text>
+    <text x="35" y="88" text-anchor="middle" font-family="PingFang SC, sans-serif" font-size="11" fill="#2E2620">I加钩·钩</text>
+  </g>
+  <g transform="translate(800,40)">
+    <rect width="70" height="98" rx="6" fill="#FBF6EE" stroke="#C4B5A0"/>
+    <text x="35" y="22" text-anchor="middle" font-family="Georgia,serif" font-size="18" font-weight="700" fill="#2E2620">K</text>
+    <text x="35" y="48" text-anchor="middle" font-family="Segoe UI Historic, Noto Sans Phoenician, sans-serif" font-size="20" fill="#6B5A4A">𐤊</text>
+    <text x="35" y="68" text-anchor="middle" font-family="Georgia,serif" font-size="14" fill="#8A735A">Κ→K</text>
+    <text x="35" y="88" text-anchor="middle" font-family="PingFang SC, sans-serif" font-size="11" fill="#2E2620">手掌·掌</text>
+  </g>
+  <g transform="translate(878,40)">
+    <rect width="70" height="98" rx="6" fill="#FBF6EE" stroke="#C4B5A0"/>
+    <text x="35" y="22" text-anchor="middle" font-family="Georgia,serif" font-size="18" font-weight="700" fill="#2E2620">L</text>
+    <text x="35" y="48" text-anchor="middle" font-family="Segoe UI Historic, Noto Sans Phoenician, sans-serif" font-size="20" fill="#6B5A4A">𐤋</text>
+    <text x="35" y="68" text-anchor="middle" font-family="Georgia,serif" font-size="14" fill="#8A735A">Λ→L</text>
+    <text x="35" y="88" text-anchor="middle" font-family="PingFang SC, sans-serif" font-size="11" fill="#2E2620">刺棒·杖</text>
+  </g>
+  <g transform="translate(956,40)">
+    <rect width="70" height="98" rx="6" fill="#FBF6EE" stroke="#C4B5A0"/>
+    <text x="35" y="22" text-anchor="middle" font-family="Georgia,serif" font-size="18" font-weight="700" fill="#2E2620">M</text>
+    <text x="35" y="48" text-anchor="middle" font-family="Segoe UI Historic, Noto Sans Phoenician, sans-serif" font-size="20" fill="#6B5A4A">𐤌</text>
+    <text x="35" y="68" text-anchor="middle" font-family="Georgia,serif" font-size="14" fill="#8A735A">Μ→M</text>
+    <text x="35" y="88" text-anchor="middle" font-family="PingFang SC, sans-serif" font-size="11" fill="#2E2620">水·水</text>
+  </g>
+  <g transform="translate(20,150)">
+    <rect width="70" height="98" rx="6" fill="#FBF6EE" stroke="#C4B5A0"/>
+    <text x="35" y="22" text-anchor="middle" font-family="Georgia,serif" font-size="18" font-weight="700" fill="#2E2620">N</text>
+    <text x="35" y="48" text-anchor="middle" font-family="Segoe UI Historic, Noto Sans Phoenician, sans-serif" font-size="20" fill="#6B5A4A">𐤍</text>
+    <text x="35" y="68" text-anchor="middle" font-family="Georgia,serif" font-size="14" fill="#8A735A">Ν→N</text>
+    <text x="35" y="88" text-anchor="middle" font-family="PingFang SC, sans-serif" font-size="11" fill="#2E2620">鱼·鱼</text>
+  </g>
+  <g transform="translate(98,150)">
+    <rect width="70" height="98" rx="6" fill="#FBF6EE" stroke="#C4B5A0"/>
+    <text x="35" y="22" text-anchor="middle" font-family="Georgia,serif" font-size="18" font-weight="700" fill="#2E2620">O</text>
+    <text x="35" y="48" text-anchor="middle" font-family="Segoe UI Historic, Noto Sans Phoenician, sans-serif" font-size="20" fill="#6B5A4A">𐤏</text>
+    <text x="35" y="68" text-anchor="middle" font-family="Georgia,serif" font-size="14" fill="#8A735A">Ο→O</text>
+    <text x="35" y="88" text-anchor="middle" font-family="PingFang SC, sans-serif" font-size="11" fill="#2E2620">眼睛·眼</text>
+  </g>
+  <g transform="translate(176,150)">
+    <rect width="70" height="98" rx="6" fill="#FBF6EE" stroke="#C4B5A0"/>
+    <text x="35" y="22" text-anchor="middle" font-family="Georgia,serif" font-size="18" font-weight="700" fill="#2E2620">P</text>
+    <text x="35" y="48" text-anchor="middle" font-family="Segoe UI Historic, Noto Sans Phoenician, sans-serif" font-size="20" fill="#6B5A4A">𐤐</text>
+    <text x="35" y="68" text-anchor="middle" font-family="Georgia,serif" font-size="14" fill="#8A735A">Π→P</text>
+    <text x="35" y="88" text-anchor="middle" font-family="PingFang SC, sans-serif" font-size="11" fill="#2E2620">嘴·口</text>
+  </g>
+  <g transform="translate(254,150)">
+    <rect width="70" height="98" rx="6" fill="#FBF6EE" stroke="#C4B5A0"/>
+    <text x="35" y="22" text-anchor="middle" font-family="Georgia,serif" font-size="18" font-weight="700" fill="#2E2620">Q</text>
+    <text x="35" y="48" text-anchor="middle" font-family="Segoe UI Historic, Noto Sans Phoenician, sans-serif" font-size="20" fill="#6B5A4A">𐤒</text>
+    <text x="35" y="68" text-anchor="middle" font-family="Georgia,serif" font-size="14" fill="#8A735A">—→Q</text>
+    <text x="35" y="88" text-anchor="middle" font-family="PingFang SC, sans-serif" font-size="11" fill="#2E2620">猴子·猴</text>
+  </g>
+  <g transform="translate(332,150)">
+    <rect width="70" height="98" rx="6" fill="#FBF6EE" stroke="#C4B5A0"/>
+    <text x="35" y="22" text-anchor="middle" font-family="Georgia,serif" font-size="18" font-weight="700" fill="#2E2620">R</text>
+    <text x="35" y="48" text-anchor="middle" font-family="Segoe UI Historic, Noto Sans Phoenician, sans-serif" font-size="20" fill="#6B5A4A">𐤓</text>
+    <text x="35" y="68" text-anchor="middle" font-family="Georgia,serif" font-size="14" fill="#8A735A">Ρ→R</text>
+    <text x="35" y="88" text-anchor="middle" font-family="PingFang SC, sans-serif" font-size="11" fill="#2E2620">头·头</text>
+  </g>
+  <g transform="translate(410,150)">
+    <rect width="70" height="98" rx="6" fill="#FBF6EE" stroke="#C4B5A0"/>
+    <text x="35" y="22" text-anchor="middle" font-family="Georgia,serif" font-size="18" font-weight="700" fill="#2E2620">S</text>
+    <text x="35" y="48" text-anchor="middle" font-family="Segoe UI Historic, Noto Sans Phoenician, sans-serif" font-size="20" fill="#6B5A4A">𐤔</text>
+    <text x="35" y="68" text-anchor="middle" font-family="Georgia,serif" font-size="14" fill="#8A735A">Σ→S</text>
+    <text x="35" y="88" text-anchor="middle" font-family="PingFang SC, sans-serif" font-size="11" fill="#2E2620">牙齿·牙</text>
+  </g>
+  <g transform="translate(488,150)">
+    <rect width="70" height="98" rx="6" fill="#FBF6EE" stroke="#C4B5A0"/>
+    <text x="35" y="22" text-anchor="middle" font-family="Georgia,serif" font-size="18" font-weight="700" fill="#2E2620">T</text>
+    <text x="35" y="48" text-anchor="middle" font-family="Segoe UI Historic, Noto Sans Phoenician, sans-serif" font-size="20" fill="#6B5A4A">𐤕</text>
+    <text x="35" y="68" text-anchor="middle" font-family="Georgia,serif" font-size="14" fill="#8A735A">Τ→T</text>
+    <text x="35" y="88" text-anchor="middle" font-family="PingFang SC, sans-serif" font-size="11" fill="#2E2620">记号·印</text>
+  </g>
+  <g transform="translate(566,150)">
+    <rect width="70" height="98" rx="6" fill="#FBF6EE" stroke="#C4B5A0"/>
+    <text x="35" y="22" text-anchor="middle" font-family="Georgia,serif" font-size="18" font-weight="700" fill="#2E2620">U</text>
+    <text x="35" y="48" text-anchor="middle" font-family="Segoe UI Historic, Noto Sans Phoenician, sans-serif" font-size="20" fill="#6B5A4A">—</text>
+    <text x="35" y="68" text-anchor="middle" font-family="Georgia,serif" font-size="14" fill="#8A735A">—→U</text>
+    <text x="35" y="88" text-anchor="middle" font-family="PingFang SC, sans-serif" font-size="11" fill="#2E2620">源自V·凹</text>
+  </g>
+  <g transform="translate(644,150)">
+    <rect width="70" height="98" rx="6" fill="#FBF6EE" stroke="#C4B5A0"/>
+    <text x="35" y="22" text-anchor="middle" font-family="Georgia,serif" font-size="18" font-weight="700" fill="#2E2620">V</text>
+    <text x="35" y="48" text-anchor="middle" font-family="Segoe UI Historic, Noto Sans Phoenician, sans-serif" font-size="20" fill="#6B5A4A">𐤅</text>
+    <text x="35" y="68" text-anchor="middle" font-family="Georgia,serif" font-size="14" fill="#8A735A">—→V</text>
+    <text x="35" y="88" text-anchor="middle" font-family="PingFang SC, sans-serif" font-size="11" fill="#2E2620">合·连·联</text>
+  </g>
+  <g transform="translate(722,150)">
+    <rect width="70" height="98" rx="6" fill="#FBF6EE" stroke="#C4B5A0"/>
+    <text x="35" y="22" text-anchor="middle" font-family="Georgia,serif" font-size="18" font-weight="700" fill="#2E2620">W</text>
+    <text x="35" y="48" text-anchor="middle" font-family="Segoe UI Historic, Noto Sans Phoenician, sans-serif" font-size="20" fill="#6B5A4A">—</text>
+    <text x="35" y="68" text-anchor="middle" font-family="Georgia,serif" font-size="14" fill="#8A735A">—→W</text>
+    <text x="35" y="88" text-anchor="middle" font-family="PingFang SC, sans-serif" font-size="11" fill="#2E2620">双U·双</text>
+  </g>
+  <g transform="translate(800,150)">
+    <rect width="70" height="98" rx="6" fill="#FBF6EE" stroke="#C4B5A0"/>
+    <text x="35" y="22" text-anchor="middle" font-family="Georgia,serif" font-size="18" font-weight="700" fill="#2E2620">X</text>
+    <text x="35" y="48" text-anchor="middle" font-family="Segoe UI Historic, Noto Sans Phoenician, sans-serif" font-size="20" fill="#6B5A4A">—</text>
+    <text x="35" y="68" text-anchor="middle" font-family="Georgia,serif" font-size="14" fill="#8A735A">Χ→X</text>
+    <text x="35" y="88" text-anchor="middle" font-family="PingFang SC, sans-serif" font-size="11" fill="#2E2620">交叉·叉</text>
+  </g>
+  <g transform="translate(878,150)">
+    <rect width="70" height="98" rx="6" fill="#FBF6EE" stroke="#C4B5A0"/>
+    <text x="35" y="22" text-anchor="middle" font-family="Georgia,serif" font-size="18" font-weight="700" fill="#2E2620">Y</text>
+    <text x="35" y="48" text-anchor="middle" font-family="Segoe UI Historic, Noto Sans Phoenician, sans-serif" font-size="20" fill="#6B5A4A">—</text>
+    <text x="35" y="68" text-anchor="middle" font-family="Georgia,serif" font-size="14" fill="#8A735A">Υ→Y</text>
+    <text x="35" y="88" text-anchor="middle" font-family="PingFang SC, sans-serif" font-size="11" fill="#2E2620">岔路·岔</text>
+  </g>
+  <g transform="translate(956,150)">
+    <rect width="70" height="98" rx="6" fill="#FBF6EE" stroke="#C4B5A0"/>
+    <text x="35" y="22" text-anchor="middle" font-family="Georgia,serif" font-size="18" font-weight="700" fill="#2E2620">Z</text>
+    <text x="35" y="48" text-anchor="middle" font-family="Segoe UI Historic, Noto Sans Phoenician, sans-serif" font-size="20" fill="#6B5A4A">𐤆</text>
+    <text x="35" y="68" text-anchor="middle" font-family="Georgia,serif" font-size="14" fill="#8A735A">Ζ→Z</text>
+    <text x="35" y="88" text-anchor="middle" font-family="PingFang SC, sans-serif" font-size="11" fill="#2E2620">斧/折·折</text>
+  </g>
+</svg>
