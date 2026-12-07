@@ -14,9 +14,9 @@
 1. [墨池英语 ·《大学英语语法系列第 01 讲——句子成分》](https://mp.weixin.qq.com/s/sn7nqYlpaNihjJDkjs0NIg) → 本文**第一部分**（方法）与**第三部分**（练习、原文、答案）  
 2. [幸福园地 ·《英语七大句子成分》](https://mp.weixin.qq.com/s/zXKB_sLJUteX4c9E_j48_A) → 本文**第二部分**（按成分展开的例证总表与系动词清单）
 
-**60-languages 位置：** 本域收自然语言学习。`63` 句子成分合订；介词见 [61](./61-english-prepositions-relational-logic-treatise.md)；字母象形见 [60](./60-latin-alphabet-pictographic-fossils-treatise.md)；希腊元音化见 [62](./62-greek-alphabet-phoenician-reshaping-treatise.md)。品牌译介仍属战略 [51](../50-strategy/51-brand-cultural-translation.md)；大语言模型编年（AI 侧）见 [17](../10-chronicle/17-large-language-model-chronicle.md)，勿与「学英语」混读。
+**60-languages 位置：** 本域收自然语言的字形、语法与学习方法。`63` 句子成分合订；介词见 [61](./61-english-prepositions-relational-logic-treatise.md)；字母象形见 [60](./60-latin-alphabet-pictographic-fossils-treatise.md)；希腊元音化见 [62](./62-greek-alphabet-phoenician-reshaping-treatise.md)。品牌译介仍属战略 [51](../50-strategy/51-brand-cultural-translation.md)；大语言模型编年（AI 侧）见 [17](../10-chronicle/17-large-language-model-chronicle.md)，勿与「学英语」混读。
 
-**读法：** ① 第一部分学方法并做「马上练」→ ② 第二部分按需查例证（不必通读）→ ③ 第三部分做练习、对答案。空号 `64` 留给后续句型等讲次。
+**读法：** 1. 第一部分学方法并做「马上练」→ 2. 第二部分按需查例证（不必通读）→ 3. 第三部分做练习、对答案。空号 `64` 留给后续句型等讲次。
 
 ## 学习目标
 
@@ -36,14 +36,14 @@
 
 ## 目录
 
-### 第一部分 · 方法（墨池英语）
+**第一部分 · 方法（墨池英语）**
 
 1. [全貌：职务、梁柱与雕花](#1-全貌职务梁柱与雕花)
 2. [讲解：四个要点](#2-讲解四个要点)
 3. [方法：抓主干四步](#3-方法抓主干四步)
 4. [易错](#4-易错)
 
-### 第二部分 · 例证总表（幸福园地）
+**第二部分 · 例证总表（幸福园地）**
 
 5. [总览：七大成分一览](#5-总览七大成分一览)
 6. [主语](#6-主语)
@@ -55,7 +55,7 @@
 12. [表语](#12-表语)
 13. [系动词四大分类清单](#13-系动词四大分类清单)
 
-### 第三部分 · 练习与原文（墨池英语）
+**第三部分 · 练习与原文（墨池英语）**
 
 14. [练习](#14-练习)
 15. [原文 Authentic English](#15-原文-authentic-english)
@@ -65,7 +65,7 @@
 
 ---
 
-# 第一部分 · 方法
+## 第一部分 · 方法（墨池英语）
 
 ## 1. 全貌：职务、梁柱与雕花
 
@@ -85,9 +85,9 @@ water 是谓语：做什么？浇水。
 
 拿掉雕花，亭子照样立着；抽掉梁柱，亭子就塌了。
 
-![图 1　梁柱与雕花例句](./assets/63-sentence-elements/11-beam-carving-example.jpg)
+![图 1 · 梁柱与雕花例句](./assets/63-sentence-elements/11-beam-carving-example.jpg)
 
-**图 1**　梁柱与雕花：拿掉修饰，主干就是 *The committee approved a plan.*
+**图 1** · 梁柱与雕花：拿掉修饰，主干就是 *The committee approved a plan.*
 
 例句全句：*Last week, the committee of our city finally approved a new plan for rural schools.*
 
@@ -122,7 +122,7 @@ water 是谓语：做什么？浇水。
 
 ## 2. 讲解：四个要点
 
-### 要点 1　先认谓语：英语句子离不开它
+### 要点 1 · 先认谓语：英语句子离不开它
 
 **结论**
 
@@ -154,15 +154,15 @@ water 是谓语：做什么？浇水。
 
 **马上练**
 
-判断加粗的词是不是谓语：A. 是　B. 不是
+判断加粗的词是不是谓语：A. 是 / B. 不是
 
-1. The professor **encouraged** us to question the textbook.（　　）
-2. The professor encouraged us **to question** the textbook.（　　）
-3. Reading widely **helps** students develop critical thinking.（　　）
+1. The professor **encouraged** us to question the textbook.（  ）
+2. The professor encouraged us **to question** the textbook.（  ）
+3. Reading widely **helps** students develop critical thinking.（  ）
 
 ---
 
-### 要点 2　再找主语：问「谁 + 谓语？」
+### 要点 2 · 再找主语：问「谁 + 谓语？」
 
 **结论**
 
@@ -176,7 +176,7 @@ water 是谓语：做什么？浇水。
 
 谓语用单数还是复数，由主语决定（第 3 讲主谓一致），所以要找准主语的中心词：*The **quality** of these products has improved.* 中心词是 quality，不是 products。
 
-完整陈述句通常不能没有主语（祈使句省略 you 是常见例外，见 §15）。中文常省主语，比如「下雨了」「在我们学校有很多图书馆」；英语对应要补出主语：*It is raining.* / *Our university has many libraries.* 这里的 it 只是占位，不表示具体事物。
+完整陈述句通常不能没有主语（祈使句省略 you 是常见例外，见 [第 15 节](#15-原文-authentic-english)）。中文常省主语，比如「下雨了」「在我们学校有很多图书馆」；英语对应要补出主语：*It is raining.* / *Our university has many libraries.* 这里的 it 只是占位，不表示具体事物。
 
 **例句**
 
@@ -196,13 +196,13 @@ water 是谓语：做什么？浇水。
 
 写出主语（中心词或整个短语）。
 
-1. The number of applicants for the program has doubled.　主语：__________
-2. One of the most popular courses on campus is Chinese calligraphy.　主语：__________
-3. To master a foreign language requires years of practice.　主语：__________
+1. The number of applicants for the program has doubled. 主语：__________
+2. One of the most popular courses on campus is Chinese calligraphy. 主语：__________
+3. To master a foreign language requires years of practice. 主语：__________
 
 ---
 
-### 要点 3　宾语、表语、补语：用「等号」来区分
+### 要点 3 · 宾语、表语、补语：用「等号」来区分
 
 | 成分 | 跟在哪里 | 作用 |
 |------|----------|------|
@@ -238,16 +238,16 @@ water 是谓语：做什么？浇水。
 
 加粗部分在句中作什么成分？
 
-1. （　　）The weather turned **cold** overnight.  
-　A. 宾语　B. 状语　C. 表语　D. 补语
-2. （　　）The museum attracts **millions of visitors** every year.  
-　A. 宾语　B. 表语　C. 补语　D. 状语
-3. （　　）The long journey left everyone **exhausted**.  
-　A. 表语　B. 状语　C. 宾语　D. 补语
+1. （  ）The weather turned **cold** overnight.  
+   A. 宾语 / B. 状语 / C. 表语 / D. 补语
+2. （  ）The museum attracts **millions of visitors** every year.  
+   A. 宾语 / B. 表语 / C. 补语 / D. 状语
+3. （  ）The long journey left everyone **exhausted**.  
+   A. 表语 / B. 状语 / C. 宾语 / D. 补语
 
 ---
 
-### 要点 4　定语还是状语：看它修饰谁
+### 要点 4 · 定语还是状语：看它修饰谁
 
 修饰名词的是定语，回答「哪个、什么样的」；修饰动词、形容词或整个句子的是状语，回答「何时、何地、怎样、为什么、多大程度」。
 
@@ -269,24 +269,24 @@ water 是谓语：做什么？浇水。
 
 **马上练**
 
-判断加粗部分：A. 定语　B. 状语
+判断加粗部分：A. 定语 / B. 状语
 
-1. The professor **with grey hair** teaches linguistics.（　　）
-2. The professor teaches linguistics **with great enthusiasm**.（　　）
-3. Tourists **from all over the world** visit the Forbidden City every year.（　　）
+1. The professor **with grey hair** teaches linguistics.（  ）
+2. The professor teaches linguistics **with great enthusiasm**.（  ）
+3. Tourists **from all over the world** visit the Forbidden City every year.（  ）
 
 ---
 
 ## 3. 方法：抓主干四步
 
-1. **找谓语**　找能随主语、时间变化的动词。  
-2. **找主语**　问「谁（什么）+ 谓语？」，找到中心词。  
-3. **看后面**　谓语后面要宾语、表语还是补语？  
-4. **拿掉修饰**　定语、状语先放一边。
+1. **找谓语** · 找能随主语、时间变化的动词。  
+2. **找主语** · 问「谁（什么）+ 谓语？」，找到中心词。  
+3. **看后面** · 谓语后面要宾语、表语还是补语？  
+4. **拿掉修饰** · 定语、状语先放一边。
 
-![图 2　长句透视](./assets/63-sentence-elements/16-trunk-four-steps.jpg)
+![图 2 · 长句透视](./assets/63-sentence-elements/16-trunk-four-steps.jpg)
 
-**图 2**　长句透视：主干是 *Platforms have offered students opportunities.*
+**图 2** · 长句透视：主干是 *Platforms have offered students opportunities.*
 
 全句：*With the rapid development of technology, online learning platforms have offered students in remote areas new opportunities.*
 
@@ -316,7 +316,7 @@ water 是谓语：做什么？浇水。
 
 ---
 
-# 第二部分 · 例证总表
+## 第二部分 · 例证总表（幸福园地）
 
 ![封面 · 幸福园地](./assets/63-sentence-elements/00-cover-xingfu.jpg)
 
@@ -340,7 +340,7 @@ water 是谓语：做什么？浇水。
 
 **主语：** 句子描述的核心主体，是动作的发出者或被陈述的对象，回答「谁/什么」的问题。
 
-**可充当的词类：** 名词、代词、数词、不定式、动名词，甚至完整的从句都能做主语。
+**可充当的词类：** 名词、代词、数词、不定式、动名词，甚至完整的从句都能作主语。
 
 **位置规律：** 绝大多数情况放在句首，只有 there be 句型、倒装句等特殊情况会后置。
 
@@ -468,7 +468,7 @@ water 是谓语：做什么？浇水。
 
 **宾语：** 动作的承受者，通常放在及物动词的后面，是动作作用的对象。
 
-**可充当的词类：** 名词、代词、数词、动名词、完整的宾语从句都可以做宾语。
+**可充当的词类：** 名词、代词、数词、动名词、完整的宾语从句都可以作宾语。
 
 **位置规律：** 只能放在及物动词的后面，部分介词后面也可以接宾语。
 
@@ -527,7 +527,7 @@ water 是谓语：做什么？浇水。
 
 **定语：** 修饰名词或代词，用来描述事物的特征、数量、所属关系，相当于「……的」。
 
-**可充当的词类：** 形容词、数词、代词、名词、定语从句都可以做定语；分词短语、不定式等也可作后置定语。原文「动词除外」宜理解为：**限定动词不能单独充当定语**（不能说 *the run boy*），不是否定非谓语作定语。
+**可充当的词类：** 形容词、数词、代词、名词、定语从句都可以作定语；分词短语、不定式等也可作后置定语。原文「动词除外」宜理解为：**限定动词不能单独充当定语**（不能说 *the run boy*），不是否定非谓语作定语。
 
 **位置规律：** 放在被修饰的名词前叫前置定语，放在后面叫后置定语。
 
@@ -597,11 +597,11 @@ water 是谓语：做什么？浇水。
 
 **状语：** 修饰动词、形容词、副词或整个句子，说明动作的时间、地点、方式、程度等，相当于「……地」。
 
-**可充当的词类：** 副词、介词短语、不定式、状语从句都可以做状语。
+**可充当的词类：** 副词、介词短语、不定式、状语从句都可以作状语。
 
 **位置规律：** 非常灵活，可以放在句首、句中、句尾，不受固定位置限制。
 
-### 10.1 副词做状语
+### 10.1 副词作状语
 
 #### 方式状语
 
@@ -717,7 +717,7 @@ water 是谓语：做什么？浇水。
 
 **补语：** 补充说明主语或宾语的状态、身份，让句子的意思更完整，分为主补和宾补。
 
-**可充当的词类：** 名词、形容词、不定式、现在分词、过去分词都可以做补语。
+**可充当的词类：** 名词、形容词、不定式、现在分词、过去分词都可以作补语。
 
 **位置规律：** 紧跟在被补充说明的主语或宾语之后，不能随意挪动位置。
 
@@ -787,7 +787,7 @@ make / let / have 这三个使役动词接不定式宾补时，不定式符号 t
 
 **表语：** 紧跟在系动词（be / look / feel / become 等）之后，专门说明主语的身份、特征或状态，是主系表结构的核心部分。
 
-**可充当的词类：** 名词、形容词、介词短语、不定式、表语从句都可以做表语。
+**可充当的词类：** 名词、形容词、介词短语、不定式、表语从句都可以作表语。
 
 **位置规律：** 只能放在 be / look / become / feel 等系动词的后面，不能脱离系动词单独存在。
 
@@ -885,48 +885,48 @@ make / let / have 这三个使役动词接不定式宾补时，不定式符号 t
 
 ---
 
-# 第三部分 · 练习与原文
+## 第三部分 · 练习与原文（墨池英语）
 
 ## 14. 练习
 
-由易到难。做完一组再对答案，答案见 [§17](#17-参考答案与解析)。
+由易到难。做完一组再对答案，答案见 [第 17 节](#17-参考答案与解析)。
 
-### A　认一认　划出主语（中心词），圈出谓语动词。
+### A · 认一认 · 划出主语（中心词），圈出谓语动词。
 
 1. The rapid growth of online shopping has changed people's habits.
 2. Each of the candidates was given ten minutes to present.
 3. Protecting cultural heritage requires public support.
 4. Several volunteers from the local hospital offered free health checks.
 
-### B　选一选　加粗部分在句中作什么成分？
+### B · 选一选 · 加粗部分在句中作什么成分？
 
-1. （　　）The documentary made **the history of tea** easy to understand.  
-　A. 表语　B. 宾语　C. 补语　D. 主语
-2. （　　）The documentary made the history of tea **easy to understand**.  
-　A. 宾语　B. 表语　C. 状语　D. 补语
-3. （　　）Her explanation sounded **convincing**.  
-　A. 表语　B. 宾语　C. 补语　D. 定语
-4. （　　）The **newly built** library opens at seven.  
-　A. 状语　B. 表语　C. 定语　D. 补语
-5. （　　）The library opens **at seven**.  
-　A. 定语　B. 状语　C. 宾语　D. 表语
-6. （　　）**Volunteering** has become popular among college students.  
-　A. 主语　B. 宾语　C. 表语　D. 状语
+1. （  ）The documentary made **the history of tea** easy to understand.  
+   A. 表语 / B. 宾语 / C. 补语 / D. 主语
+2. （  ）The documentary made the history of tea **easy to understand**.  
+   A. 宾语 / B. 表语 / C. 状语 / D. 补语
+3. （  ）Her explanation sounded **convincing**.  
+   A. 表语 / B. 宾语 / C. 补语 / D. 定语
+4. （  ）The **newly built** library opens at seven.  
+   A. 状语 / B. 表语 / C. 定语 / D. 补语
+5. （  ）The library opens **at seven**.  
+   A. 定语 / B. 状语 / C. 宾语 / D. 表语
+6. （  ）**Volunteering** has become popular among college students.  
+   A. 主语 / B. 宾语 / C. 表语 / D. 状语
 
-### C　改一改　每句有一处错误，找出并改正。
+### C · 改一改 · 每句有一处错误，找出并改正。
 
 1. Our campus very beautiful in autumn.
 2. He decided study law at university.
 3. In the reading room can find many English newspapers.
 4. Keep a diary helps students improve their writing.
 
-### D　拆一拆　写出句子的主干。
+### D · 拆一拆 · 写出句子的主干。
 
 1. In the past decade, high-speed railways have greatly changed the way people travel in China.
 2. The professor from Peking University gave us a fascinating lecture on ancient poetry yesterday.
 3. Many young people now consider volunteering an important part of college life.
 
-### E　译一译　译成英文，注意主语和谓语都不能缺。
+### E · 译一译 · 译成英文，注意主语和谓语都不能缺。
 
 1. 我们学校的图书馆很大。
 2. 在这次活动中，许多志愿者帮助了老人。（the elderly）
@@ -940,35 +940,35 @@ make / let / have 这三个使役动词接不定式宾补时，不定式符号 t
 
 语言是文化的载体。下面三段文字分别来自书信格言、小说和历史现场。读原文，看结构，也看看句子背后的故事。
 
-### 格言　Benjamin Franklin, *Advice to a Young Tradesman* (1748)
+### 格言 · Benjamin Franklin, *Advice to a Young Tradesman* (1748)
 
 *Remember that time is money.*
 
 要记住，时间就是金钱。
 
-**看结构**　这是祈使句：主语 you 省略了，谓语是 Remember。that 后面的部分里，time（主语）+ is（系动词）+ money（表语），是主系表结构。祈使句是「英语句子必须有主语」最常见的例外：说话对象默认就是「你」，所以主语可以省略。
+**看结构：** 这是祈使句：主语 you 省略了，谓语是 Remember。that 后面的部分里，time（主语）+ is（系动词）+ money（表语），是主系表结构。祈使句是「英语句子必须有主语」最常见的例外：说话对象默认就是「你」，所以主语可以省略。
 
-**文化**　这是富兰克林写给年轻商人的忠告：一天能挣十个先令的人，闲逛半天，损失的就不只是花掉的那点钱。这句话并不是富兰克林首创——1719 年的英国期刊 *The Free-Thinker* 里已经出现过类似说法——但正是因为富兰克林，它才广为流传，成了美国勤勉、务实精神的代表。中文里的「时间就是金钱」就来自这句话。
+**文化：** 这是富兰克林写给年轻商人的忠告：一天能挣十个先令的人，闲逛半天，损失的就不只是花掉的那点钱。这句话并不是富兰克林首创——1719 年的英国期刊 *The Free-Thinker* 里已经出现过类似说法——但正是因为富兰克林，它才广为流传，成了美国勤勉、务实精神的代表。中文里的「时间就是金钱」就来自这句话。
 
-### 小说　Jane Austen, *Pride and Prejudice* (1813)，第一章开头
+### 小说 · Jane Austen, *Pride and Prejudice* (1813)，第一章开头
 
 *It is a truth universally acknowledged, that a single man in possession of a good fortune must be in want of a wife.*
 
 有一条举世公认的真理：一个有钱的单身汉，必定需要一位太太。
 
-**看结构**　主干是 *It is a truth*。it 是占位的主语，真正的主语是 that 后面的整句话（第 19 讲的主语从句）；*universally acknowledged* 是定语，修饰 truth。这正是要点 2 说的：英语句子不能缺主语，真正的主语太长时，先用 it 占住主语的位置。
+**看结构：** 主干是 *It is a truth*。it 是占位的主语，真正的主语是 that 后面的整句话（第 19 讲的主语从句）；*universally acknowledged* 是定语，修饰 truth。这正是要点 2 说的：英语句子不能缺主语，真正的主语太长时，先用 it 占住主语的位置。
 
-**文化**　这是英国文学最有名的开头之一。19 世纪初的英国乡绅家庭里，财产往往只传给男性继承人，女儿的出路很大程度上取决于婚姻。奥斯汀用一句一本正经的「真理」开场，其实是在调侃：真正急着找丈夫的，是那些有女儿要出嫁的人家。
+**文化：** 这是英国文学最有名的开头之一。19 世纪初的英国乡绅家庭里，财产往往只传给男性继承人，女儿的出路很大程度上取决于婚姻。奥斯汀用一句一本正经的「真理」开场，其实是在调侃：真正急着找丈夫的，是那些有女儿要出嫁的人家。
 
-### 历史现场　Neil Armstrong，阿波罗 11 号登月（1969 年 7 月 20 日，美国东部时间）
+### 历史现场 · Neil Armstrong，阿波罗 11 号登月（1969 年 7 月 20 日，美国东部时间）
 
 *That's one small step for man, one giant leap for mankind.*
 
 这是一个人的一小步，却是人类的一大步。
 
-**试一试**　找出这句话的主语、谓语和表语。后半句 *one giant leap for mankind* 省略了什么？
+**试一试：** 找出这句话的主语、谓语和表语。后半句 *one giant leap for mankind* 省略了什么？
 
-**文化**　阿姆斯特朗踏上月面时说了这句话，全世界数亿人通过电视看到了这一幕。man 前面有没有 a，至今仍有争议：阿姆斯特朗事后说，他想说的是 *for a man*（一个人）；NASA 的文字记录里，把 a 放在括号中。没有 a 的话，man 就是泛指「人类」，和后面的 mankind 意思重复了。一个小小的冠词，改变了整句话的逻辑——冠词放在第 48 讲讲。
+**文化：** 阿姆斯特朗踏上月面时说了这句话，全世界数亿人通过电视看到了这一幕。man 前面有没有 a，至今仍有争议：阿姆斯特朗事后说，他想说的是 *for a man*（一个人）；NASA 的文字记录里，把 a 放在括号中。没有 a 的话，man 就是泛指「人类」，和后面的 mankind 意思重复了。一个小小的冠词，改变了整句话的逻辑——冠词放在第 48 讲讲。
 
 ---
 
@@ -990,13 +990,13 @@ make / let / have 这三个使役动词接不定式宾补时，不定式符号 t
 
 ### 讲解 · 马上练
 
-**要点 1**　1. A（encouraged 会变）　2. B（to question 不随主语、时间变化）　3. A（helps 会变；Reading widely 是主语，其后 develop 属非限定，不是本句限定谓语）
+**要点 1：** 1. A（encouraged 会变）；2. B（to question 不随主语、时间变化）；3. A（helps 会变；Reading widely 是主语，其后 develop 属非限定，不是本句限定谓语）
 
-**要点 2**　1. number（谓语用 has）　2. One　3. To master a foreign language
+**要点 2：** 1. number（谓语用 has）；2. One；3. To master a foreign language
 
-**要点 3**　1. C（the weather = cold）　2. A　3. D（everyone = exhausted）
+**要点 3：** 1. C（the weather = cold）；2. A；3. D（everyone = exhausted）
 
-**要点 4**　1. A（修饰 professor）　2. B（修饰 teaches）　3. A（修饰 Tourists）
+**要点 4：** 1. A（修饰 professor）；2. B（修饰 teaches）；3. A（修饰 Tourists）
 
 ### 练习 · A
 
@@ -1009,7 +1009,7 @@ make / let / have 这三个使役动词接不定式宾补时，不定式符号 t
 
 ### 练习 · B
 
-1. B　2. D　3. A　4. C　5. B　6. A
+1. B；2. D；3. A；4. C；5. B；6. A
 
 第 1、2 题是同一个句子：*the history of tea* 是宾语，*easy to understand* 是补语（the history of tea = easy to understand）。
 
@@ -1032,7 +1032,7 @@ make / let / have 这三个使役动词接不定式宾补时，不定式符号 t
 2. *Many volunteers helped the elderly in this activity.*（不能用 *In this activity* 作主语）
 3. *Reading English newspapers every day can improve your reading ability.*
 
-**阿姆斯特朗**　主语 That，谓语 's（is，系动词），表语 one small step；for man 是定语。后半句承前省略了 that's，补全是 *that's one giant leap for mankind.*
+**阿姆斯特朗：** 主语 That，谓语 's（is，系动词），表语 one small step；for man 是定语。后半句承前省略了 that's，补全是 *that's one giant leap for mankind.*
 
 ---
 
@@ -1046,6 +1046,6 @@ make / let / have 这三个使役动词接不定式宾补时，不定式符号 t
 | **文件名** | `63-english-sentence-elements-treatise.md` |
 | **空号** | 原分册 `64` 已并入本篇；`64` 留给后续句型等讲次 |
 
-**校正说明：** 归档时订正明显笔误（*novals*→*novels*、「和高兴」→「很高兴」、*English teacher* 补冠词），并在例句旁标注；「定语：动词除外」改为限定动词不能单独作定语。教学上，表语常并入系动词谓语；本文从「七大成分」教材口径单独成节，与「等号测试」合读即可。练习中原文「加底色」改为 **加粗**。
+**校正说明：** 归档时订正明显笔误（*novals*→*novels*、「和高兴」→「很高兴」、*English teacher* 补冠词），并在例句旁标注；「定语：动词除外」改为限定动词不能单独作定语。教学上，表语常并入系动词谓语；本文从「七大成分」教材口径单独成节，与「等号测试」合读即可。练习中原文「加底色」改为 **加粗**。版式：圈号与 `§` 改为有序列表 /「第 N 节」链接；全角空格分隔改为 `·` 或 `/`；成分用语统一为「作主语 / 作状语」等；三大部分降为 `##`，与同域 60–62 大纲层级一致。
 
 **配图目录：** `60-languages/assets/63-sentence-elements/`

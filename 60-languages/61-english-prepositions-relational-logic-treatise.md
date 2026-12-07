@@ -3,14 +3,47 @@
 > 学介词最常见的失败，不是单词不认识，而是**先用中文释义去对号入座**。  
 > 本文要聊透一件事：英语介词在教怎样一种思维，以及你怎样靠这套思维把词选对。用法对齐 **Cambridge Dictionary Grammar**、**British Council LearnEnglish**、**Oxford Learner’s Dictionaries**；思维框架对齐认知语言学里 Leonard Talmy 的 **satellite-framed（卫星框架）** 观察。[^talmy2000][^cam-prep]
 
-**60-languages 位置：** 本域收自然语言学习。`61` 英语介词的关系逻辑；字母象形与一词一钩见 [60](./60-latin-alphabet-pictographic-fossils-treatise.md)；希腊元音化重塑腓尼基字母见 [62](./62-greek-alphabet-phoenician-reshaping-treatise.md)；句子成分见 [63](./63-english-sentence-elements-treatise.md)。大语言模型编年（AI 侧）仍见 [17](../10-chronicle/17-large-language-model-chronicle.md)，勿与本域「学英语」混读。
+先给一个直接答案：
 
-**读完你应能做到：**
+> **先画关系，再选介词。** 动词给动力，介词 / 小品词定航向；地点与时间用 *at*（点）/ *on*（面）/ *in*（内）同一套分辨率；拿不准时对照 Cambridge / British Council / Oxford，不要用中文结果去倒推英文单词。
+
+**来源：** 用法对齐 Cambridge Dictionary Grammar、British Council LearnEnglish、Oxford Learner’s Dictionaries；类型学框架对齐 Leonard Talmy *satellite-framed*。本文为整理归档的学习教程（非公众号全文转载）。
+
+**60-languages 位置：** 本域收自然语言的字形、语法与学习方法。`61` 英语介词的关系逻辑；字母象形见 [60](./60-latin-alphabet-pictographic-fossils-treatise.md)；希腊元音化见 [62](./62-greek-alphabet-phoenician-reshaping-treatise.md)；句子成分见 [63](./63-english-sentence-elements-treatise.md)。大语言模型编年（AI 侧）见 [17](../10-chronicle/17-large-language-model-chronicle.md)，勿与本域「学英语」混读。
+
+**读法：** 第 1 节建立「卫星框架」直觉 → 第 2–3 节 *in / on / at* → 第 4–9 节按空间画面扩展 → 第 11–12 节跟练与核对。合读 [63](./63-english-sentence-elements-treatise.md) 看成分，介词常作状语或表语。
+
+## 学习目标
 
 1. 明白：为何英语常用 *get / take / put / go*，却靠后面的关系词把意思做细  
 2. 地点与时间上分清 *in / on / at*  
 3. 分清 *to / for*、*like / as*，以及 *across / through / by*、*over / above*、*under / below*、*off / out*、*into / against / up / down* 的空间画面  
 4. 拿不准时，知道去哪个权威页面核对
+
+## 摘要
+
+英语属卫星框架语言：路径常由介词 / 小品词承担，动词词根更常带方式。学介词应先建立可复用的空间关系图（点 / 面 / 内，横切 / 穿透 / 贴边等），再延伸到时间与抽象用法；固定搭配仍以词典例句为准。
+
+**关键词：** 介词；小品词；satellite-framed；in/on/at；to/for；like/as；Cambridge；British Council；Oxford
+
+---
+
+## 目录
+
+1. [英语到底在扣什么：动词给力，关系定航向](#1-英语到底在扣什么动词给力关系定航向)
+2. [地点：*in / on / at*——空间的「分辨率」](#2-地点in--on--at空间的分辨率)
+3. [时间：*in / on / at*——同一套分辨率](#3-时间in--on--at同一套分辨率)
+4. [*to* 与 *for*：抵达终点，还是朝向目标](#4-to-与-for抵达终点还是朝向目标)
+5. [*like* 与 *as*：像，还是就是](#5-like-与-as像还是就是)
+6. [「过」的三条路线：*across / through / by*](#6-过的三条路线across--through--by)
+7. [垂直关系：*over / above*，*under / below*](#7-垂直关系over--aboveunder--below)
+8. [分离：*off* 与 *out*](#8-分离off-与-out)
+9. [能量与过程：*into / against / up / down*](#9-能量与过程into--against--up--down)
+10. [介词背后的三种英语思维习惯](#10-介词背后的三种英语思维习惯)
+11. [一整段跟练](#11-一整段跟练)
+12. [如何验证自己没写错](#12-如何验证自己没写错)
+13. [参考文献](#13-参考文献)
+14. [来源与边界](#14-来源与边界)
 
 ---
 
@@ -364,6 +397,19 @@ Oxford 主线包括：intended for、help、purpose、reason、duration 等。[^
 [^tyler-evans]: Andrea Tyler & Vyvyan Evans, *The Semantics of English Prepositions*, Cambridge University Press, 2003.  
 [^dixon2021]: R. M. W. Dixon, *English Prepositions: Their Meanings and Uses*, Oxford University Press, 2021.
 
-**声明：** 本文是学习者用法与思维教程。Talmy 提供类型学框架；日常对错以 Cambridge / British Council / Oxford 公开页为准。空间画面是助记，不是否认多义与例外。发表前请用 §12 抽查关键句。
+**声明：** 本文是学习者用法与思维教程。Talmy 提供类型学框架；日常对错以 Cambridge / British Council / Oxford 公开页为准。空间画面是助记，不是否认多义与例外。发表前请用 [第 12 节](#12-如何验证自己没写错) 抽查关键句。
+
+---
+
+## 14. 来源与边界
+
+| 项 | 说明 |
+|----|------|
+| **体裁** | 学习者用法与思维教程（整理归档） |
+| **用法权威** | Cambridge Dictionary Grammar；British Council LearnEnglish；Oxford Learner’s Dictionaries |
+| **类型学** | Leonard Talmy, satellite-framed / Path in satellite or preposition |
+| **文件名** | `61-english-prepositions-relational-logic-treatise.md` |
+
+英式用法为默认表述（如 *at the weekend*）；美式分歧在正文已注明。固定搭配与短语动词不能只靠空间想象，以 Oxford 整组例句为准。
 
 ---
