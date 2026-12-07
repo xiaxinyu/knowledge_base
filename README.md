@@ -225,7 +225,7 @@ knowledge_base/
 | 编号 | 文稿 | 核心命题 | 触发器（何时读） |
 |------|------|----------|------------------|
 | 60 | [Latin Alphabet Pictographic Fossils](./60-languages/60-latin-alphabet-pictographic-fossils-treatise.md) | 拉丁字母是腓尼基象形的化石；四棒接力；一字钩住一画，钩住词根与地中海前史 | 字母字源、腓尼基、Aleph、象形、一词一钩、拉丁字母 |
-| 61 | [English Prepositions · Relational Logic](./60-languages/61-english-prepositions-relational-logic-treatise.md) | 卫星框架思维+空间画面；in/on/at、to/for、across/through 等可跟练；对齐 Cambridge/BC/Oxford | 介词、小品词、Talmy、in/on/at、英语思维 |
+| 61 | [English Prepositions · Relational Logic](./60-languages/61-english-prepositions-relational-logic-treatise.md) | 分类地图 + 卫星框架空间画面 + 动词短语方向→抽象；对齐 Cambridge/BC/Oxford | 介词、小品词、动词短语、Talmy、in/on/at、up/down/out/off |
 | 62 | [Greek Alphabet · Phoenician Reshaping](./60-languages/62-greek-alphabet-phoenician-reshaping-treatise.md) | 希腊引入腓尼基辅音表并元音化重塑；黑暗时代打开外借窗口；书写条件升格，思想史仍多因 | 希腊字母、腓尼基、元音革命、线形文字B、黑暗时代、优卑亚 |
 | 63 | [English Sentence Elements](./60-languages/63-english-sentence-elements-treatise.md) | 方法（等号测试/抓主干）+ 七大成分例证 + 练习答案；墨池×幸福园地合订 | 句子成分、抓主干、等号测试、主谓宾定状补表、系动词 |
 
@@ -283,7 +283,7 @@ knowledge_base/
 | AI 提效 ↔ 偶然/本质 ↔ 组织承接 | 47 / 41 |
 | AI 数学骨架 ↔ 编年机制 ↔ 无银弹 | 48 / 12 / 47 |
 | AI 产业冲击、护城河、**死亡之谷**、2026 交叠点、智能体入口 | 50 |
-| 英语介词、关系逻辑、trajector/landmark、in/on/at/for、like/as、中英思维差异 | 61 |
+| 英语介词、关系逻辑、动词短语、phrasal verbs、in/on/at/for、like/as、up/down/out/off、中英思维差异 | 61 |
 | 希腊字母、腓尼基重塑、元音字母、线形文字 B、希腊黑暗时代、优卑亚 | 62 |
 | 句子成分、主语谓语、宾语表语补语、定语状语、系动词、抓主干、等号测试、梁柱雕花 | 63 |
 | 品牌、文化译介、文化折扣 / 溢价、符号—叙事—价值 | 51 |
@@ -535,7 +535,7 @@ AI 如何改变工程组织、如何承接被放大的速度。
 | **优术** | 制造业迁移改的是重心与环节，不是前任归零；无法被 Token 化的判断、创意与信任，才有剩余溢价 | [55](./50-strategy/55-global-manufacturing-migration-chronicle.md) / [52](./50-strategy/52-token-economics-treatise.md) |
 | **优术** | 实物向消费端、美元回流美国是近四十年分工主轴的教学像；升级是金字塔上跃迁，去美元缓慢、替代未成型 | [57](./50-strategy/57-dollar-system-division-of-labor-treatise.md) / [13](./10-chronicle/13-world-hegemony-transfer-chronicle.md) |
 | **优术** | 特许贸易公司可渐进吸收税收与武力；Diwani 后成本外化；内部难自刹，约束来自外部主权 | [58](./50-strategy/58-east-india-company-corporate-colonialism-treatise.md) |
-| **优术** | 英语介词先判关系再选词；空间→时间→抽象；勿用中文结果去套英文单词 | [61](./60-languages/61-english-prepositions-relational-logic-treatise.md) |
+| **优术** | 英语介词先判关系再选词；分类地图 + 空间画面 + 动词短语方向延伸 | [61](./60-languages/61-english-prepositions-relational-logic-treatise.md) |
 | **优术** | 希腊对腓尼基字母做元音化重塑；长文本书写条件升格（思想史仍多因） | [62](./60-languages/62-greek-alphabet-phoenician-reshaping-treatise.md) |
 | **优术** | 句子成分合订：先找谓语与等号测试，再查例证，后做练习 | [63](./60-languages/63-english-sentence-elements-treatise.md) |
 

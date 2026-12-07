@@ -5,45 +5,53 @@
 
 先给一个直接答案：
 
-> **先画关系，再选介词。** 动词给动力，介词 / 小品词定航向；地点与时间用 *at*（点）/ *on*（面）/ *in*（内）同一套分辨率；拿不准时对照 Cambridge / British Council / Oxford，不要用中文结果去倒推英文单词。
+> **先画关系，再选介词；小词的方向还能帮你猜动词短语。** 动词给动力，介词 / 小品词定航向；地点与时间用 *at*（点）/ *on*（面）/ *in*（内）同一套分辨率；*up / down / out / in / off* 常从空间延伸到增加、完成、暴露、脱离等抽象义；拿不准时对照 Cambridge / British Council / Oxford，不要用中文结果去倒推英文单词。
 
-**来源：** 用法对齐 Cambridge Dictionary Grammar、British Council LearnEnglish、Oxford Learner’s Dictionaries；类型学框架对齐 Leonard Talmy *satellite-framed*。本文为整理归档的学习教程（非公众号全文转载）。
+**来源：**
+
+1. 用法对齐 Cambridge Dictionary Grammar、British Council LearnEnglish、Oxford Learner’s Dictionaries；类型学框架对齐 Leonard Talmy *satellite-framed*（既有教程骨架）。  
+2. [米拉学英语 ·《英语介词的分类和用法》](https://mp.weixin.qq.com/s/-ZmGmz69SbPIZrAfyrhLXQ) → 本文第 2 节（分类地图，全文保留）。  
+3. [语言生成中 ·《动词短语：动词+介词/副词，到底在表达什么？》](https://mp.weixin.qq.com/s/ouXM2ZSaJNzU6tjHB_TL3g) → 本文第 11 节（方向→抽象，全文保留）。
 
 **60-languages 位置：** 本域收自然语言的字形、语法与学习方法。`61` 英语介词的关系逻辑；字母象形见 [60](./60-latin-alphabet-pictographic-fossils-treatise.md)；希腊元音化见 [62](./62-greek-alphabet-phoenician-reshaping-treatise.md)；句子成分见 [63](./63-english-sentence-elements-treatise.md)。大语言模型编年（AI 侧）见 [17](../10-chronicle/17-large-language-model-chronicle.md)，勿与本域「学英语」混读。
 
-**读法：** 第 1 节建立「卫星框架」直觉 → 第 2–3 节 *in / on / at* → 第 4–9 节按空间画面扩展 → 第 11–12 节跟练与核对。合读 [63](./63-english-sentence-elements-treatise.md) 看成分，介词常作状语或表语。
+**读法：** 第 1 节建立「卫星框架」直觉 → 第 2 节扫分类地图 → 第 3–10 节按空间画面选词 → 第 11 节用方向猜动词短语 → 第 12–14 节思维、跟练与核对。合读 [63](./63-english-sentence-elements-treatise.md) 看成分，介词常作状语或表语。
 
 ## 学习目标
 
 1. 明白：为何英语常用 *get / take / put / go*，却靠后面的关系词把意思做细  
-2. 地点与时间上分清 *in / on / at*  
-3. 分清 *to / for*、*like / as*，以及 *across / through / by*、*over / above*、*under / below*、*off / out*、*into / against / up / down* 的空间画面  
-4. 拿不准时，知道去哪个权威页面核对
+2. 能说出介词按构成 / 按功能的主要分类，并知道介词后接名词、宾格代词、动词 -ing  
+3. 地点与时间上分清 *in / on / at*  
+4. 分清 *to / for*、*like / as*，以及 *across / through / by*、*over / above*、*under / below*、*off / out*、*into / against / up / down* 的空间画面  
+5. 能借助 *up / down / out / in / off* 的方向意象，猜测常见动词短语的意思  
+6. 拿不准时，知道去哪个权威页面核对
 
 ## 摘要
 
-英语属卫星框架语言：路径常由介词 / 小品词承担，动词词根更常带方式。学介词应先建立可复用的空间关系图（点 / 面 / 内，横切 / 穿透 / 贴边等），再延伸到时间与抽象用法；固定搭配仍以词典例句为准。
+英语属卫星框架语言：路径常由介词 / 小品词承担，动词词根更常带方式。先建立分类地图（构成与功能），再建立可复用的空间关系图（点 / 面 / 内，横切 / 穿透 / 贴边等），延伸到时间与抽象用法；动词短语则把小词的方向意象延伸为增加、完成、暴露、脱离等抽象义。固定搭配仍以词典例句为准。
 
-**关键词：** 介词；小品词；satellite-framed；in/on/at；to/for；like/as；Cambridge；British Council；Oxford
+**关键词：** 介词；小品词；动词短语；phrasal verbs；satellite-framed；in/on/at；up/down/out/off；Cambridge；British Council；Oxford
 
 ---
 
 ## 目录
 
 1. [英语到底在扣什么：动词给力，关系定航向](#1-英语到底在扣什么动词给力关系定航向)
-2. [地点：*in / on / at*——空间的「分辨率」](#2-地点in--on--at空间的分辨率)
-3. [时间：*in / on / at*——同一套分辨率](#3-时间in--on--at同一套分辨率)
-4. [*to* 与 *for*：抵达终点，还是朝向目标](#4-to-与-for抵达终点还是朝向目标)
-5. [*like* 与 *as*：像，还是就是](#5-like-与-as像还是就是)
-6. [「过」的三条路线：*across / through / by*](#6-过的三条路线across--through--by)
-7. [垂直关系：*over / above*，*under / below*](#7-垂直关系over--aboveunder--below)
-8. [分离：*off* 与 *out*](#8-分离off-与-out)
-9. [能量与过程：*into / against / up / down*](#9-能量与过程into--against--up--down)
-10. [介词背后的三种英语思维习惯](#10-介词背后的三种英语思维习惯)
-11. [一整段跟练](#11-一整段跟练)
-12. [如何验证自己没写错](#12-如何验证自己没写错)
-13. [参考文献](#13-参考文献)
-14. [来源与边界](#14-来源与边界)
+2. [英语介词的分类和用法](#2-英语介词的分类和用法)
+3. [地点：*in / on / at*——空间的「分辨率」](#3-地点in--on--at空间的分辨率)
+4. [时间：*in / on / at*——同一套分辨率](#4-时间in--on--at同一套分辨率)
+5. [*to* 与 *for*：抵达终点，还是朝向目标](#5-to-与-for抵达终点还是朝向目标)
+6. [*like* 与 *as*：像，还是就是](#6-like-与-as像还是就是)
+7. [「过」的三条路线：*across / through / by*](#7-过的三条路线across--through--by)
+8. [垂直关系：*over / above*，*under / below*](#8-垂直关系over--aboveunder--below)
+9. [分离：*off* 与 *out*](#9-分离off-与-out)
+10. [能量与过程：*into / against / up / down*](#10-能量与过程into--against--up--down)
+11. [动词短语：动词 + 介词 / 副词，到底在表达什么？](#11-动词短语动词--介词--副词到底在表达什么)
+12. [介词背后的三种英语思维习惯](#12-介词背后的三种英语思维习惯)
+13. [一整段跟练](#13-一整段跟练)
+14. [如何验证自己没写错](#14-如何验证自己没写错)
+15. [参考文献](#15-参考文献)
+16. [来源与边界](#16-来源与边界)
 
 ---
 
@@ -72,7 +80,64 @@
 
 ---
 
-## 2. 地点：*in / on / at*——空间的「分辨率」
+## 2. 英语介词的分类和用法
+
+> 来源：[米拉学英语 ·《英语介词的分类和用法》](https://mp.weixin.qq.com/s/-ZmGmz69SbPIZrAfyrhLXQ)（文中署名 Mila 老师）。本节为全文整理归档，**不删原文论述与例句**；版式改为表格与有序列表便于检索。
+
+![封面 · 介词分类](./assets/61-prepositions/00-cover-classify.jpg)
+
+介词在英语里面起到连接作用，通常放在名词或代词之前，来表示词与词或词与句之间的关系，常见有时间、地点、方向、方式、原因等逻辑关系。介词可以看作是一种起到媒介功能的词类。（原文作「看做」。）今天来简单介绍一下介词的主要分类。
+
+### 2.1 按构成分
+
+按介词的构成，可以分为以下几类：
+
+| 类型 | 说明 | 例词（原文） |
+|------|------|--------------|
+| **1. 简单介词** | 由一个词构成 | *in, on, at, by, for, with, to, from, of, about, before, between, near, over, past* 等等 |
+| **2. 复合介词** | 由两个或多个单词拼起来 | *into, onto, without, within, throughout* 等 |
+| **3. 分词介词** | 分词形式的单词也可作介词 | *concerning, considering, including, excluding, following, regarding, given* 等 |
+| **4. 介词短语** | 多个词组成的固定搭配 | *according to, in front of, because of, in spite of, by means of, on behalf of, together with, along with, for the sake of, except for, due to* 等 |
+
+### 2.2 按功能分
+
+同一个介词可能会有多种含义，介词按功能可以分为以下几类：
+
+| 功能 | 例词（原文） |
+|------|--------------|
+| **1. 时间介词** | *in, on, at, during, for, since, after, before, by, till, until* 等 |
+| **2. 地点介词** | *in, on, at, to, under, below, above, over, beside, between, among, in front of, behind, around* 等 |
+| **3. 方向介词** | *to, towards, into, onto, through, across, around, over, past, out of* 等 |
+| **4. 方式介词** | *by, with, in* 等 |
+| **5. 原因介词** | *for, because of, due to* 等 |
+| **6. 其他常用介词** | *of, for, against, with, as, from* 等 |
+
+（同一词可跨多栏：如 *in / on / at* 兼地点与时间；*for* 兼原因与「其他」。下文第 3–4 节专讲点·面·内。）
+
+### 2.3 介词用法
+
+1. **后接名词**  
+   介词后面接名词是最常见的用法。  
+   **例句：** *He is interested in movies.*（他对电影感兴趣。）
+
+2. **后接代词**  
+   介词后可接代词，如果是人称，需要使用宾格形式。  
+   **例句：** *This book is for me.*（这本书是给我的。）
+
+3. **后接动词 -ing 形式**  
+   如果介词后出现动词，动词需要使用 -ing 形式。  
+   **例句：** *She is good at playing the guitar.*（她擅长弹吉他。）
+
+### 2.4 本节收束（原文）
+
+以上就是介词的主要分类，在后面的文章里会陆续介绍各种介词的详细使用方法，有需要可以关注！
+
+感谢您的阅读。公众号内容为本人编辑发布，个人能力精力有限，难免有疏漏之处，敬请广大读者交流改正，共同学习成长！（原文作「疏漏之出」。）
+
+下文第 3 节起进入按关系画面逐组精讲，可与本分类地图对照。
+---
+
+## 3. 地点：*in / on / at*——空间的「分辨率」
 
 权威依据：Cambridge *At, on and in (place)*；British Council *Prepositions of place*。[^cam-place][^bc-place]
 
@@ -82,7 +147,7 @@
 - ***on***：面（surface）  
 - ***in***：区域 / 盒子内部（within a larger area / inside）
 
-### 2.1 *at*：钉住一个点，或某个活动场所
+### 3.1 *at*：钉住一个点，或某个活动场所
 
 Cambridge：把位置看成 **point**；也用于公司、聚会、地址、治疗场所等。British Council：常用于「为某活动所在的地方」。
 
@@ -103,7 +168,7 @@ Cambridge：把位置看成 **point**；也用于公司、聚会、地址、治�
 
 不要问「地方大还是小」，要问：你是在说**落点 / 活动场所**，还是**区域内部**。
 
-### 2.2 *on*：贴合、接触一个面
+### 3.2 *on*：贴合、接触一个面
 
 Cambridge / British Council 的核心是 **surface**。
 
@@ -120,7 +185,7 @@ Cambridge / British Council 的核心是 **surface**。
 
 蜜蜂停在花上，是 *on the flower*（接触表面）；若说陷在花的结构里，才更接近 *in* 的包裹感——先看关系，再选词。
 
-### 2.3 *in*：在更大空间 / 盒子里面
+### 3.3 *in*：在更大空间 / 盒子里面
 
 Cambridge：*in* 谈**更大区域之内**。British Council：箱子、房子、城市、国家这类「里面」。
 
@@ -133,7 +198,7 @@ Cambridge：*in* 谈**更大区域之内**。British Council：箱子、房子�
 
 人也常被「包」进状态或服装里：*in trouble*、*the man in a suit*。时间上，较长时段也常作容器：*in July*、*in 1835*、*in three days*（在这段时间盒子里完成）。[^cam-time]
 
-### 2.4 同一场景，换介词，关系就变
+### 3.4 同一场景，换介词，关系就变
 
 1. *She’s at school.* → 落在学校这个活动点  
 2. *She’s in the school library.* → 在图书馆内部  
@@ -143,7 +208,7 @@ Cambridge：*in* 谈**更大区域之内**。British Council：箱子、房子�
 
 ---
 
-## 3. 时间：*in / on / at*——同一套分辨率
+## 4. 时间：*in / on / at*——同一套分辨率
 
 权威依据：Cambridge *At, on and in (time)*；British Council *Prepositions of time*。[^cam-time][^bc-time]
 
@@ -165,12 +230,12 @@ Cambridge：*in* 谈**更大区域之内**。British Council：箱子、房子�
 1. 我周一上班。→ *I work on Monday(s).*  
 2. 我七月出差。→ *I’m away in July.*  
 3. 我们七点见。→ *Let’s meet at seven.*  
-4. 周末我在家。（英式）→ *I stay home at the weekend.*  
+4. 周末我在家。（英式）→ *I stay at home at the weekend.*（口语亦见 *stay home*。）  
 5. 元旦那天全家团聚。→ *On New Year’s Day the whole family gets together.*
 
 ---
 
-## 4. *to* 与 *for*：抵达终点，还是朝向目标
+## 5. *to* 与 *for*：抵达终点，还是朝向目标
 
 权威依据：Oxford *for*；日常给予 / 朝向用法结合 Cambridge 介词总述。[^ox-for][^cam-prep]
 
@@ -204,7 +269,7 @@ Oxford 主线包括：intended for、help、purpose、reason、duration 等。[^
 
 ---
 
-## 5. *like* 与 *as*：像，还是就是
+## 6. *like* 与 *as*：像，还是就是
 
 权威依据：Cambridge *As or like?*；Oxford *like*。[^cam-aslike][^ox-like]
 
@@ -220,7 +285,7 @@ Oxford 主线包括：intended for、help、purpose、reason、duration 等。[^
 
 ---
 
-## 6. 「过」的三条路线：*across / through / by*
+## 7. 「过」的三条路线：*across / through / by*
 
 中文一个「过」，英语常要先画路径。
 
@@ -246,7 +311,7 @@ Oxford 主线包括：intended for、help、purpose、reason、duration 等。[^
 
 ---
 
-## 7. 垂直关系：*over / above*，*under / below*
+## 8. 垂直关系：*over / above*，*under / below*
 
 同样「在上方 / 下方」，英语常拆成两类画面。
 
@@ -274,7 +339,7 @@ Oxford 主线包括：intended for、help、purpose、reason、duration 等。[^
 
 ---
 
-## 8. 分离：*off* 与 *out*
+## 9. 分离：*off* 与 *out*
 
 二者都常作**小品词**，和动词绑得很紧；先抓画面，再记搭配。
 
@@ -296,7 +361,7 @@ Oxford 主线包括：intended for、help、purpose、reason、duration 等。[^
 
 ---
 
-## 9. 能量与过程：*into / against / up / down*
+## 10. 能量与过程：*into / against / up / down*
 
 ***into*：进入，常带撞击或状态蜕变**
 
@@ -318,11 +383,85 @@ Oxford 主线包括：intended for、help、purpose、reason、duration 等。[^
 
 - *calm down* · *slow down* · *write down*
 
-这里最能看清 Talmy 说的那种英语习惯：**动词给一个粗动作，后面的关系词把过程的方向与结果补全。**
+这里最能看清 Talmy 说的那种英语习惯：**动词给一个粗动作，后面的关系词把过程的方向与结果补全。**下一节把同一套方向意象，系统用到动词短语上。
 
 ---
 
-## 10. 介词背后的三种英语思维习惯
+## 11. 动词短语：动词 + 介词 / 副词，到底在表达什么？
+
+> 来源：[语言生成中 ·《动词短语：动词+介词/副词，到底在表达什么？》](https://mp.weixin.qq.com/s/ouXM2ZSaJNzU6tjHB_TL3g)。本节为全文整理归档，**不删原文论述与例句**。可与第 9–10 节的 *off / out / up / down / into* 画面对照；许多短语仍不透明（如 *put up with*），最终以词典为准。
+
+![封面 · 动词短语](./assets/61-prepositions/00-cover-phrasal.jpg)
+
+之前的文章里，我们把主动词分成了实义动词和系动词。在实际使用中，实义动词很少「单打独斗」——通常会跟一个介词或者副词绑在一起出现，组成固定的组合，也就是动词短语（Phrasal Verbs）。
+
+比如 *look*，加上不同的词，就能延伸出完全不同的意思：
+
+| 短语 | 意思（原文） |
+|------|----------------|
+| *look after* | 照顾 |
+| *look up* | 查阅 / 抬头看 |
+| *look for* | 寻找 |
+| *look into* | 调查 |
+
+动词短语的难点在于：动词后边的小词一变，整个短语的意思就变了。而且动词短语特别多，好像也没有什么规律，到底要怎么记住呢？今天我们就来看看，要怎么记住或者在不知道的时候猜测动词短语可能的意思。
+
+### 11.1 方向 → 抽象概念
+
+英语里的介词和副词，通常有一个空间或方向上的核心意象。与动词搭配出现时，「空间方向」被延伸成抽象的概念。记住最核心的方向，你甚至能直接「猜」出它的意思。
+
+### 11.2 *up*：向上、增加、完全
+
+| 层次 | 说明 | 例（原文） |
+|------|------|------------|
+| **物理方向** | 向上 | *stand up* 站起来 |
+| **延伸：增加 / 加深** | 数量增加、程度加深 | *turn up* 声音调高；*grow up* 长大 |
+| **延伸：做完** | 动作做到完全、彻底 | *eat up* 吃光；*finish up* 做完 |
+
+### 11.3 *down*：向下、减少、记录
+
+| 层次 | 说明 | 例（原文） |
+|------|------|------------|
+| **物理方向** | 向下 | *sit down* 坐下 |
+| **延伸：降低** | 降低、减少 | *slow down* 慢下来；*turn down* 调低 / 拒绝 |
+| **延伸：记下** | 把信息「按」在纸上 | *write down* 写下来；*note down* 记下 |
+
+### 11.4 *out*：向外、离开、暴露
+
+| 层次 | 说明 | 例（原文） |
+|------|------|------------|
+| **物理方向** | 向外 | *get out* 出去 |
+| **延伸：离开 / 退出** | 离开、退出 | *drop out* 退学；*check out* 结账离开 |
+| **延伸：弄明白** | 把东西挖出来、弄明白 | *find out* 查明；*figure out* 弄明白 |
+
+### 11.5 *in / into*：向内、进入
+
+| 层次 | 说明 | 例（原文） |
+|------|------|------------|
+| **物理方向** | 进入 | *come in* 进来 |
+| **延伸：加入** | 加入、参与 | *join in* 加入活动 |
+| **延伸：深入** | 深入调查 | *look into* 调查 |
+
+### 11.6 *off*：离开、脱离、关闭
+
+| 层次 | 说明 | 例（原文） |
+|------|------|------------|
+| **物理方向** | 离开表面 | *take off* 脱下 / 起飞 |
+| **延伸：切断 / 关闭** | 切断、关闭 | *turn off* 关掉；*cut off* 切断 |
+| **延伸：出发** | 离开、出发 | *set off* 出发 |
+
+只要看懂了后面小词的方向，结合动词本身，就能基本推导出意思，降低记忆动词短语的工作量。
+
+### 11.7 小结（原文）
+
+动词短语看似又多又乱，但它背后是有规律的：
+
+后边的小词（*up / down / out / in / off*）往往保留着空间方向的延伸义，理解了方向，就能猜出很多意思。
+
+每周不定时更新（公众号原文收束语，保留。）
+---
+
+## 12. 介词背后的三种英语思维习惯
 
 学介词，本质不只是背词组，而是切换一套组织经验的方式。
 
@@ -341,7 +480,7 @@ Oxford 主线包括：intended for、help、purpose、reason、duration 等。[^
 
 ---
 
-## 11. 一整段跟练
+## 13. 一整段跟练
 
 中文提示：  
 「我周一早上九点在图书馆。这本书是给你的。周末我通常在家。他以前当过老师，游泳却像鱼一样。别直接穿过草地，沿着湖边走；有问题再仔细想一遍。」
@@ -354,7 +493,7 @@ Oxford 主线包括：intended for、help、purpose、reason、duration 等。[^
 
 ---
 
-## 12. 如何验证自己没写错
+## 14. 如何验证自己没写错
 
 不要问「感觉对不对」，问「权威页怎么写」。
 
@@ -380,7 +519,7 @@ Oxford 主线包括：intended for、help、purpose、reason、duration 等。[^
 
 ---
 
-## 13. 参考文献
+## 15. 参考文献
 
 [^talmy2000]: Leonard Talmy, *Toward a Cognitive Semantics*, Vol. II, MIT Press, 2000（esp. motion-event typology: verb-framed vs satellite-framed）。概述亦见 Talmy 相关公开文稿。  
 [^talmy-main]: Leonard Talmy, “Properties of Main Verbs” 等后续讨论：Path 常落在 satellite and/or preposition；英语为 satellite-framed。  
@@ -397,19 +536,23 @@ Oxford 主线包括：intended for、help、purpose、reason、duration 等。[^
 [^tyler-evans]: Andrea Tyler & Vyvyan Evans, *The Semantics of English Prepositions*, Cambridge University Press, 2003.  
 [^dixon2021]: R. M. W. Dixon, *English Prepositions: Their Meanings and Uses*, Oxford University Press, 2021.
 
-**声明：** 本文是学习者用法与思维教程。Talmy 提供类型学框架；日常对错以 Cambridge / British Council / Oxford 公开页为准。空间画面是助记，不是否认多义与例外。发表前请用 [第 12 节](#12-如何验证自己没写错) 抽查关键句。
+**声明：** 本文以学习者用法与思维教程为骨架，并合入两篇公众号全文（第 2、11 节）。Talmy 提供类型学框架；日常对错以 Cambridge / British Council / Oxford 公开页为准。空间画面是助记，不是否认多义与例外。发表前请用 [第 14 节](#14-如何验证自己没写错) 抽查关键句。
 
 ---
 
-## 14. 来源与边界
+## 16. 来源与边界
 
 | 项 | 说明 |
 |----|------|
-| **体裁** | 学习者用法与思维教程（整理归档） |
+| **体裁** | 学习者用法与思维教程 + 两篇公众号全文合订 |
 | **用法权威** | Cambridge Dictionary Grammar；British Council LearnEnglish；Oxford Learner’s Dictionaries |
 | **类型学** | Leonard Talmy, satellite-framed / Path in satellite or preposition |
+| **合入 1** | [米拉学英语 · 英语介词的分类和用法](https://mp.weixin.qq.com/s/-ZmGmz69SbPIZrAfyrhLXQ) → 第 2 节 |
+| **合入 2** | [语言生成中 · 动词短语：动词+介词/副词，到底在表达什么？](https://mp.weixin.qq.com/s/ouXM2ZSaJNzU6tjHB_TL3g) → 第 11 节 |
 | **文件名** | `61-english-prepositions-relational-logic-treatise.md` |
 
-英式用法为默认表述（如 *at the weekend*）；美式分歧在正文已注明。固定搭配与短语动词不能只靠空间想象，以 Oxford 整组例句为准。
+英式用法为默认表述（如 *at the weekend*）；美式分歧在正文已注明。固定搭配与短语动词不能只靠空间想象，以 Oxford 整组例句为准。第 2、11 节为公众号全文归档（含原文收束语）；分类与短语例词已收成表格，**词条未删**。订正：原文「疏漏之出」→「疏漏之处」（旁注）；「看做」旁注「看作」。
+
+**配图目录：** `60-languages/assets/61-prepositions/`
 
 ---
