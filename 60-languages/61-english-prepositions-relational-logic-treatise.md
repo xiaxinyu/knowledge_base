@@ -3,7 +3,7 @@
 > 学介词最常见的失败，不是单词不认识，而是**先用中文释义去对号入座**。  
 > 本文要聊透一件事：英语介词在教怎样一种思维，以及你怎样靠这套思维把词选对。用法对齐 **Cambridge Dictionary Grammar**、**British Council LearnEnglish**、**Oxford Learner’s Dictionaries**；思维框架对齐认知语言学里 Leonard Talmy 的 **satellite-framed（卫星框架）** 观察。[^talmy2000][^cam-prep]
 
-**60-languages 位置：** 本域收自然语言学习。`61` 英语介词的关系逻辑；字母象形与一词一钩见 [60](./60-latin-alphabet-pictographic-fossils-treatise.md)。 大语言模型编年（AI 侧）仍见 [17](../10-chronicle/17-large-language-model-chronicle.md)，勿与本域「学英语」混读。
+**60-languages 位置：** 本域收自然语言学习。`61` 英语介词的关系逻辑；字母象形与一词一钩见 [60](./60-latin-alphabet-pictographic-fossils-treatise.md)；希腊元音化重塑腓尼基字母见 [62](./62-greek-alphabet-phoenician-reshaping-treatise.md)；句子成分见 [63](./63-english-sentence-elements-treatise.md)。大语言模型编年（AI 侧）仍见 [17](../10-chronicle/17-large-language-model-chronicle.md)，勿与本域「学英语」混读。
 
 **读完你应能做到：**
 
