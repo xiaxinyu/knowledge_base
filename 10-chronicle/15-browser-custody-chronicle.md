@@ -2,13 +2,13 @@
 
 > 你每天在自己的电脑上运行几十个陌生人写的程序，却从来没有点过一次「安装」。让这件事不出事的，是浏览器。
 >
-> 本文是浏览器三十余年的编年：一条暗线是**代管**——程序是别人的，机器是你的，中间站着浏览器；每扩大一层代管范围，就多一种出事方式，也多一条被迫写出的规矩。可与本库 [14](./14-internet-history-chronicle.md)（协议、入口与收束）、[16](./16-http-protocol-chronicle.md)（HTTP 承载如何换代）、[10](./10-computing-cloud-chronicle.md)（计算如何池化）、[40](../40-paradigm/40-unix-agent-stateless-philosophy.md)（工具边界与沙盒）、[50](../50-strategy/50-ai-industry-disruption-strategy.md)（智能体入口尚未出现）对照：一篇写窗口如何卡位，一篇写窗口下的应用层合同，本文写窗口内部如何替你挡。
+> 本文是浏览器三十余年的编年：一条暗线是**代管**——程序是别人的，机器是你的，中间站着浏览器；每扩大一层代管范围，就多一种出事方式，也多一条被迫写出的规矩。可与本库 [14](./14-internet-history-chronicle.md)（协议、入口与收束）、[16](../70-protocols/16-http-protocol-chronicle.md)（HTTP 承载如何换代）、[10](./10-computing-cloud-chronicle.md)（计算如何池化）、[40](../40-paradigm/40-unix-agent-stateless-philosophy.md)（工具边界与沙盒）、[50](../50-strategy/50-ai-industry-disruption-strategy.md)（智能体入口尚未出现）对照：一篇写窗口如何卡位，一篇写窗口下的应用层合同，本文写窗口内部如何替你挡。
 
 先给一个直接答案：
 
 > **浏览器真正的产品不是速度，是「你可以放心点开一个陌生链接」这件事。** 它替你去别人的服务器取回东西，在你的机器上把这些东西跑起来，同时尽量不让它们碰到不该碰的地方。三十多年里，代管的东西从文字扩到图片、脚本、视频、位置、摄像头，再到显卡与扩展；规矩从同源策略、弹窗拦截、多进程沙盒与 CSP，到权限提示、默认 HTTPS 与引擎事实集中。没有一条是先见之明——全都是先出事，再补。它并不是替你挑出了安全的网页；它是替你假设了每一个网页都不安全。
 
-**10-chronicle 系列位置：** [10](./10-computing-cloud-chronicle.md)–[12](./12-artificial-intelligence-chronicle.md) 写计算、信息与智能；[13](./13-world-hegemony-transfer-chronicle.md) 写公共品与霸权；[14](./14-internet-history-chronicle.md) 写协议与入口；[16](./16-http-protocol-chronicle.md) 写 HTTP 承载如何换代。本文是**浏览器如何成为客户端上的代管人**：安全边界如何一层层赔出来。术语先看第 1.1 节。
+**10-chronicle 系列位置：** [10](./10-computing-cloud-chronicle.md)–[12](./12-artificial-intelligence-chronicle.md) 写计算、信息与智能；[13](./13-world-hegemony-transfer-chronicle.md) 写公共品与霸权；[14](./14-internet-history-chronicle.md) 写协议与入口；[16](../70-protocols/16-http-protocol-chronicle.md) 写 HTTP 承载如何换代。本文是**浏览器如何成为客户端上的代管人**：安全边界如何一层层赔出来。术语先看第 1.1 节。
 
 ## 摘要
 
@@ -73,7 +73,7 @@
 
 ### 1.2 边界
 
-1. **本文写客户端代管，不写整部互联网史。** 协议与入口见 [14](./14-internet-history-chronicle.md)；HTTP 承载换代见 [16](./16-http-protocol-chronicle.md)；浏览器在入口链上是「窗口」一层，本文把它剖开。  
+1. **本文写客户端代管，不写整部互联网史。** 协议与入口见 [14](./14-internet-history-chronicle.md)；HTTP 承载换代见 [16](../70-protocols/16-http-protocol-chronicle.md)；浏览器在入口链上是「窗口」一层，本文把它剖开。  
 2. **案例是论证口径，不是厂商判决。** 「Chrome 是不是新的 IE」只取可核对的同与不同：开源与标准参与是真的；引擎事实集中也是真的。  
 3. **份额是页面浏览量统计的映射，不是安装量法庭。** 引擎占比由浏览器份额加总估算；iOS 强制 WebKit 会使「按品牌名加总」低估 WebKit、高估 Blink 的真实覆盖——正文标明口径。[^statcounter-engine]  
 4. **隐私、扩展与广告政策会动。** 第三方 Cookie、Privacy Sandbox、Manifest 版本等以厂商与监管当时公告为准；正文写结构，不冻结某一版路线图。  
@@ -195,7 +195,7 @@ Gmail 和 Google 地图用这个零件做出了新东西：拖动地图，内容
 
 ### 6.2 HTML5 把应用零件内建
 
-随后 HTML5 与相关 API（画布、本地存储、音视频等）继续把「应用该有的零件」写进平台本身——下一节插件之死，正是这条线的收口。承载层如何从 HTTP/1.1 走到多路复用，见 [16](./16-http-protocol-chronicle.md)。
+随后 HTML5 与相关 API（画布、本地存储、音视频等）继续把「应用该有的零件」写进平台本身——下一节插件之死，正是这条线的收口。承载层如何从 HTTP/1.1 走到多路复用，见 [16](../70-protocols/16-http-protocol-chronicle.md)。
 
 ### 6.3 多进程、沙盒与 CSP
 
@@ -247,7 +247,7 @@ Chrome 在 2015 年 9 月（Chrome 45）彻底移除了 **NPAPI** 插件接口�
 
 ### 8.2 默认 HTTPS
 
-早年只有付款页面才上 HTTPS，因为证书贵、配置麻烦。2015 年下半年 Let's Encrypt 开始免费发证并逐步被根信任，成本这道坎没了。2018 年 7 月，Chrome 68 把所有不加密的网站直接标成「不安全」。一条规矩要真正落地，往往得先让不守规矩变得难看。[^https-default] 协议栈上 HTTP/2、HTTP/3 在浏览器里几乎总与 TLS 同绑，见 [16](./16-http-protocol-chronicle.md)。
+早年只有付款页面才上 HTTPS，因为证书贵、配置麻烦。2015 年下半年 Let's Encrypt 开始免费发证并逐步被根信任，成本这道坎没了。2018 年 7 月，Chrome 68 把所有不加密的网站直接标成「不安全」。一条规矩要真正落地，往往得先让不守规矩变得难看。[^https-default] 协议栈上 HTTP/2、HTTP/3 在浏览器里几乎总与 TLS 同绑，见 [16](../70-protocols/16-http-protocol-chronicle.md)。
 
 ### 8.3 第三方跟踪
 

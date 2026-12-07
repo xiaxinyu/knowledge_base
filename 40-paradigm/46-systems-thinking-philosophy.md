@@ -325,7 +325,7 @@
 
 **关键基础设施中的安全与依赖。** 供应链网络安全日益被表述为**涌现性质**：风险来自依赖拓扑与耦合强度，而不仅是「某个供应商问卷没填好」。清单式第三方管理必要，但不足以看见级联路径。[^sc-cyber]
 
-**与本库其他文的接口。** 服务架构代际迁移（[21](../20-architecture/21-service-architecture-evolution.md)）是复杂度转移；熵文（[43](./43-entropy-complex-systems-philosophy.md)）是散热与控制；Agent Teams（[45](./45-agent-teams-collaboration-treatise.md)）证明「堆 Agent 不是加法」——协作机制才是连接。运维自治（[44](./44-agentic-ops-frontier-treatise.md)）则提醒：改生产系统时，杠杆常在目标、信息流与治理规则，而不在「再买一个模型」。
+**与本库其他文的接口。** 服务架构代际迁移（[21](../20-architecture/enterprise/21-service-architecture-evolution.md)）是复杂度转移；熵文（[43](./43-entropy-complex-systems-philosophy.md)）是散热与控制；Agent Teams（[45](./45-agent-teams-collaboration-treatise.md)）证明「堆 Agent 不是加法」——协作机制才是连接。运维自治（[44](./44-agentic-ops-frontier-treatise.md)）则提醒：改生产系统时，杠杆常在目标、信息流与治理规则，而不在「再买一个模型」。
 
 ---
 

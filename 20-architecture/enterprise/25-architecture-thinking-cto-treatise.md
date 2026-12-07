@@ -8,7 +8,7 @@
 
 > **互联网时代的架构师靠高质量决策生存，不靠多画一张架构图。书把这件事收成三层：三种思维定式（价值、实证、成长）——价值是第一性，实证与成长由它推出；六条生存法则把定式落成取舍、人性、经济账、技术趋势、外部适应性与文化；五级跳则说明成长不是把写代码做到极致，而是从结构化设计，跨到横向问题、跨域共识、技术壁垒，直到为企业创造生存优势。没有复盘的架构活动，等于白做。**
 
-**20-architecture 系列位置：** [20](./20-enterprise-architecture-treatise.md) 是企业架构如何翻译战略；[21](./21-service-architecture-evolution.md)–[24](./24-calico-l3-dataplane-treatise.md) 是代际、一致性与数据面。本文是**架构师这个角色如何思考**。组织承接个人提效见 [41](../40-paradigm/41-ai-engineering-paradigm.md)；系统=要素+连接+目标见 [46](../40-paradigm/46-systems-thinking-philosophy.md)。术语先看第 1.1 节。
+**20-architecture 系列位置：** [20](./20-enterprise-architecture-treatise.md) 是企业架构如何翻译战略；[21](./21-service-architecture-evolution.md)–[24](../platform/24-calico-l3-dataplane-treatise.md) 是代际、一致性与数据面。本文是**架构师这个角色如何思考**。组织承接个人提效见 [41](../../40-paradigm/41-ai-engineering-paradigm.md)；系统=要素+连接+目标见 [46](../../40-paradigm/46-systems-thinking-philosophy.md)。术语先看第 1.1 节。
 
 ## 摘要
 
@@ -306,9 +306,9 @@
 | ------ | ---- | -------------- |
 | 战略与系统对不齐 | [20](./20-enterprise-architecture-treatise.md) | 个人决策的罗盘：价值、唯一目标、经济账 |
 | 服务拆完更乱 | [21](./21-service-architecture-evolution.md) | 粒度还要过人的负载与心理安全感 |
-| 个人变快、组织接不住 | [41](../40-paradigm/41-ai-engineering-paradigm.md) | 法则六与成长的充分条件：文化与决策权 |
-| 看不见结构只看见零件 | [46](../40-paradigm/46-systems-thinking-philosophy.md) | 全方位思维是活动早期的整体视角，批判思维是随后的砍法 |
-| 把技术当护城河口号 | [50](../50-strategy/50-ai-industry-disruption-strategy.md) | 第 4 级才是「构筑壁垒」；壁垒要能提高生存概率，不是栈的新名词 |
+| 个人变快、组织接不住 | [41](../../40-paradigm/41-ai-engineering-paradigm.md) | 法则六与成长的充分条件：文化与决策权 |
+| 看不见结构只看见零件 | [46](../../40-paradigm/46-systems-thinking-philosophy.md) | 全方位思维是活动早期的整体视角，批判思维是随后的砍法 |
+| 把技术当护城河口号 | [50](../../50-strategy/50-ai-industry-disruption-strategy.md) | 第 4 级才是「构筑壁垒」；壁垒要能提高生存概率，不是栈的新名词 |
 
 ---
 

@@ -2,13 +2,13 @@
 
 > HTTP 的名字三十余年几乎未变，变的是**一次连接里如何并发、丢包堵到哪一层、以及路上能否被窃听**。语义层大体连续；承载与并发模型则代际替换。
 >
-> 本文是 HTTP 从实验单行协议走到 HTTP/3 的编年。可与本库 [14](./14-internet-history-chronicle.md)（协议即权力）、[15](./15-browser-custody-chronicle.md)（浏览器如何代管）、[16a](./16a-tcp-ip-illustrated-treatise.md)（TCP/IP 栈分工与队头阻塞的传输层根）、[40](../40-paradigm/40-unix-agent-stateless-philosophy.md)（无状态与可组合）、[11](./11-information-theory-chronicle.md)（可靠传输与冗余）、[27](../20-architecture/27-mqtt-over-quic-treatise.md)（MQTT 接到同一条 QUIC 运输）对照。
+> 本文是 HTTP 从实验单行协议走到 HTTP/3 的编年。可与本库 [14](../10-chronicle/14-internet-history-chronicle.md)（协议即权力）、[15](../10-chronicle/15-browser-custody-chronicle.md)（浏览器如何代管）、[16a](./16a-tcp-ip-illustrated-treatise.md)（TCP/IP 栈分工与队头阻塞的传输层根）、[40](../40-paradigm/40-unix-agent-stateless-philosophy.md)（无状态与可组合）、[11](../10-chronicle/11-information-theory-chronicle.md)（可靠传输与冗余）、[27](./27-mqtt-over-quic-treatise.md)（MQTT 接到同一条 QUIC 运输）对照。
 
 先给一个直接答案：
 
 > **HTTP 始终是应用层上的请求与响应；代际换的不是动词表，而是「一页很多资源」撞上的那一层瓶颈。** 无状态说的是协议不替你记会话，不是网上没有登录。0.9→1.0 补元数据与类型；1.0→1.1 补长连接与 Host，却把 **HTTP 消息层队头阻塞**留给管道与多连接权宜；1.1→2 用帧复用消掉消息层 FIFO；2→3 接到 QUIC，因 HTTP/2 仍叠在**单条 TCP 字节流**上——那是另一层 **TCP 队头阻塞**。HTTPS 是信道轴，与版本号并行。两种 HOL 机制不同（见 §1.5）；队头阻塞不会消失，只会换层。
 
-**10-chronicle 系列位置：** [14](./14-internet-history-chronicle.md) 写入口与收束；[15](./15-browser-custody-chronicle.md) 写客户端代管。本文写**浏览器与服务器之间那条应用层合同**如何一代代改写。术语先看第 1.1 节。
+**70-protocols 位置：** [14](../10-chronicle/14-internet-history-chronicle.md) 写入口与收束；[15](../10-chronicle/15-browser-custody-chronicle.md) 写客户端代管。本文写**浏览器与服务器之间那条应用层合同**如何一代代改写。术语先看第 1.1 节。
 
 ## 摘要
 
@@ -176,7 +176,7 @@ flowchart TB
 2. **HTTP**——交换超文本文档的简单协议；  
 3. **浏览器与服务器**——一边显示（并可编辑），一边提供可访问文档（早期服务端思路即后来 `httpd` 一类程序的前身）。
 
-最早的站点与服务跑在 CERN 的 NeXT 上，主机名 `info.cern.ch` 仍是这段史的地标。1991 年 8 月，伯纳斯-李在 `alt.hypertext` 上公开说明，常被视为 Web 作为公共项目的起点之一。[^cern-www] 浏览器如何把陌生页面代管在本机，见 [15](./15-browser-custody-chronicle.md)。
+最早的站点与服务跑在 CERN 的 NeXT 上，主机名 `info.cern.ch` 仍是这段史的地标。1991 年 8 月，伯纳斯-李在 `alt.hypertext` 上公开说明，常被视为 Web 作为公共项目的起点之一。[^cern-www] 浏览器如何把陌生页面代管在本机，见 [15](../10-chronicle/15-browser-custody-chronicle.md)。
 
 **所以这一段定下什么：** 全球信息空间靠「可链接的文档 + 取回协议 + 显示端」成立；协议从一开始就被设计得薄，以便独立演进。
 
@@ -291,7 +291,7 @@ HTTP 版本演进回答「怎么并发」；**HTTPS 回答「路上能不能被�
 2. **认证：** 证书链把公钥绑到名字上，降低中间人冒充。  
 3. **完整性：** 记录被改，校验失败。
 
-浏览器把「不安全」标在地址栏上，是把信道规矩做成产品默认——见 [15](./15-browser-custody-chronicle.md) 默认 HTTPS 一节。现代栈里，TLS 握手还常带 **ALPN**：客户端与服务器用短名字商定接下来跑 `http/1.1` 还是 `h2`。[^alpn] HTTP/2、HTTP/3 在浏览器里几乎总与加密部署绑在一起；明文 h2c 存在，但不是大众上网的主路径。TLS 1.3 与 QUIC 的「运输 + 加密一体」是同一条降 RTT 的河。
+浏览器把「不安全」标在地址栏上，是把信道规矩做成产品默认——见 [15](../10-chronicle/15-browser-custody-chronicle.md) 默认 HTTPS 一节。现代栈里，TLS 握手还常带 **ALPN**：客户端与服务器用短名字商定接下来跑 `http/1.1` 还是 `h2`。[^alpn] HTTP/2、HTTP/3 在浏览器里几乎总与加密部署绑在一起；明文 h2c 存在，但不是大众上网的主路径。TLS 1.3 与 QUIC 的「运输 + 加密一体」是同一条降 RTT 的河。
 
 **所以这一层定下什么：** 保密与认证成为 Web 默认合同的一部分；版本协商从「猜」变成握手里的显式字段。它**不**消除 1.1 的消息层队头阻塞——那笔债要等到 SPDY/HTTP/2 才还。
 
@@ -365,7 +365,7 @@ TCP 连接常绑死四元组（源 IP、源端口、目的 IP、目的端口）�
 
 ### 8.4 FEC 不是现行标配
 
-早期 Google QUIC 试验过简单 XOR 前向纠错（FEC）：可降低重传率，但对搜索延迟无统计显著收益，对视频甚至增加卡顿；且单包 FEC 只能覆盖约三成 RTT 尺度的丢包事件，实现复杂度高。Google 约在 **2016 年初** 去掉 XOR FEC。[^quic-fec] **IETF QUIC 核心规范不以 FEC 为可靠传输主路径**，丢包主要靠检测与重传。冗余与纠错的一般道理见 [11](./11-information-theory-chronicle.md)；不要把实验特性写进现行 HTTP/3 必考清单。
+早期 Google QUIC 试验过简单 XOR 前向纠错（FEC）：可降低重传率，但对搜索延迟无统计显著收益，对视频甚至增加卡顿；且单包 FEC 只能覆盖约三成 RTT 尺度的丢包事件，实现复杂度高。Google 约在 **2016 年初** 去掉 XOR FEC。[^quic-fec] **IETF QUIC 核心规范不以 FEC 为可靠传输主路径**，丢包主要靠检测与重传。冗余与纠错的一般道理见 [11](../10-chronicle/11-information-theory-chronicle.md)；不要把实验特性写进现行 HTTP/3 必考清单。
 
 ### 8.5 部署与份额
 
@@ -409,7 +409,7 @@ HTTP/3 要求路径允许 UDP，且中间盒不乱改；不通时客户端通常
 
 [^cern-proposal]: Tim Berners-Lee, *Information Management: A Proposal*, CERN, March 1989 / May 1990. https://www.w3.org/History/1989/proposal-msw.html 。分布式超文本设想；当时未定名 WWW，亦未定义日后的 HTTP/0.9 线格式。
 
-[^cern-www]: CERN / W3C 史述：1990 年 HTML、HTTP 与 WorldWideWeb 浏览器/服务器落地；早期站点 `info.cern.ch`。与本库 [15](./15-browser-custody-chronicle.md) 中 NeXT 节点互参。另见 MDN *Evolution of HTTP* 对 1989–1991 节点的整理：https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/Evolution_of_HTTP 。
+[^cern-www]: CERN / W3C 史述：1990 年 HTML、HTTP 与 WorldWideWeb 浏览器/服务器落地；早期站点 `info.cern.ch`。与本库 [15](../10-chronicle/15-browser-custody-chronicle.md) 中 NeXT 节点互参。另见 MDN *Evolution of HTTP* 对 1989–1991 节点的整理：https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/Evolution_of_HTTP 。
 
 [^http09]: W3C, *The Original HTTP as defined in 1991*（HTTP/0.9）. https://www.w3.org/Protocols/HTTP/AsImplemented.html 。单行 GET、响应为 HTML 字节流、无状态码、服务端送完断连；请求描述为幂等。
 

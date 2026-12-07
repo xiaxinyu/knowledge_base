@@ -2,13 +2,13 @@
 
 > `int x = array[100];` 在程序员眼里是一行赋值；在机器眼里，是编译成指令、取指译码、数据通路运算，以及地址翻译、多级 Cache 与可能的 DRAM。算术往往很便宜；真正贵的，常常是数据离核心有多远。
 >
-> 组成原理的核心，是抽象计算模型如何被逐层实现为可执行机器指令的物理系统。本文把其中最常卡住的一段——**一次 Load 如何找到数据**——拆成可跟的链路：**语句 / 指令 → Virtual Address → MMU / TLB / Page Table → Physical Address → Cache（按 tag / set / offset 定位；靠局部性降低平均代价）→ Memory Controller → DRAM**。可与本库 [10](../10-chronicle/10-computing-cloud-chronicle.md)（计算如何池化）、[26a](./26a-cpu-instruction-pipeline-treatise.md)（指令如何叠进流水线）、[22](./22-distributed-consistency-treatise.md)（跨节点之后的另一套「找数据」）对照：本文写单机上一次访存的硬件路径，不是分布式副本协议。
+> 组成原理的核心，是抽象计算模型如何被逐层实现为可执行机器指令的物理系统。本文把其中最常卡住的一段——**一次 Load 如何找到数据**——拆成可跟的链路：**语句 / 指令 → Virtual Address → MMU / TLB / Page Table → Physical Address → Cache（按 tag / set / offset 定位；靠局部性降低平均代价）→ Memory Controller → DRAM**。可与本库 [10](../../10-chronicle/10-computing-cloud-chronicle.md)（计算如何池化）、[26a](./26a-cpu-instruction-pipeline-treatise.md)（指令如何叠进流水线）、[22](../platform/22-distributed-consistency-treatise.md)（跨节点之后的另一套「找数据」）对照：本文写单机上一次访存的硬件路径，不是分布式副本协议。
 
 先给一个直接答案：
 
 > **CPU 不是拿着程序里的地址去 RAM 里「搜索标签」。** 高级语言先变成机器指令；指令在处理器里经取指、译码与数据通路完成运算。算术本身往往很便宜，但主存（DRAM）相对核心慢得多——若不加缓冲，大量周期会耗在等数据上。访存时，程序给出的多半是**虚拟地址（VA）**；**MMU** 借助 **TLB**（及必要时遍历 **Page Table**）把它译成**物理地址（PA）**；随后在 **Cache**（靠近核心的小容量高速 SRAM）里用地址切成的 **offset / set index / tag** 定位一行；全未命中才经 **Memory Controller** 访问 **DRAM**，并通常整行填入 Cache。三者各答一问：**TLB**——这一页映到哪；**Cache**——附近是否已有这份数据；**DRAM 子系统**——物理介质上如何选通。Cache 有效，是因为程序常有**时间 / 空间局部性**；访问模式友好时极快，TLB Miss 与 Cache Miss 叠加时极贵——慢的往往不是算术，而是这条链路。
 
-**20-architecture 位置：** [20](./20-enterprise-architecture-treatise.md)–[25](./25-architecture-thinking-cto-treatise.md) 多写企业与平台架构；[26a](./26a-cpu-instruction-pipeline-treatise.md) 写指令级重叠。本文写**机器内部的访存与执行骨架**：一条语句如何落到指令与数据通路，一次 Load 又经过哪些硬件与 OS 交界。术语与关系总图见第 1 节。
+**20-architecture 位置：** [20](../enterprise/20-enterprise-architecture-treatise.md)–[25](../enterprise/25-architecture-thinking-cto-treatise.md) 多写企业与平台架构；[26a](./26a-cpu-instruction-pipeline-treatise.md) 写指令级重叠。本文写**机器内部的访存与执行骨架**：一条语句如何落到指令与数据通路，一次 Load 又经过哪些硬件与 OS 交界。术语与关系总图见第 1 节。
 
 ## 摘要
 

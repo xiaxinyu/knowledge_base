@@ -4,13 +4,13 @@
 > 由此出现两类读出形态：多次 `send` 的内容被一次 `recv` 一并返回（粘包）；一次 `send` 的内容被多次 `recv` 分段返回（半包 / 拆包）。二者并非内核缺陷，而是应用层未在字节流上建立消息边界。  
 > 工程对策称为 **message framing（消息分帧）**：由应用协议定义边界，接收端据此将字节流还原为消息。[^cleary-framing]
 >
-> 对照：[16a](./16a-tcp-ip-illustrated-treatise.md)（TCP 与 socket）、[16](./16-http-protocol-chronicle.md)（HTTP 定界）、[28](../20-architecture/28-http-rpc-microservice-communication-treatise.md)（RPC 内置分帧）。
+> 对照：[16a](./16a-tcp-ip-illustrated-treatise.md)（TCP 与 socket）、[16](./16-http-protocol-chronicle.md)（HTTP 定界）、[28](./28-http-rpc-microservice-communication-treatise.md)（RPC 内置分帧）。
 
 **结论：**
 
 > **`send` 与 `recv` 的调用次数无对应关系。** 在 TCP 上还原消息必须依赖应用层分帧。工业常用三类方案，并与 Netty 解码器同构：定长、分隔符、长度字段；自定义二进制协议宜优先**长度前缀**（4 字节网络序长度 + payload）。`TCP_NODELAY` 与 PSH 仅影响发送时机或交付提示，**不能**替代分帧。[^cleary-framing][^netty-len][^rfc9293]
 
-**10-chronicle 位置：** [16a](./16a-tcp-ip-illustrated-treatise.md) 论述传输层字节流合同；本文论述应用层如何在该流上**界定并还原消息**。
+**70-protocols 位置：** [16a](./16a-tcp-ip-illustrated-treatise.md) 论述传输层字节流合同；本文论述应用层如何在该流上**界定并还原消息**。
 
 ## 摘要
 

@@ -2,7 +2,7 @@
 
 > 孤立系统里，熵只增不减。我们每天却生活在树、城市、技术与文明一层层堆起来的世界里。两件事同时成立，只因为「有序」从来不是总熵下降，而是**局部被控制住的维度**。每一次让事情更整齐，都是把混乱搬到别处。
 >
-> 本文用「熵」一条线索，把收拾房间、空调、制度、产品、进化与诊断收成同一套分析框架。写给普通读者。可与 [21 服务架构演进](../20-architecture/21-service-architecture-evolution.md) 对照：彼处是复杂度在架构代际间转移，此处是同一原理在任意系统上的一般说法。
+> 本文用「熵」一条线索，把收拾房间、空调、制度、产品、进化与诊断收成同一套分析框架。写给普通读者。可与 [21 服务架构演进](../20-architecture/enterprise/21-service-architecture-evolution.md) 对照：彼处是复杂度在架构代际间转移，此处是同一原理在任意系统上的一般说法。
 
 先给一个直接答案：
 
@@ -497,7 +497,7 @@ flowchart LR
 
 ## 11. 参考文献
 
-同一篇内概念互相指回：熵 → 搬运 → 散热 → 刚柔 → 进化 → 三问。与 [21](../20-architecture/21-service-architecture-evolution.md) 合读：架构代际是熵在工程里的专名；本文是通用语法。
+同一篇内概念互相指回：熵 → 搬运 → 散热 → 刚柔 → 进化 → 三问。与 [21](../20-architecture/enterprise/21-service-architecture-evolution.md) 合读：架构代际是熵在工程里的专名；本文是通用语法。
 
 [^clausius]: Rudolf Clausius 对热力学第二定律的经典表述：孤立系统中熵不减。见任何标准热力教材对 Clausius 不等式的介绍。
 [^boltzmann]: Ludwig Boltzmann，\(S = k \ln W\)：熵与微观状态数。

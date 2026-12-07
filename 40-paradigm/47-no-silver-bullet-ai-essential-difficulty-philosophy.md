@@ -2,7 +2,7 @@
 
 > 传说里只有银色子弹能杀死狼人。做软件的人找了几十年这样一颗子弹——一个能让效率一下子翻十倍的技术或方法。Frederick P. Brooks, Jr. 近四十年前的结论是：**没有。**
 >
-> 今天用自然语言就能让模型写出大量代码，营销口径里「十倍、百倍」并不少见。本文把 Brooks 的划分重新对准 AI 时代，按一条因果链读完：**偶然 / 本质如何分 → 九成算术约束什么 → 当代证据测的是哪一层 → 产品现场卡在哪 → 「决定要构建什么」为何轮到每一个人。** 可与 [41](./41-ai-engineering-paradigm.md)（组织如何承接吞吐）、[21](../20-architecture/21-service-architecture-evolution.md)（复杂度代际转移）、[50](../50-strategy/50-ai-industry-disruption-strategy.md)（预测变便宜 ≠ 好决策）、[43](./43-entropy-complex-systems-philosophy.md)（压一维、鼓一维）对照。
+> 今天用自然语言就能让模型写出大量代码，营销口径里「十倍、百倍」并不少见。本文把 Brooks 的划分重新对准 AI 时代，按一条因果链读完：**偶然 / 本质如何分 → 九成算术约束什么 → 当代证据测的是哪一层 → 产品现场卡在哪 → 「决定要构建什么」为何轮到每一个人。** 可与 [41](./41-ai-engineering-paradigm.md)（组织如何承接吞吐）、[21](../20-architecture/enterprise/21-service-architecture-evolution.md)（复杂度代际转移）、[50](../50-strategy/50-ai-industry-disruption-strategy.md)（预测变便宜 ≠ 好决策）、[43](./43-entropy-complex-systems-philosophy.md)（压一维、鼓一维）对照。
 
 先给一个直接答案：
 
@@ -225,11 +225,11 @@ AI 很适合加速原型与备选方案的**表达**；它不免除对接口、�
 | 篇 | 合读关系 |
 | -- | -------- |
 | [41](./41-ai-engineering-paradigm.md) | 本文辨认「加速了偶然」；彼文回答吞吐泄到组织何处、如何用 5+2 承接 |
-| [21](../20-architecture/21-service-architecture-evolution.md) | 复杂度不会消失只会转移；偶然被 AI 移走后，复杂度涌向产品与治理 |
+| [21](../20-architecture/enterprise/21-service-architecture-evolution.md) | 复杂度不会消失只会转移；偶然被 AI 移走后，复杂度涌向产品与治理 |
 | [43](./43-entropy-complex-systems-philosophy.md) | 压编码维，熵鼓到评审、合规与决策维 |
 | [50](../50-strategy/50-ai-industry-disruption-strategy.md) | 预测与生成变便宜 ≠ 自动好决策；护城河在数据与主流程 |
 | [46](./46-systems-thinking-philosophy.md) | 先看见要素、连接与真正目标，再谈「要构建什么」 |
-| [25](../20-architecture/25-architecture-thinking-cto-treatise.md) | 架构师靠决策生存；与「精确决定要构建什么」同向 |
+| [25](../20-architecture/enterprise/25-architecture-thinking-cto-treatise.md) | 架构师靠决策生存；与「精确决定要构建什么」同向 |
 
 ---
 
@@ -268,7 +268,7 @@ AI 很适合加速原型与备选方案的**表达**；它不免除对接口、�
 5. **十倍叙事要对齐分母：** 任务层可加速，仓库层可能变慢，组织层常被评审与稳定性吸收——可同时成立。  
 6. **现场：** 产品与接口的概念构造才是卡点；空位提醒 → 加购 / 支付即是范例。  
 7. **命题更新受众：** 难的是决定要说什么 / 要构建什么；自然语言降低「说出」门槛后，这句话对所有用 AI 构建系统的人有效。  
-8. **合读：** 辨认见本文，承接见 [41](./41-ai-engineering-paradigm.md)，转移见 [21](../20-architecture/21-service-architecture-evolution.md) / [43](./43-entropy-complex-systems-philosophy.md)。
+8. **合读：** 辨认见本文，承接见 [41](./41-ai-engineering-paradigm.md)，转移见 [21](../20-architecture/enterprise/21-service-architecture-evolution.md) / [43](./43-entropy-complex-systems-philosophy.md)。
 
 ---
 

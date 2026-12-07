@@ -8,7 +8,7 @@
 > **演进不是消灭复杂度，而是选择「把哪一类复杂度交给谁」。**  
 > 每一代移走旧痛点，同时换上新痛点。好的演进，是让当前最痛的那一类离开业务开发者日常视野——下沉基础设施、外包云厂商，或沉淀为模式语言。
 
-一般原理见 [43](../40-paradigm/43-entropy-complex-systems-philosophy.md)。正文对齐 Fowler / Richardson / Azure / CNCF。[^fenix][^richardson-ms][^fowler-ms]
+一般原理见 [43](../../40-paradigm/43-entropy-complex-systems-philosophy.md)。正文对齐 Fowler / Richardson / Azure / CNCF。[^fenix][^richardson-ms][^fowler-ms]
 
 **三条分论（后文按此推进）：**
 
@@ -90,13 +90,13 @@ UNIX 风格预设：远程调用应尽可能透明，开发者不必关心目标
 
 **（1）定位与调度** — 本地靠符号链接；远程须先回答「实例此刻可达的地址」。地址因上下线、多副本而动态，于是有服务发现与负载均衡。手段可在客户端库，也可下沉到 DNS / 反代 / 控制平面——问题本身从这一时代起就存在。
 
-**（2）故障与韧性** — 丢包、假死、分区迫使显式约定：超时、重试预算与幂等、熔断、隔离 / 舱壁、降级。网络分区与 CAP 取舍见 [22](./22-distributed-consistency-treatise.md)。微服务断路器、Mesh 超时重试，都在回访本域。
+**（2）故障与韧性** — 丢包、假死、分区迫使显式约定：超时、重试预算与幂等、熔断、隔离 / 舱壁、降级。网络分区与 CAP 取舍见 [22](../platform/22-distributed-consistency-treatise.md)。微服务断路器、Mesh 超时重试，都在回访本域。
 
-**（3）表示与传输** — 远程只能传可序列化字节：编码、消息边界、同步 RPC 或异步消息、连接多路复用。「HTTP 慢还是 RPC 快」多落在这一层组合差（见 [28](./28-http-rpc-microservice-communication-treatise.md)）。
+**（3）表示与传输** — 远程只能传可序列化字节：编码、消息边界、同步 RPC 或异步消息、连接多路复用。「HTTP 慢还是 RPC 快」多落在这一层组合差（见 [28](../../70-protocols/28-http-rpc-microservice-communication-treatise.md)）。
 
 **（4）安全与权限** — 网络撕开信任边界：传输加密（TLS）、认证、授权。Kerberos 是早期经典；现代 mTLS / 零信任 / 网关鉴权仍在同一域叠代。
 
-**（5）正确性** — 多机下的一致、冲突与重复：强一致换延迟与可用；放宽则把复杂度推给补偿与幂等。微服务拆库后以 Saga / 事件 / CQRS 再成主战场（§4.4；[22](./22-distributed-consistency-treatise.md)）。
+**（5）正确性** — 多机下的一致、冲突与重复：强一致换延迟与可用；放宽则把复杂度推给补偿与幂等。微服务拆库后以 Saga / 事件 / CQRS 再成主战场（§4.4；[22](../platform/22-distributed-consistency-treatise.md)）。
 
 这些探索催生了 RPC、DFS。1984 年 Birrell & Nelson 发表 *Implementing Remote Procedure Calls*；[^birrell-rpc] 同期 Sun 推动 ONC RPC / XDR。[^sun-rpc]
 
@@ -172,7 +172,7 @@ SOA 试图同时回答服务识别、业务拆解与集成标准化：合同是 
 
 | 问题 | 常见选项（示例） |
 | ---- | ---------------- |
-| 远程调用 | Dubbo、gRPC、Thrift、Finagle……（见 [28](./28-http-rpc-microservice-communication-treatise.md)） |
+| 远程调用 | Dubbo、gRPC、Thrift、Finagle……（见 [28](../../70-protocols/28-http-rpc-microservice-communication-treatise.md)） |
 | 服务发现 | Eureka、Consul、Nacos、ZooKeeper、etcd…… |
 | 配置 / 熔断 | Spring Cloud、自研或厂商方案 |
 
@@ -184,7 +184,7 @@ SOA 试图同时回答服务识别、业务拆解与集成标准化：合同是 
 | - | - |
 | **特征** | 按业务垂直切分；独立进程与部署；进程外边界；轻量网络通信 |
 | **收益** | 团队 / 发布并行；增量演进；细粒度伸缩；缩小单服务认知负荷 |
-| **代价** | 活动部件暴增；复杂度迁到运维与拓扑；分布式固有难题（见 [22](./22-distributed-consistency-treatise.md)） |
+| **代价** | 活动部件暴增；复杂度迁到运维与拓扑；分布式固有难题（见 [22](../platform/22-distributed-consistency-treatise.md)） |
 | **宜用** | 多团队且边界已清晰；独立部署 / 独立伸缩 / 监管隔离的收益可度量 |
 | **慎用** | 小体量、单团队、领域边界尚不清；把「微服务」当默认正确 |
 
@@ -270,7 +270,7 @@ Saga 与领域事件并不强制 Event Sourcing。许多系统用传统 CRUD 表
 
 > **数据簇顺序（务必按此想）：**  
 > 拆服务 → Database per Service → 写：Saga ± Outbox → 读：API Composition →（不够）CQRS →（需事件真相/审计）Event Sourcing + CQRS  
-> 详见 [22](./22-distributed-consistency-treatise.md)、[29](./29-kafka-event-streaming-treatise.md)。
+> 详见 [22](../platform/22-distributed-consistency-treatise.md)、[29](../data/29-kafka-event-streaming-treatise.md)。
 
 #### 4.4.2 客户端接入与边缘
 
@@ -295,7 +295,7 @@ flowchart LR
 
 网关位于客户端与服务之间：路由、请求聚合（一次客户端调用扇出到多服务再合并）、SSL 终结、认证鉴权、限流、日志等。Azure 将其拆解为 Gateway Routing / Aggregation / Offloading 三类能力。[^ms-gateway] 它降低前端与后端的耦合，但引入额外跳数，并可能成为单点——须独立扩容与多活，不能「只部署一个」。
 
-与 L4/L7 代理、VIP 入口的层次关系见 [28a](./28a-haproxy-nginx-envoy-treatise.md)：网关解决的是**应用入口与横切**，不等于集群入口的全部故事。
+与 L4/L7 代理、VIP 入口的层次关系见 [28a](../edge/28a-haproxy-nginx-envoy-treatise.md)：网关解决的是**应用入口与横切**，不等于集群入口的全部故事。
 
 **（6）因：多端需求冲突 → BFF（按端可选）**
 
@@ -482,7 +482,7 @@ flowchart TD
 
 CNCF Annual Survey **2024**：Service Mesh 生产采用约 **42%**，低于 2023 的约 **50%**；「近期无计划使用」上升——主因是复杂度、成本、性能与运维专长门槛。[^cncf-survey-2024] 这不是 Mesh 死亡，而是行业对 **Sidecar 全家桶默认上** 的降温。
 
-Istio Ambient Mode 于 **v1.24（2024-11）** GA：节点级 ztunnel 做 L4（含 mTLS），按需 Waypoint 做 L7——把「默认每 Pod 一代理」拆成可增量采用。[^istio-ambient-ga] eBPF 数据面（如 Cilium）并行把网络 / 可观测 / 部分策略推进内核（见 [24a](./24a-cilium-ebpf-dataplane-treatise.md)）。
+Istio Ambient Mode 于 **v1.24（2024-11）** GA：节点级 ztunnel 做 L4（含 mTLS），按需 Waypoint 做 L7——把「默认每 Pod 一代理」拆成可增量采用。[^istio-ambient-ga] eBPF 数据面（如 Cilium）并行把网络 / 可观测 / 部分策略推进内核（见 [24a](../platform/24a-cilium-ebpf-dataplane-treatise.md)）。
 
 > **移走 / 换上：** Sidecar 税与「Mesh 必上」教条 → 共享 L4 + 按需 L7 / 内核专长。五域不变。  
 > **选型含义：** 无明确的 mTLS / L7 策略 / 多集群流量需求时，不必为「云原生齐全」上 Mesh。
@@ -497,7 +497,7 @@ Istio Ambient Mode 于 **v1.24（2024-11）** GA：节点级 ztunnel 做 L4（�
 
 ### 8.4 AI 工作负载与智能运维（缺口在平台成熟度）
 
-CNCF 材料显示大量组织已在 K8s 上跑 GenAI，但 AI 工作负载的发布节奏与平台成熟度仍显著落后于「innovator」档——瓶颈常在调度、异构算力、推理流量治理与组织能力，而非再发明一种服务风格（见 [23](./23-kubernetes-control-plane-doctrine.md)）。[^cncf-survey-2025] 平台叙事从 YAML 自助走向智能辅助时，复杂度从人工机械段转到**模型可靠性、策略边界与人机交接**（见 [41](../40-paradigm/41-ai-engineering-paradigm.md)、[42](../40-paradigm/42-agentic-sre-operations-playbook.md)）。
+CNCF 材料显示大量组织已在 K8s 上跑 GenAI，但 AI 工作负载的发布节奏与平台成熟度仍显著落后于「innovator」档——瓶颈常在调度、异构算力、推理流量治理与组织能力，而非再发明一种服务风格（见 [23](../platform/23-kubernetes-control-plane-doctrine.md)）。[^cncf-survey-2025] 平台叙事从 YAML 自助走向智能辅助时，复杂度从人工机械段转到**模型可靠性、策略边界与人机交接**（见 [41](../../40-paradigm/41-ai-engineering-paradigm.md)、[42](../../40-paradigm/42-agentic-sre-operations-playbook.md)）。
 
 > **移走 / 换上：** 部分机械值班 → 模型与策略治理。控制仍是搬运；AI 不自动取消 §4.4 数据边界。
 
@@ -592,7 +592,7 @@ CNCF 材料显示大量组织已在 K8s 上跑 GenAI，但 AI 工作负载的发
 [^ms-config]: Adam Wiggins, *The Twelve-Factor App*, “Config.” <https://12factor.net/config>；配置下沉亦见 Kubernetes ConfigMap / Secret（§5）。  
 [^fowler-contract]: Martin Fowler, “Consumer-Driven Contracts,” 2006. <https://martinfowler.com/articles/consumerDrivenContracts.html>  
 [^pact]: Pact foundation, consumer-driven contract testing. <https://docs.pact.io/>  
-[^kafka-29]: 本库 [29](./29-kafka-event-streaming-treatise.md)：事件日志作为跨服务传播与多订阅底座。  
+[^kafka-29]: 本库 [29](../data/29-kafka-event-streaming-treatise.md)：事件日志作为跨服务传播与多订阅底座。  
 [^gartner-pe]: Gartner, Platform Engineering topic page：到 2026 年约 80% 大型软件工程组织将建立平台工程团队（2022 年约 45%）。<https://www.gartner.com/en/infrastructure-and-it-operations-leaders/topics/platform-engineering>  
 [^cncf-trends-2024]: CNCF, “Emerging trends in the cloud native ecosystem,” 19 Nov 2024（IDP / Backstage、平台工程、eBPF 相关可持续性与可观测等）。<https://www.cncf.io/blog/2024/11/19/emerging-trends-in-the-cloud-native-ecosystem/>  
 [^cncf-pe-2025]: CNCF, “From YAML to Intelligence: The Evolution of Platform Engineering,” 22 Jul 2025（IDP 作为平台工程核心交付物）。<https://www.cncf.io/blog/2025/07/22/from-yaml-to-intelligence-the-evolution-of-platform-engineering/>  
@@ -611,8 +611,8 @@ CNCF 材料显示大量组织已在 K8s 上跑 GenAI，但 AI 工作负载的发
 
 - 周志明，《凤凰架构》演进各章；Sam Newman,《Building Microservices》(2nd)；Chris Richardson,《Microservices Patterns》  
 - Skelton & Pais,《Team Topologies》；AWS Well-Architected cell-based 指南；CNCF Annual Survey 2024/2025  
-- 本库 [22](./22-distributed-consistency-treatise.md) / [28](./28-http-rpc-microservice-communication-treatise.md) / [28a](./28a-haproxy-nginx-envoy-treatise.md) / [29](./29-kafka-event-streaming-treatise.md) / [21a](./21a-platform-engineering-idp-treatise.md) / [21b](./21b-platform-engineering-planning-rearchitecture-treatise.md) / [23](./23-kubernetes-control-plane-doctrine.md) / [24a](./24a-cilium-ebpf-dataplane-treatise.md)  
-- 本库 [43](../40-paradigm/43-entropy-complex-systems-philosophy.md) / [41](../40-paradigm/41-ai-engineering-paradigm.md) / [42](../40-paradigm/42-agentic-sre-operations-playbook.md)
+- 本库 [22](../platform/22-distributed-consistency-treatise.md) / [28](../../70-protocols/28-http-rpc-microservice-communication-treatise.md) / [28a](../edge/28a-haproxy-nginx-envoy-treatise.md) / [29](../data/29-kafka-event-streaming-treatise.md) / [21a](./21a-platform-engineering-idp-treatise.md) / [21b](./21b-platform-engineering-planning-rearchitecture-treatise.md) / [23](../platform/23-kubernetes-control-plane-doctrine.md) / [24a](../platform/24a-cilium-ebpf-dataplane-treatise.md)  
+- 本库 [43](../../40-paradigm/43-entropy-complex-systems-philosophy.md) / [41](../../40-paradigm/41-ai-engineering-paradigm.md) / [42](../../40-paradigm/42-agentic-sre-operations-playbook.md)
 
 **声明：** 代际地图与决策顺序，非中间件手册；展望附调查与厂商材料，不作时间表承诺。冲突时以 Fowler / Newman / Richardson / Azure / CNCF / AWS WA / 你方约束为准。
 

@@ -16,7 +16,7 @@
 > **补强于本文** — 成熟度五维独立演进、TVP 持续变薄、强制控制而非强制采用、交互模式演进。  
 > **不作** — 不把某一厂商工具栈写成唯一标准；不把「智能体 IDP」写成已统一生产范式。
 
-**20-architecture 位置：** 本文是 [21](./21-service-architecture-evolution.md) §8.1 的专论（编号 21a）；[23](./23-kubernetes-control-plane-doctrine.md) 写编排控制面；本文写**平台产品层**。规划交付与架构重构见姊妹篇 [21b](./21b-platform-engineering-planning-rearchitecture-treatise.md)。代理 / VIP 入口见 [28a](./28a-haproxy-nginx-envoy-treatise.md)，与服务通信 [28](./28-http-rpc-microservice-communication-treatise.md) 同族，不挂在 21 下。
+**20-architecture 位置：** 本文是 [21](./21-service-architecture-evolution.md) §8.1 的专论（编号 21a）；[23](../platform/23-kubernetes-control-plane-doctrine.md) 写编排控制面；本文写**平台产品层**。规划交付与架构重构见姊妹篇 [21b](./21b-platform-engineering-planning-rearchitecture-treatise.md)。代理 / VIP 入口见 [28a](../edge/28a-haproxy-nginx-envoy-treatise.md)，与服务通信 [28](../../70-protocols/28-http-rpc-microservice-communication-treatise.md) 同族，不挂在 21 下。
 
 ## 摘要
 
@@ -364,13 +364,13 @@ Gartner 已将平台工程纳入技术成熟度曲线类研究，说明主题仍
 [^gartner-dx]: Gartner 公开摘要：平台即产品、易用自助、改名不改制 / build-it-they-will-come 等坑；参见其 Platform Engineering 相关领导力材料。  
 [^gartner-hype]: Gartner, “Hype Cycle for Platform Engineering, 2025”（主题进入成熟度曲线研究，说明仍有泡沫与分化）。  
 [^team-topologies-21]: Matthew Skelton, Manuel Pais, *Team Topologies*, IT Revolution, 2019；Fowler 摘要：<https://martinfowler.com/bliki/TeamTopologies.html>  
-[^pe-ratio]: 平台编制占比的行业二次汇总常见约 2%–6%；落地须按流对齐团队数与认知负荷校准。参见本库 [31](../30-governance/31-platform-service-quality-case-study.md) 相关脚注与 CNCF 平台工程讨论。
+[^pe-ratio]: 平台编制占比的行业二次汇总常见约 2%–6%；落地须按流对齐团队数与认知负荷校准。参见本库 [31](../../30-governance/31-platform-service-quality-case-study.md) 相关脚注与 CNCF 平台工程讨论。
 
 ### 延伸阅读
 
 - [21](./21-service-architecture-evolution.md) §5–§8：后微服务 → 平台产品化 → 下一波  
-- [23](./23-kubernetes-control-plane-doctrine.md)：K8s 作为地基  
-- [41](../40-paradigm/41-ai-engineering-paradigm.md) / [42](../40-paradigm/42-agentic-sre-operations-playbook.md)：智能辅助运维  
+- [23](../platform/23-kubernetes-control-plane-doctrine.md)：K8s 作为地基  
+- [41](../../40-paradigm/41-ai-engineering-paradigm.md) / [42](../../40-paradigm/42-agentic-sre-operations-playbook.md)：智能辅助运维  
 - CNCF Platforms Glossary / Maturity Model PDF（以官网最新版为准）
 
 **声明：** 本文对齐 CNCF / Team Topologies / Gartner 公开原则，并综合厂商材料；非某一产品实施手册。五平面与工具示例可替换；冲突时以你方约束与一手文档为准。展望不作时间表承诺。

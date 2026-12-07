@@ -2,13 +2,13 @@
 
 > Kafka 常被叫作消息队列，更准确的定位是**分布式事件流平台 / 可回放的提交日志（commit log）**。生产者追加写入，消费者按偏移量拉取；同一份事件可被多个下游独立消费。Jay Kreps 后来把这一抽象概括为：日志是实时数据集成的统一底座——有序、可多订阅、写入与读取速度可以解耦。[^kreps-log]
 >
-> 本文按一条因果链展开：**它解决什么 → 与传统队列差在哪 → 解耦与削峰如何成立 → 核心概念 → 消息路径与吞吐机制 → 场景、选型与边界**。可与 [21](./21-service-architecture-evolution.md)（服务拆分后的集成压力）、[28](./28-http-rpc-microservice-communication-treatise.md)（同步调用慢在哪）、[22](./22-distributed-consistency-treatise.md)（跨节点一致性代价）、[29a](./29a-data-store-wal-mvcc-treatise.md)（引擎内 WAL vs 把日志做成产品）对照：彼处谈同步 RPC、共识与存储引擎，此处谈**异步事件主干**。
+> 本文按一条因果链展开：**它解决什么 → 与传统队列差在哪 → 解耦与削峰如何成立 → 核心概念 → 消息路径与吞吐机制 → 场景、选型与边界**。可与 [21](../enterprise/21-service-architecture-evolution.md)（服务拆分后的集成压力）、[28](../../70-protocols/28-http-rpc-microservice-communication-treatise.md)（同步调用慢在哪）、[22](../platform/22-distributed-consistency-treatise.md)（跨节点一致性代价）、[29a](./29a-data-store-wal-mvcc-treatise.md)（引擎内 WAL vs 把日志做成产品）对照：彼处谈同步 RPC、共识与存储引擎，此处谈**异步事件主干**。
 
 先给一个直接答案：
 
 > **Kafka 解决的是海量实时事件在多服务之间的传输、缓冲与多路分发——不是替下游完成业务。** 它把消息持久化为分区追加日志：上游快速写入「发生了什么」，下游按各自进度与能力消费；同一 Topic 可被多个消费组独立订阅，也可在保留窗口内按 Offset 回放。因此注册、下单一类主流程不必同步等待短信、邮件、积分或数仓；高峰流量可先落入日志，再被慢慢消化。它**不是**用完即丢的邮箱，也**不是**数据库或同步 RPC。分区内有序、分区之间不保证全局有序；端到端默认更接近**至少一次**，正确性依赖副本配置、提交策略与下游幂等。
 
-**20-architecture 位置：** [28](./28-http-rpc-microservice-communication-treatise.md) 写同步服务间调用；本文写拆分之后常见的**异步事件中枢**。起源与早期日志模型见 Kreps、Narkhede、Rao 的 NetDB’11 论文；生产管道动机见 Goodhope 等 2012 年 IEEE Data Engineering Bulletin；运维与副本语义以当前 Apache Kafka 文档为准。[^kafka-netdb][^linkedin-pipeline]
+**20-architecture 位置：** [28](../../70-protocols/28-http-rpc-microservice-communication-treatise.md) 写同步服务间调用；本文写拆分之后常见的**异步事件中枢**。起源与早期日志模型见 Kreps、Narkhede、Rao 的 NetDB’11 论文；生产管道动机见 Goodhope 等 2012 年 IEEE Data Engineering Bulletin；运维与副本语义以当前 Apache Kafka 文档为准。[^kafka-netdb][^linkedin-pipeline]
 
 ## 摘要
 
@@ -136,7 +136,7 @@ NetDB’11 对当时企业消息系统的批评至今仍有参考价值：过重
 2. **故障传播：** 邮件超时被表述成「注册失败」，体验与真实状态不一致。  
 3. **扩展困难：** 再加发券、同步 CRM，注册服务继续增加依赖与失败点。
 
-同步调用适合必须立刻拿到结果的路径（校验验证码、检查用户名是否占用）。它不适合可以稍后完成、失败后可重试的副作用。这与 [28](./28-http-rpc-microservice-communication-treatise.md) 的提醒同向：同步链路的瓶颈常在最慢一环；事件日志把「可异步的部分」移出关键路径。
+同步调用适合必须立刻拿到结果的路径（校验验证码、检查用户名是否占用）。它不适合可以稍后完成、失败后可重试的副作用。这与 [28](../../70-protocols/28-http-rpc-microservice-communication-treatise.md) 的提醒同向：同步链路的瓶颈常在最慢一环；事件日志把「可异步的部分」移出关键路径。
 
 **所以 · 边界在哪：** 没有 Kafka 时系统也会工作；脆的是「把副作用焊进同步请求」。
 
@@ -289,7 +289,7 @@ flowchart LR
 | **流计算输入** | 作为 Flink / Spark Streaming / Kafka Streams 等的源；作业失败可从检查点对应 Offset 重读 |
 | **变更分发（CDC）** | 库表变更写入 Kafka，再更新缓存、搜索索引或数仓；压缩 Topic 可承载 changelog |
 
-若两个服务偶尔传递一条**必须立刻得到结果**的请求，HTTP / RPC 通常更简单——见 [28](./28-http-rpc-microservice-communication-treatise.md)。
+若两个服务偶尔传递一条**必须立刻得到结果**的请求，HTTP / RPC 通常更简单——见 [28](../../70-protocols/28-http-rpc-microservice-communication-treatise.md)。
 
 **所以 · 边界在哪：** 场景对了，运维成本才盖得住；场景不对，Kafka 是更重的耦合。
 

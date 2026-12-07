@@ -2,13 +2,13 @@
 
 > 「HTTP 比 RPC 慢」在群里经久不衰；Spring Cloud 里 OpenFeign 却依然到处可见。矛盾不在口号，在**口径**与**瓶颈位置**。
 >
-> 本文按可核对的链展开：**对齐组合 → 公开压测量级 → 慢在哪三环 → 业务账 → 选型**。可与 [21](./21-service-architecture-evolution.md)（微服务选型自由）、[16](../10-chronicle/16-http-protocol-chronicle.md)（HTTP 代际与队头阻塞）、[27](./27-mqtt-over-quic-treatise.md)（传输层替换）、[29](./29-kafka-event-streaming-treatise.md)（异步事件日志）、[28a](./28a-haproxy-nginx-envoy-treatise.md)（L4/L7 代理与 VIP 入口）对照：此处专写**同步**服务间调用里慢多少、慢在哪、值不值得换。
+> 本文按可核对的链展开：**对齐组合 → 公开压测量级 → 慢在哪三环 → 业务账 → 选型**。可与 [21](../20-architecture/enterprise/21-service-architecture-evolution.md)（微服务选型自由）、[16](./16-http-protocol-chronicle.md)（HTTP 代际与队头阻塞）、[27](./27-mqtt-over-quic-treatise.md)（传输层替换）、[29](../20-architecture/data/29-kafka-event-streaming-treatise.md)（异步事件日志）、[28a](../20-architecture/edge/28a-haproxy-nginx-envoy-treatise.md)（L4/L7 代理与 VIP 入口）对照：此处专写**同步**服务间调用里慢多少、慢在哪、值不值得换。
 
 先给一个直接答案：
 
 > **口语「HTTP vs RPC」，多半不是在比四个字母，而是在比两套组合：HTTP/1.1 + JSON（常见 OpenFeign / RestTemplate）对上 HTTP/2 或私有 TCP + 二进制序列化（gRPC、Dubbo 等）。** 公开压测里，后者吞吐常见约 **1～2×**、延迟常低约 **三成到一半**——这是某一环境的量级，不是定律；低流量、侧重单次延迟时，REST 偶可不输。慢的大头往往在 **JSON 与文本头**，其次才是连接复用；**gRPC 的传输正是 HTTP/2**，并非绕开 HTTP。多数业务里通信只占端到端一小截，被数据库与逻辑淹没；长链路、极高 QPS、大报文或弱网时差距才放大。先测量真实瓶颈，再决定是否为协议与序列化买单。
 
-**20-architecture 位置：** [21](./21-service-architecture-evolution.md) 写微服务时代「远程调用有一长串选项」；本文专解其中最吵的一问——**HTTP 风格调用与 RPC 框架，性能差从哪来、差多少、何时不用纠结**。流量路径上的代理与 VIP 入口见同族 [28a](./28a-haproxy-nginx-envoy-treatise.md)。
+**70-protocols 位置：** [21](../20-architecture/enterprise/21-service-architecture-evolution.md) 写微服务时代「远程调用有一长串选项」；本文专解其中最吵的一问——**HTTP 风格调用与 RPC 框架，性能差从哪来、差多少、何时不用纠结**。流量路径上的代理与 VIP 入口见同族 [28a](../20-architecture/edge/28a-haproxy-nginx-envoy-treatise.md)。
 
 ## 摘要
 
@@ -69,7 +69,7 @@ RPC 是调用模型（像调本地函数）；HTTP 是应用层协议族。二�
 | **Hessian2** | Dubbo 默认常用的二进制序列化（实现为 hessian lite 一脉）；折中性能与 Java 易用。[^dubbo-ser] |
 | **Dubbo 协议** | 基于 TCP 的私有 RPC 协议；点对点压测常很能打。[^dubbo-bench] |
 | **Triple** | Dubbo 3 基于 HTTP/2 的协议，兼容 gRPC 方向；优势在穿透与流式，非点对点峰值。[^dubbo-bench] |
-| **队头阻塞** | HTTP/1.1 单连接上请求排队；HTTP/2 用多 Stream 缓解应用层排队（TCP 层仍可能 HOL，见 [16](../10-chronicle/16-http-protocol-chronicle.md)）。 |
+| **队头阻塞** | HTTP/1.1 单连接上请求排队；HTTP/2 用多 Stream 缓解应用层排队（TCP 层仍可能 HOL，见 [16](./16-http-protocol-chronicle.md)）。 |
 
 ### 1.2 边界
 
@@ -161,7 +161,7 @@ flowchart LR
 
 ### 3.4 HTTP/1.1 与 HTTP/2：别写成固定百分比
 
-「HTTP/2 一定比 HTTP/1.1 快 X%」在公开讨论里**并不成立**。HTTP/2 的强项是**单连接多路复用、二进制帧、HPACK**；若压测是「一连接一请求、吃不到并发流」，帧开销反而可能让 HTTP/1.1 看起来更快。[^h2-caveat] 浏览器多资源、服务间连接上打满并行流时，HTTP/2 的优势才稳定出现——机理见 [16](../10-chronicle/16-http-protocol-chronicle.md)。
+「HTTP/2 一定比 HTTP/1.1 快 X%」在公开讨论里**并不成立**。HTTP/2 的强项是**单连接多路复用、二进制帧、HPACK**；若压测是「一连接一请求、吃不到并发流」，帧开销反而可能让 HTTP/1.1 看起来更快。[^h2-caveat] 浏览器多资源、服务间连接上打满并行流时，HTTP/2 的优势才稳定出现——机理见 [16](./16-http-protocol-chronicle.md)。
 
 因此：把「慢」全部归咎于「还在用 HTTP/1.1」属于过度概括；把「上了 HTTP/2」当成性能银弹同样过度。REST 跑在 HTTP/2 上、仍用 JSON，可以吃到多路复用，却吃不到 Protobuf 的体积红利——差距会收窄，但不自动消失。[^ms-grpc]
 
@@ -359,6 +359,6 @@ HTTP/1.1 虽有 Keep-Alive，**单连接上仍是请求—响应排队**（管�
 
 [^feign-h2]: Spring Cloud OpenFeign 参考文档：可启用 `spring.cloud.openfeign.http2client.enabled`（Java 11+ HttpClient）等以使用 HTTP/2；与是否仍用 JSON 编码器相互独立。
 
-[^h2-caveat]: HTTP/2 与 HTTP/1.1 的对比强烈依赖是否多路复用、是否单请求大包等；公开基准中两种「谁更快」都出现过。机理与队头阻塞换层见本库 [16](../10-chronicle/16-http-protocol-chronicle.md)。
+[^h2-caveat]: HTTP/2 与 HTTP/1.1 的对比强烈依赖是否多路复用、是否单请求大包等；公开基准中两种「谁更快」都出现过。机理与队头阻塞换层见本库 [16](./16-http-protocol-chronicle.md)。
 
 **声明：** 正文是微服务通信选型的教学整理，不是某一语言、某一云或某一版 Spring 的性能承诺。冲突时以你的压测、官方文档与 profiling 为准。

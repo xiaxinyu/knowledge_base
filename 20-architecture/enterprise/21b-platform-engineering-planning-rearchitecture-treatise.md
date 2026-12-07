@@ -819,7 +819,7 @@ Wardley 的研究成果主要聚焦于商业产品，但我们认为这些成果
 - Kelly Shortridge, *Security Chaos Engineering*（O'Reilly）；本章安全专节
 - Marianne Bellotti, *Kill It with Fire*
 
-**与本库互参：** [21a](./21a-platform-engineering-idp-treatise.md)（IDP / TVP / 黄金路径）· [21](./21-service-architecture-evolution.md)（复杂度转移）· [32](../30-governance/32-project-management-pmbok-value-delivery-treatise.md)（项目价值与裁剪）
+**与本库互参：** [21a](./21a-platform-engineering-idp-treatise.md)（IDP / TVP / 黄金路径）· [21](./21-service-architecture-evolution.md)（复杂度转移）· [32](../../30-governance/32-project-management-pmbok-value-delivery-treatise.md)（项目价值与裁剪）
 
 **声明：** 本文为平台工程规划与架构重构实践整理，体例适配本库；技术判断与案例出自原文作者实践。页级细节与公司制度以原书及各自组织规范为准。
 

@@ -2,13 +2,13 @@
 
 > 一辆车驶入隧道：5G → 4G → 无信号 → 再回 5G。物理上「有没有网」，与业务上「MQTT 还连着吗」，常常不是同一件事。MQTT 的主题、QoS、会话语义可以不变；要换的是底下那一层传输。
 >
-> 本文按一条因果链展开：**弱网为何与 TCP 错配 → TCP 上的三重结构代价 → QUIC 如何对症 → MQTT 如何映到 Stream → 落地与选型边界**。可与 [16](../10-chronicle/16-http-protocol-chronicle.md)（HTTP/3 接到 QUIC）、[16a](../10-chronicle/16a-tcp-ip-illustrated-treatise.md)（TCP/IP 栈分工与队头阻塞的传输层根）、[14](../10-chronicle/14-internet-history-chronicle.md)（协议即架构）、[21](./21-service-architecture-evolution.md)（复杂度换层）对照：彼处写 Web 语义换传输，此处写物联网消息协议换传输。
+> 本文按一条因果链展开：**弱网为何与 TCP 错配 → TCP 上的三重结构代价 → QUIC 如何对症 → MQTT 如何映到 Stream → 落地与选型边界**。可与 [16](./16-http-protocol-chronicle.md)（HTTP/3 接到 QUIC）、[16a](./16a-tcp-ip-illustrated-treatise.md)（TCP/IP 栈分工与队头阻塞的传输层根）、[14](../10-chronicle/14-internet-history-chronicle.md)（协议即架构）、[21](../20-architecture/enterprise/21-service-architecture-evolution.md)（复杂度换层）对照：彼处写 Web 语义换传输，此处写物联网消息协议换传输。
 
 先给一个直接答案：
 
 > **MQTT over QUIC 不是另一种发布订阅协议，而是把既有 MQTT 字节（3.1.1 / 5.0）跑在 QUIC（RFC 9000）上。** 要压的是两件事：终端侧「物理已有网、业务仍失联」的窗口，以及 Broker 侧大量设备几乎同时重连的风暴。QUIC 用 **Connection ID** 标识逻辑连接（路径变了仍可续）、把可靠传输与 TLS 1.3 级握手合成约 **1-RTT / 0-RTT**，并在 **Stream** 上做流级丢包恢复——分别对症 TCP 的五元组绑死、握手叠层、单字节流队头阻塞。今日产业主流仍是 **一条双向 Stream 扛整条 MQTT 连接**；按主题或优先级拆多 Stream 是演进能力，不是默认已兑现。UDP 被拦须能回落 TCP；0-RTT 有重放风险；某云「开了 QUIC 端口」不等于连接迁移已在生产可用。
 
-**20-architecture 位置：** [16](../10-chronicle/16-http-protocol-chronicle.md) 写 HTTP 如何接到 QUIC；本文写 **MQTT 如何接到同一条传输**。开源侧 EMQX / NanoMQ 等已推进多年；公有云侧（如腾讯云 TDMQ MQTT）提供 `mqtt-quic` 接入点。正文始终区分三层：**RFC 能力**、**OASIS 映射草案状态**、**某一产品版本是否可生产使用**。
+**70-protocols 位置：** [16](./16-http-protocol-chronicle.md) 写 HTTP 如何接到 QUIC；本文写 **MQTT 如何接到同一条传输**。开源侧 EMQX / NanoMQ 等已推进多年；公有云侧（如腾讯云 TDMQ MQTT）提供 `mqtt-quic` 接入点。正文始终区分三层：**RFC 能力**、**OASIS 映射草案状态**、**某一产品版本是否可生产使用**。
 
 ## 摘要
 
@@ -164,7 +164,7 @@ TCP 提供**单一有序字节流**。序号 100 的段丢失时，即便 101–
 
 MQTT 常在一条连接上复用多类流量：高频车身状态、低频故障码、偶发大块日志。在 TCP 眼里它们是同一条字节流：**任一处丢包，全部主题一起等**。业务侧有时拆多条 TCP 按优先级分流——连接数、Broker 状态与终端电量成本一起上升。
 
-HTTP/2 也曾把多流复用在一条 TCP 上，于是把队头阻塞从「HTTP 消息层」挪到「TCP 层」——见 [16](../10-chronicle/16-http-protocol-chronicle.md)。MQTT over TCP 是同一类结构。
+HTTP/2 也曾把多流复用在一条 TCP 上，于是把队头阻塞从「HTTP 消息层」挪到「TCP 层」——见 [16](./16-http-protocol-chronicle.md)。MQTT over TCP 是同一类结构。
 
 ### 4.3 故障发现偏慢
 

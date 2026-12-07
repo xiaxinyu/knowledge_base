@@ -2,13 +2,13 @@
 
 > 应用数据不会「直接飞到对端」。它进入协议栈后逐层封装，再以比特流送上链路；对端再逐层剥开。IP 只做尽力而为的无连接投递；端到端的可靠、排序与流量控制，主要由传输层（尤其是 TCP）补上。跨网络时，数据报按逐跳转发前进，而可达性本身由控制面协议在自治系统内外交换。
 >
-> 本文依据 IETF RFC、部署实践与关键论文整理 TCP/IP 栈分工。可与本库 [14](./14-internet-history-chronicle.md)（谁定义协议）、[16](./16-http-protocol-chronicle.md)（HTTP 如何叠在传输之上）、[11](./11-information-theory-chronicle.md)（可靠信道与冗余）、[27](../20-architecture/27-mqtt-over-quic-treatise.md)（换到 QUIC 时语义不变）对照：本文写**栈如何分工与分组如何跨网前进**；16 写应用合同如何换代。
+> 本文依据 IETF RFC、部署实践与关键论文整理 TCP/IP 栈分工。可与本库 [14](../10-chronicle/14-internet-history-chronicle.md)（谁定义协议）、[16](./16-http-protocol-chronicle.md)（HTTP 如何叠在传输之上）、[11](../10-chronicle/11-information-theory-chronicle.md)（可靠信道与冗余）、[27](./27-mqtt-over-quic-treatise.md)（换到 QUIC 时语义不变）对照：本文写**栈如何分工与分组如何跨网前进**；16 写应用合同如何换代。
 
 先给一个直接答案：
 
 > **TCP/IP 教学上常作四层：链路 → 网络 → 传输 → 应用。** IP 只做尽力而为的无连接投递；可靠、排序与流量控制主要由 TCP 等传输层补上。链路 MTU / 路径 MTU 约束分组尺寸，分片宜避免。ICMP 承载差错与诊断。跨网靠**逐跳转发**与**最长前缀匹配**；域内常用 OSPF 等 IGP 交换拓扑，域间用 **BGP** 在自治系统之间交换可达性与策略。拥塞控制从 Jacobson 的慢启动演进到默认 **CUBIC** 与可选 **BBR**；丢失恢复常配 **SACK**，并可选用 **ECN**。工程上，POSIX socket 是协议栈门面；收包则走网卡 DMA → 硬中断调度 → 软中断 / NAPI → 协议栈解复用 → 接收队列 → 唤醒 → `recv`。
 
-**10-chronicle 位置：** [14](./14-internet-history-chronicle.md) 写互联网权力与入口；[16](./16-http-protocol-chronicle.md) 写 HTTP 代际。本文写二者底下的**传输与网络层合同**，含跨网转发 / 路由交换，并下探到 Linux 上常见的 socket / 收包实现读法。
+**70-protocols 位置：** [14](../10-chronicle/14-internet-history-chronicle.md) 写互联网权力与入口；[16](./16-http-protocol-chronicle.md) 写 HTTP 代际。本文写二者底下的**传输与网络层合同**，含跨网转发 / 路由交换，并下探到 Linux 上常见的 socket / 收包实现读法。
 
 ## 摘要
 
@@ -123,7 +123,7 @@ flowchart LR
 
 ### 1.2 边界
 
-1. **教学以 IPv4 合同与机制为主，§5.3–§5.4 / §7 / §9.4 补跨网交换与当代拥塞共识；§10–§11 以 Linux 常见实现为读法。** IPv6 仅在分片与邻居发现处对照；完整 BGP/OSPF 配置与策略工程另册。QUIC 见 [16](./16-http-protocol-chronicle.md) / [27](../20-architecture/27-mqtt-over-quic-treatise.md)。  
+1. **教学以 IPv4 合同与机制为主，§5.3–§5.4 / §7 / §9.4 补跨网交换与当代拥塞共识；§10–§11 以 Linux 常见实现为读法。** IPv6 仅在分片与邻居发现处对照；完整 BGP/OSPF 配置与策略工程另册。QUIC 见 [16](./16-http-protocol-chronicle.md) / [27](./27-mqtt-over-quic-treatise.md)。  
 2. **五类地址是历史模型。** 当代互联网路由以 CIDR 前缀为主（§5.2）。  
 3. **RARP 已基本退出。** 地址配置今日常见 DHCP；链路层职责以 ARP / NDP 为主。  
 4. **不是报文字段百科，也不是路由器 CLI 手册。** 首部字段与 sysctl 择要；跨网交换给合同级结论。
