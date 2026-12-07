@@ -39,5 +39,5 @@
 | 应用要消息、TCP 给字节流；粘包/半包同源；对策是 message framing | [16b](./16b-tcp-message-framing-treatise.md) |
 | MQTT 语义可不变；弱网下换的是传输——QUIC 压失联窗口与重连风暴 | [27](./27-mqtt-over-quic-treatise.md) |
 | 「HTTP vs RPC」比的是组合；慢常在序列化与连接模型；gRPC 也是 HTTP/2 | [28](./28-http-rpc-microservice-communication-treatise.md) |
-| 身份栈：SSO 是目标；OAuth2 / OIDC / SAML / CAS 是合同；JWT 是令牌；LDAP / RBAC / IAM 是落地 | [28b](./28b-identity-auth-sso-oauth-iam-treatise.md) |
+| 身份栈：SSO / OAuth / OIDC；含厂商实战（微软·Google·腾讯·阿里·字节官网对接） | [28b](./28b-identity-auth-sso-oauth-iam-treatise.md) |
 
