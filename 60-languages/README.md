@@ -10,8 +10,9 @@
 | 61 | [English Prepositions](./61-english-prepositions-relational-logic-treatise.md) | 先判关系，再选介词 |
 | 62 | [Greek Alphabet Reshaping](./62-greek-alphabet-phoenician-reshaping-treatise.md) | 腓尼基辅音表的元音化重塑 |
 | 63 | [English Sentence Elements](./63-english-sentence-elements-treatise.md) | 抓主干与七大成分 |
+| 64 | [English Adjective Etymology Layers](./64-english-adjective-etymology-layers-treatise.md) | 形容词三层语源：古英语 · 拉丁 · 希腊 |
 
-`64` 起空号留给句型、时态、词根等。
+`65` 起空号留给句型、时态等。
 
 ## 河床
 
@@ -23,4 +24,5 @@
 | 英语介词先判关系再选词 | [61](./61-english-prepositions-relational-logic-treatise.md) |
 | 希腊对腓尼基字母做元音化重塑 | [62](./62-greek-alphabet-phoenician-reshaping-treatise.md) |
 | 句子成分合订：先找谓语与等号测试，再查例证，后做练习 | [63](./63-english-sentence-elements-treatise.md) |
+| 英语形容词是三层叠置：日耳曼口语底、拉丁中层、希腊学术顶 | [64](./64-english-adjective-etymology-layers-treatise.md) |
 

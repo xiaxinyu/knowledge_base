@@ -10,7 +10,7 @@
 
 **来源：** [秘学拾遗 / Sīrius ·《希腊字母的起源：古希腊早期文明对腓尼基字母的重塑》](https://mp.weixin.qq.com/s/CdjHJLzCAjukwmKU1d-QfQ)。本文为全文整理、配图与格式化归档，**论述骨架与例证保留**；序号错位、同条重复、术语口误已改正，过强定谳已改写为可检验表述。配图取自原文插图，并附一张元音革命教学示意。
 
-**60-languages 位置：** 本域收自然语言的字形、语法与学习方法。[60](./60-latin-alphabet-pictographic-fossils-treatise.md) 拉丁字母象形化石；[61](./61-english-prepositions-relational-logic-treatise.md) 英语介词；[63](./63-english-sentence-elements-treatise.md) 句子成分；本文写**希腊如何改造腓尼基辅音表**——拉丁字母接力链上承腓尼基、下接伊特鲁里亚/拉丁的关键一棒。
+**60-languages 位置：** 本域收自然语言的字形、语法与学习方法。[60](./60-latin-alphabet-pictographic-fossils-treatise.md) 拉丁字母象形化石；[61](./61-english-prepositions-relational-logic-treatise.md) 英语介词；[63](./63-english-sentence-elements-treatise.md) 句子成分；[64](./64-english-adjective-etymology-layers-treatise.md) 形容词语源（希腊层经拉丁进入英语）；本文写**希腊如何改造腓尼基辅音表**——拉丁字母接力链上承腓尼基、下接伊特鲁里亚/拉丁的关键一棒。
 
 **读法：** 第 2–4 节腓尼基侧（造字、优势、局限、传播）→ 第 5 节希腊缺口（线形文字 B 与黑暗时代）→ 第 6–7 节语言差异与元音革命 → 第 8–9 节要点与边界。合读 [60](./60-latin-alphabet-pictographic-fossils-treatise.md) 看字母「长什么样」；本文看希腊「为何必须写出元音」。
 

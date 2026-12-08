@@ -14,7 +14,7 @@
 1. [墨池英语 ·《大学英语语法系列第 01 讲——句子成分》](https://mp.weixin.qq.com/s/sn7nqYlpaNihjJDkjs0NIg) → 本文**第一部分**（方法）与**第三部分**（练习、原文、答案）  
 2. [幸福园地 ·《英语七大句子成分》](https://mp.weixin.qq.com/s/zXKB_sLJUteX4c9E_j48_A) → 本文**第二部分**（按成分展开的例证总表与系动词清单）
 
-**60-languages 位置：** 本域收自然语言的字形、语法与学习方法。`63` 句子成分合订；介词见 [61](./61-english-prepositions-relational-logic-treatise.md)；字母象形见 [60](./60-latin-alphabet-pictographic-fossils-treatise.md)；希腊元音化见 [62](./62-greek-alphabet-phoenician-reshaping-treatise.md)。品牌译介仍属战略 [51](../50-strategy/51-brand-cultural-translation.md)；大语言模型编年（AI 侧）见 [17](../10-chronicle/17-large-language-model-chronicle.md)，勿与「学英语」混读。
+**60-languages 位置：** 本域收自然语言的字形、语法与学习方法。`63` 句子成分合订；介词见 [61](./61-english-prepositions-relational-logic-treatise.md)；字母象形见 [60](./60-latin-alphabet-pictographic-fossils-treatise.md)；希腊元音化见 [62](./62-greek-alphabet-phoenician-reshaping-treatise.md)；形容词语源三层见 [64](./64-english-adjective-etymology-layers-treatise.md)。品牌译介仍属战略 [51](../50-strategy/51-brand-cultural-translation.md)；大语言模型编年（AI 侧）见 [17](../10-chronicle/17-large-language-model-chronicle.md)，勿与「学英语」混读。
 
 **读法：** 1. 第一部分学方法并做「马上练」→ 2. 第二部分按需查例证（不必通读）→ 3. 第三部分做练习、对答案。空号 `64` 留给后续句型等讲次。
 

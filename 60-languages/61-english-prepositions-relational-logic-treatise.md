@@ -13,7 +13,7 @@
 2. [米拉学英语 ·《英语介词的分类和用法》](https://mp.weixin.qq.com/s/-ZmGmz69SbPIZrAfyrhLXQ) → 本文第 2 节（分类地图，全文保留）。  
 3. [语言生成中 ·《动词短语：动词+介词/副词，到底在表达什么？》](https://mp.weixin.qq.com/s/ouXM2ZSaJNzU6tjHB_TL3g) → 本文第 11 节（方向→抽象，全文保留）。
 
-**60-languages 位置：** 本域收自然语言的字形、语法与学习方法。`61` 英语介词的关系逻辑；字母象形见 [60](./60-latin-alphabet-pictographic-fossils-treatise.md)；希腊元音化见 [62](./62-greek-alphabet-phoenician-reshaping-treatise.md)；句子成分见 [63](./63-english-sentence-elements-treatise.md)。大语言模型编年（AI 侧）见 [17](../10-chronicle/17-large-language-model-chronicle.md)，勿与本域「学英语」混读。
+**60-languages 位置：** 本域收自然语言的字形、语法与学习方法。`61` 英语介词的关系逻辑；字母象形见 [60](./60-latin-alphabet-pictographic-fossils-treatise.md)；希腊元音化见 [62](./62-greek-alphabet-phoenician-reshaping-treatise.md)；句子成分见 [63](./63-english-sentence-elements-treatise.md)；形容词语源三层见 [64](./64-english-adjective-etymology-layers-treatise.md)。大语言模型编年（AI 侧）见 [17](../10-chronicle/17-large-language-model-chronicle.md)，勿与本域「学英语」混读。
 
 **读法：** 第 1 节建立「卫星框架」直觉 → 第 2 节扫分类地图 → 第 3–10 节按空间画面选词 → 第 11 节用方向猜动词短语 → 第 12–14 节思维、跟练与核对。合读 [63](./63-english-sentence-elements-treatise.md) 看成分，介词常作状语或表语。
 
