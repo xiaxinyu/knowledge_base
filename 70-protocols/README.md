@@ -14,6 +14,7 @@
 | MQTT、弱网、MQTT over QUIC | [27](./27-mqtt-over-quic-treatise.md) |
 | gRPC / REST / 服务间怎么调 | [28](./28-http-rpc-microservice-communication-treatise.md) |
 | 身份与访问：LDAP → SSO/CAS/SAML → OAuth/OIDC → IAM | [28b](./28b-identity-access-treatise.md) |
+| HTTPS 证书链、信任锚、DigiCert G1–G5 | [70](./70-pki-trust-chain-digicert-g5-treatise.md) |
 
 ## 文稿
 
@@ -25,8 +26,9 @@
 | 27 | [MQTT over QUIC](./27-mqtt-over-quic-treatise.md) | 物联网语义；弱网可换 QUIC |
 | 28 | [Microservice Communication](./28-http-rpc-microservice-communication-treatise.md) | 比组合，不比四字对立 |
 | 28b | [Identity and Access](./28b-identity-access-treatise.md) | 身份与访问：目录、联邦、OAuth/OIDC、IAM |
+| 70 | [PKI Trust Chain · DigiCert G5](./70-pki-trust-chain-digicert-g5-treatise.md) | 证书链签发与校验；G1→G5 根迁移 |
 
-连读：`16` → `28` / `27`；身份与流量：`28` → [28a 入口](../20-architecture/edge/28a-haproxy-nginx-envoy-treatise.md) → `28b`。
+连读：`16` → `28` / `27`；身份与流量：`28` → [28a 入口](../20-architecture/edge/28a-haproxy-nginx-envoy-treatise.md) → `28b`；HTTPS 证书链：`16` → `70`。
 
 ## 河床
 
@@ -40,4 +42,5 @@
 | MQTT 语义可不变；弱网下换的是传输——QUIC 压失联窗口与重连风暴 | [27](./27-mqtt-over-quic-treatise.md) |
 | 「HTTP vs RPC」比的是组合；慢常在序列化与连接模型；gRPC 也是 HTTP/2 | [28](./28-http-rpc-microservice-communication-treatise.md) |
 | 身份与访问：演进序 + 厂商实战（微软·Google·腾讯·阿里·字节） | [28b](./28b-identity-access-treatise.md) |
+| HTTPS 信任是路径校验不是锁图标；G5 是 DigiCert 公共 TLS 默认根 | [70](./70-pki-trust-chain-digicert-g5-treatise.md) |
 
