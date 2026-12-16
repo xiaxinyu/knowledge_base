@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="300" viewBox="0 0 960 300" role="img" aria-label="英语句：主发动机 + 挂车">
+  <defs>
+    <linearGradient id="bg3" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f4f7f5"/>
+      <stop offset="100%" stop-color="#e2ebe6"/>
+    </linearGradient>
+    <marker id="a3" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto">
+      <path d="M0,0 L8,3 L0,6 Z" fill="#2f5d50"/>
+    </marker>
+  </defs>
+  <rect width="960" height="300" fill="url(#bg3)"/>
+  <text x="480" y="38" text-anchor="middle" font-family="Georgia, 'Songti SC', serif" font-size="22" fill="#1f2a24">英语句 = 主发动机 + 挂车</text>
+  <text x="480" y="64" text-anchor="middle" font-family="Helvetica, 'PingFang SC', sans-serif" font-size="13" fill="#5a6a62">I went home to cook dinner after finishing work.</text>
+
+  <rect x="40" y="100" width="220" height="120" rx="14" fill="#2f5d50"/>
+  <text x="150" y="145" text-anchor="middle" font-family="Helvetica, 'PingFang SC', sans-serif" font-size="15" font-weight="700" fill="#fff">主发动机</text>
+  <text x="150" y="175" text-anchor="middle" font-family="Georgia, serif" font-size="20" fill="#fff">went</text>
+  <text x="150" y="200" text-anchor="middle" font-family="Helvetica, 'PingFang SC', sans-serif" font-size="12" fill="#d7ebe3">主动作 / 定式谓语</text>
+
+  <line x1="270" y1="160" x2="320" y2="160" stroke="#2f5d50" stroke-width="3" marker-end="url(#a3)"/>
+
+  <rect x="330" y="100" width="220" height="120" rx="14" fill="#fff" stroke="#7a5c2e" stroke-width="2"/>
+  <text x="440" y="145" text-anchor="middle" font-family="Helvetica, 'PingFang SC', sans-serif" font-size="15" font-weight="700" fill="#7a5c2e">目的挂车</text>
+  <text x="440" y="175" text-anchor="middle" font-family="Georgia, serif" font-size="20" fill="#1f2a24">to cook</text>
+  <text x="440" y="200" text-anchor="middle" font-family="Helvetica, 'PingFang SC', sans-serif" font-size="12" fill="#5a6a62">为什么去？· 目的</text>
+
+  <line x1="560" y1="160" x2="610" y2="160" stroke="#2f5d50" stroke-width="3" marker-end="url(#a3)"/>
+
+  <rect x="620" y="100" width="280" height="120" rx="14" fill="#fff" stroke="#3a5f8b" stroke-width="2"/>
+  <text x="760" y="145" text-anchor="middle" font-family="Helvetica, 'PingFang SC', sans-serif" font-size="15" font-weight="700" fill="#3a5f8b">时间挂车</text>
+  <text x="760" y="175" text-anchor="middle" font-family="Georgia, serif" font-size="18" fill="#1f2a24">after finishing</text>
+  <text x="760" y="200" text-anchor="middle" font-family="Helvetica, 'PingFang SC', sans-serif" font-size="12" fill="#5a6a62">何时？· 之前发生</text>
+
+  <text x="480" y="265" text-anchor="middle" font-family="Helvetica, 'PingFang SC', sans-serif" font-size="14" fill="#33443c">英语不怕多个动作，怕的是多个动作没有关系</text>
+</svg>

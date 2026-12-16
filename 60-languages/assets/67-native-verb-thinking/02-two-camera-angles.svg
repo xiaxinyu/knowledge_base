@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="360" viewBox="0 0 920 360" role="img" aria-label="同一事件两个摄影机角度：及物与不及物">
+  <defs>
+    <linearGradient id="bg2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f6f1e8"/>
+      <stop offset="100%" stop-color="#e8e0d2"/>
+    </linearGradient>
+  </defs>
+  <rect width="920" height="360" fill="url(#bg2)"/>
+  <text x="460" y="40" text-anchor="middle" font-family="Georgia, 'Songti SC', serif" font-size="22" fill="#1f2a24">同一事件 · 两个摄影机角度</text>
+  <text x="460" y="66" text-anchor="middle" font-family="Helvetica, 'PingFang SC', sans-serif" font-size="13" fill="#5a6a62">不是两个词义，是两种镜头选择</text>
+
+  <!-- left: intransitive -->
+  <rect x="50" y="95" width="390" height="210" rx="14" fill="#fff" stroke="#2f5d50" stroke-width="2"/>
+  <text x="245" y="130" text-anchor="middle" font-family="Helvetica, 'PingFang SC', sans-serif" font-size="16" font-weight="700" fill="#2f5d50">镜头对准「门」· 不及物</text>
+  <text x="245" y="168" text-anchor="middle" font-family="Georgia, serif" font-size="18" fill="#1f2a24">The door opened.</text>
+  <text x="245" y="205" text-anchor="middle" font-family="Helvetica, 'PingFang SC', sans-serif" font-size="14" fill="#33443c">门自己进入打开状态</text>
+  <text x="245" y="235" text-anchor="middle" font-family="Helvetica, 'PingFang SC', sans-serif" font-size="14" fill="#33443c">力量停留在主体内部</text>
+  <text x="245" y="270" text-anchor="middle" font-family="Helvetica, 'PingFang SC', sans-serif" font-size="13" fill="#7a5c2e">关注：事情发生了什么变化</text>
+
+  <!-- right: transitive -->
+  <rect x="480" y="95" width="390" height="210" rx="14" fill="#fff" stroke="#8b3a3a" stroke-width="2"/>
+  <text x="675" y="130" text-anchor="middle" font-family="Helvetica, 'PingFang SC', sans-serif" font-size="16" font-weight="700" fill="#8b3a3a">镜头对准「我」· 及物</text>
+  <text x="675" y="168" text-anchor="middle" font-family="Georgia, serif" font-size="18" fill="#1f2a24">I opened the door.</text>
+  <text x="675" y="205" text-anchor="middle" font-family="Helvetica, 'PingFang SC', sans-serif" font-size="14" fill="#33443c">我造成门打开</text>
+  <text x="675" y="235" text-anchor="middle" font-family="Helvetica, 'PingFang SC', sans-serif" font-size="14" fill="#33443c">力量传递到门（宾语）</text>
+  <text x="675" y="270" text-anchor="middle" font-family="Helvetica, 'PingFang SC', sans-serif" font-size="13" fill="#7a5c2e">关注：谁推动了事情</text>
+
+  <text x="460" y="340" text-anchor="middle" font-family="Helvetica, 'PingFang SC', sans-serif" font-size="13" fill="#5a6a62">中文像摄像机（记结果）；英语像导演（必须选镜头）</text>
+</svg>

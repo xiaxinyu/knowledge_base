@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="320" viewBox="0 0 920 320" role="img" aria-label="及物动作链：行动者 → 动作 → 承受者">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f7f3ea"/>
+      <stop offset="100%" stop-color="#ebe4d6"/>
+    </linearGradient>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto">
+      <path d="M0,0 L8,3 L0,6 Z" fill="#2f5d50"/>
+    </marker>
+  </defs>
+  <rect width="920" height="320" fill="url(#bg)"/>
+  <text x="460" y="42" text-anchor="middle" font-family="Georgia, 'Songti SC', serif" font-size="22" fill="#1f2a24">力量链 · Force Chain</text>
+  <text x="460" y="68" text-anchor="middle" font-family="Helvetica, 'PingFang SC', sans-serif" font-size="13" fill="#5a6a62">Agent（行动者）→ Action（动作）→ Patient（承受者）</text>
+
+  <rect x="60" y="110" width="200" height="100" rx="12" fill="#ffffff" stroke="#2f5d50" stroke-width="2"/>
+  <text x="160" y="152" text-anchor="middle" font-family="Helvetica, 'PingFang SC', sans-serif" font-size="18" font-weight="700" fill="#2f5d50">Agent</text>
+  <text x="160" y="178" text-anchor="middle" font-family="Helvetica, 'PingFang SC', sans-serif" font-size="15" fill="#33443c">行动者 · John</text>
+
+  <line x1="270" y1="160" x2="340" y2="160" stroke="#2f5d50" stroke-width="3" marker-end="url(#arrow)"/>
+  <text x="305" y="148" text-anchor="middle" font-family="Helvetica, sans-serif" font-size="12" fill="#7a5c2e">力量</text>
+
+  <rect x="350" y="110" width="200" height="100" rx="12" fill="#ffffff" stroke="#7a5c2e" stroke-width="2"/>
+  <text x="450" y="152" text-anchor="middle" font-family="Helvetica, 'PingFang SC', sans-serif" font-size="18" font-weight="700" fill="#7a5c2e">Action</text>
+  <text x="450" y="178" text-anchor="middle" font-family="Helvetica, 'PingFang SC', sans-serif" font-size="15" fill="#33443c">动作 · broke</text>
+
+  <line x1="560" y1="160" x2="630" y2="160" stroke="#2f5d50" stroke-width="3" marker-end="url(#arrow)"/>
+  <text x="595" y="148" text-anchor="middle" font-family="Helvetica, sans-serif" font-size="12" fill="#7a5c2e">撞击</text>
+
+  <rect x="640" y="110" width="220" height="100" rx="12" fill="#ffffff" stroke="#8b3a3a" stroke-width="2"/>
+  <text x="750" y="152" text-anchor="middle" font-family="Helvetica, 'PingFang SC', sans-serif" font-size="18" font-weight="700" fill="#8b3a3a">Patient</text>
+  <text x="750" y="178" text-anchor="middle" font-family="Helvetica, 'PingFang SC', sans-serif" font-size="15" fill="#33443c">承受者 · the glass</text>
+
+  <text x="460" y="260" text-anchor="middle" font-family="Georgia, 'Songti SC', serif" font-size="16" fill="#1f2a24">John broke the glass.</text>
+  <text x="460" y="288" text-anchor="middle" font-family="Helvetica, 'PingFang SC', sans-serif" font-size="13" fill="#5a6a62">力量落到对象上 → 及物 · 需要宾语</text>
+</svg>

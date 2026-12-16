@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="420" viewBox="0 0 920 420" role="img" aria-label="给每个动词找职位：主干只有一条，枝叶可以很多">
+  <defs>
+    <linearGradient id="bg4" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f7f3ea"/>
+      <stop offset="100%" stop-color="#ebe6db"/>
+    </linearGradient>
+  </defs>
+  <rect width="920" height="420" fill="url(#bg4)"/>
+  <text x="460" y="36" text-anchor="middle" font-family="Georgia, 'Songti SC', serif" font-size="22" fill="#1f2a24">动词层级感 · 给每个动词找职位</text>
+  <text x="460" y="60" text-anchor="middle" font-family="Helvetica, 'PingFang SC', sans-serif" font-size="13" fill="#5a6a62">主干只有一条，枝叶可以很多</text>
+
+  <!-- trunk -->
+  <rect x="340" y="85" width="240" height="70" rx="12" fill="#2f5d50"/>
+  <text x="460" y="115" text-anchor="middle" font-family="Helvetica, 'PingFang SC', sans-serif" font-size="14" fill="#d7ebe3">主发动机 / 定式谓语</text>
+  <text x="460" y="140" text-anchor="middle" font-family="Georgia, serif" font-size="20" fill="#fff">went</text>
+
+  <!-- branches -->
+  <line x1="460" y1="155" x2="160" y2="220" stroke="#2f5d50" stroke-width="2"/>
+  <line x1="460" y1="155" x2="340" y2="220" stroke="#2f5d50" stroke-width="2"/>
+  <line x1="460" y1="155" x2="520" y2="220" stroke="#2f5d50" stroke-width="2"/>
+  <line x1="460" y1="155" x2="700" y2="220" stroke="#2f5d50" stroke-width="2"/>
+  <line x1="460" y1="155" x2="820" y2="220" stroke="#2f5d50" stroke-width="2"/>
+
+  <rect x="70" y="220" width="180" height="64" rx="10" fill="#fff" stroke="#7a5c2e" stroke-width="1.5"/>
+  <text x="160" y="248" text-anchor="middle" font-family="Helvetica, 'PingFang SC', sans-serif" font-size="14" font-weight="700" fill="#7a5c2e">目的</text>
+  <text x="160" y="268" text-anchor="middle" font-family="Georgia, serif" font-size="13" fill="#33443c">to cook / to buy</text>
+
+  <rect x="260" y="220" width="160" height="64" rx="10" fill="#fff" stroke="#3a5f8b" stroke-width="1.5"/>
+  <text x="340" y="248" text-anchor="middle" font-family="Helvetica, 'PingFang SC', sans-serif" font-size="14" font-weight="700" fill="#3a5f8b">时间</text>
+  <text x="340" y="268" text-anchor="middle" font-family="Georgia, serif" font-size="13" fill="#33443c">after / while</text>
+
+  <rect x="440" y="220" width="160" height="64" rx="10" fill="#fff" stroke="#8b3a3a" stroke-width="1.5"/>
+  <text x="520" y="248" text-anchor="middle" font-family="Helvetica, 'PingFang SC', sans-serif" font-size="14" font-weight="700" fill="#8b3a3a">原因</text>
+  <text x="520" y="268" text-anchor="middle" font-family="Georgia, serif" font-size="13" fill="#33443c">because</text>
+
+  <rect x="620" y="220" width="160" height="64" rx="10" fill="#fff" stroke="#2f5d50" stroke-width="1.5"/>
+  <text x="700" y="248" text-anchor="middle" font-family="Helvetica, 'PingFang SC', sans-serif" font-size="14" font-weight="700" fill="#2f5d50">并列</text>
+  <text x="700" y="268" text-anchor="middle" font-family="Georgia, serif" font-size="13" fill="#33443c">and / then</text>
+
+  <rect x="800" y="220" width="100" height="64" rx="10" fill="#fff" stroke="#5a6a62" stroke-width="1.5"/>
+  <text x="850" y="248" text-anchor="middle" font-family="Helvetica, 'PingFang SC', sans-serif" font-size="14" font-weight="700" fill="#5a6a62">背景</text>
+  <text x="850" y="268" text-anchor="middle" font-family="Georgia, serif" font-size="12" fill="#33443c">doing</text>
+
+  <rect x="120" y="320" width="680" height="70" rx="12" fill="#fff" stroke="#2f5d50" stroke-width="1.5"/>
+  <text x="460" y="350" text-anchor="middle" font-family="Helvetica, 'PingFang SC', sans-serif" font-size="14" fill="#1f2a24">先问：真正的主动作是什么？</text>
+  <text x="460" y="372" text-anchor="middle" font-family="Helvetica, 'PingFang SC', sans-serif" font-size="13" fill="#5a6a62">再问：其他动作和它是什么关系？（目的 / 原因 / 时间 / 条件 / 并列 / 背景）</text>
+</svg>

@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="300" viewBox="0 0 960 300" role="img" aria-label="preposition 与介词：原名只说位置，译名两头都说">
+  <defs>
+    <linearGradient id="bg2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f4f7f5"/>
+      <stop offset="100%" stop-color="#e4ebe6"/>
+    </linearGradient>
+  </defs>
+  <rect width="960" height="300" fill="url(#bg2)"/>
+  <text x="480" y="38" text-anchor="middle" font-family="Georgia, 'Songti SC', serif" font-size="22" fill="#1f2a24">原名只说位置 · 译名两头都说</text>
+
+  <rect x="50" y="70" width="400" height="180" rx="14" fill="#fff" stroke="#3a5f8b" stroke-width="2"/>
+  <text x="250" y="110" text-anchor="middle" font-family="Helvetica, 'PingFang SC', sans-serif" font-size="16" font-weight="700" fill="#3a5f8b">preposition / 前置词</text>
+  <text x="250" y="145" text-anchor="middle" font-family="Georgia, serif" font-size="14" fill="#1f2a24">prae（前）+ ponere（放）</text>
+  <text x="250" y="175" text-anchor="middle" font-family="Helvetica, 'PingFang SC', sans-serif" font-size="13" fill="#33443c">只登记：站在名词前头</text>
+  <text x="250" y="205" text-anchor="middle" font-family="Helvetica, 'PingFang SC', sans-serif" font-size="13" fill="#5a6a62">不交代：站那儿干什么</text>
+
+  <rect x="510" y="70" width="400" height="180" rx="14" fill="#fff" stroke="#2f5d50" stroke-width="2"/>
+  <text x="710" y="110" text-anchor="middle" font-family="Helvetica, 'PingFang SC', sans-serif" font-size="16" font-weight="700" fill="#2f5d50">介词</text>
+  <text x="710" y="145" text-anchor="middle" font-family="Helvetica, 'PingFang SC', sans-serif" font-size="13" fill="#33443c">介：居中（位置）</text>
+  <text x="710" y="175" text-anchor="middle" font-family="Helvetica, 'PingFang SC', sans-serif" font-size="13" fill="#33443c">介绍：递话引入（功能）</text>
+  <text x="710" y="205" text-anchor="middle" font-family="Helvetica, 'PingFang SC', sans-serif" font-size="13" fill="#5a6a62">连词是拉手，介词是递话</text>
+
+  <text x="480" y="280" text-anchor="middle" font-family="Helvetica, 'PingFang SC', sans-serif" font-size="13" fill="#5a6a62">位置会随语言而变，功能不会 ——「介词」胜出</text>
+</svg>

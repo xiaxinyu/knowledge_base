@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="340" viewBox="0 0 960 340" role="img" aria-label="英语为什么离不开介词：三条理由">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f7f3ea"/>
+      <stop offset="100%" stop-color="#ebe4d6"/>
+    </linearGradient>
+  </defs>
+  <rect width="960" height="340" fill="url(#bg)"/>
+  <text x="480" y="40" text-anchor="middle" font-family="Georgia, 'Songti SC', serif" font-size="22" fill="#1f2a24">英语为什么离不开 preposition？</text>
+  <text x="480" y="68" text-anchor="middle" font-family="Helvetica, 'PingFang SC', sans-serif" font-size="13" fill="#5a6a62">不是介词「数量多」，而是句子里的「关系」大半由介词挂出来</text>
+
+  <rect x="40" y="100" width="280" height="180" rx="14" fill="#fff" stroke="#2f5d50" stroke-width="2"/>
+  <text x="180" y="140" text-anchor="middle" font-family="Helvetica, 'PingFang SC', sans-serif" font-size="16" font-weight="700" fill="#2f5d50">① 虚词能带宾语</text>
+  <text x="180" y="175" text-anchor="middle" font-family="Helvetica, 'PingFang SC', sans-serif" font-size="13" fill="#33443c">连词 / 冠词不带</text>
+  <text x="180" y="200" text-anchor="middle" font-family="Georgia, serif" font-size="14" fill="#1f2a24">in the room · to him</text>
+  <text x="180" y="235" text-anchor="middle" font-family="Helvetica, 'PingFang SC', sans-serif" font-size="12" fill="#7a5c2e">词类系统里的特例</text>
+
+  <rect x="340" y="100" width="280" height="180" rx="14" fill="#fff" stroke="#7a5c2e" stroke-width="2"/>
+  <text x="480" y="140" text-anchor="middle" font-family="Helvetica, 'PingFang SC', sans-serif" font-size="16" font-weight="700" fill="#7a5c2e">② 还在管格</text>
+  <text x="480" y="175" text-anchor="middle" font-family="Helvetica, 'PingFang SC', sans-serif" font-size="13" fill="#33443c">名词格系统已塌</text>
+  <text x="480" y="200" text-anchor="middle" font-family="Georgia, serif" font-size="14" fill="#1f2a24">to me · with him</text>
+  <text x="480" y="235" text-anchor="middle" font-family="Helvetica, 'PingFang SC', sans-serif" font-size="12" fill="#7a5c2e">最后一处还管名词形式</text>
+
+  <rect x="640" y="100" width="280" height="180" rx="14" fill="#fff" stroke="#8b3a3a" stroke-width="2"/>
+  <text x="780" y="140" text-anchor="middle" font-family="Helvetica, 'PingFang SC', sans-serif" font-size="16" font-weight="700" fill="#8b3a3a">③ 接管旧关系</text>
+  <text x="780" y="175" text-anchor="middle" font-family="Helvetica, 'PingFang SC', sans-serif" font-size="13" fill="#33443c">时间 · 处所 · 工具 · 原因</text>
+  <text x="780" y="200" text-anchor="middle" font-family="Georgia, serif" font-size="14" fill="#1f2a24">古英语词尾 → 今介词</text>
+  <text x="780" y="235" text-anchor="middle" font-family="Helvetica, 'PingFang SC', sans-serif" font-size="12" fill="#7a5c2e">环境与方式外包给介词</text>
+
+  <text x="480" y="315" text-anchor="middle" font-family="Helvetica, 'PingFang SC', sans-serif" font-size="13" fill="#5a6a62">抽掉介词：只剩主谓宾骨架；关系只好压进词序或另换动词</text>
+</svg>

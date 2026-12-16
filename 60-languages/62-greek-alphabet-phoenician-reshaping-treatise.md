@@ -293,6 +293,18 @@
 | **链接** | https://mp.weixin.qq.com/s/CdjHJLzCAjukwmKU1d-QfQ |
 | **文件名** | `62-greek-alphabet-phoenician-reshaping-treatise.md`（与 60/61 一致：`ID-topic-treatise`） |
 
-原文含较强文明史判断（「必要前提」「锁死思辨」「第一套真正拼音」等），归档时已降级为限定表述。已修正：五大优势第 2、3 条标题重复；口述上限条目重复与跳号；「废弃喉音」与「元音化」的自相矛盾；「闪米特黏着语」术语；城邦名单与「精准锁定」等过满措辞。枚举统一为 Markdown 有序列表 / 表格，不再使用圈号。
+原文含较强文明史判断（「必要前提」「锁死思辨」「第一套真正拼音」等），归档时已降级为限定表述。已修正：五大优势第 2、3 条标题重复；口述上限条目重复与跳号；「废弃喉音」与「元音化」的自相矛盾；「闪米特黏着语」术语；城邦名单与「精准锁定」等过满措辞。枚举统一为 Markdown 有序列表 / 表格，不再使用圈号。「黑暗时代约四百年」为通行教材 shorthand；学界亦用 Early Iron Age 等术语，年表有区域差异。
+
+**延伸阅读（字母史）：**
+
+| 文献 | 用途 |
+|------|------|
+| L. H. Jeffery, *The Local Scripts of Archaic Greece* | 古风希腊地方字母 |
+| Barry B. Powell, *Homer and the Origin of the Greek Alphabet* | 元音化与早期书写 |
+| Roger D. Woodard, *Greek Writing from Knossos to Homer* | 线形文字 B → 字母 |
+| Joseph Naveh, *Early History of the Alphabet* | 腓尼基侧背景 |
+| Peter T. Daniels & William Bright (eds.), *The World's Writing Systems* | 比较文字学 |
+
+**学习目标（补）：** 能说出希腊元音化相对腓尼基辅音表的结构差异；能区分「书写条件跃迁」与「文明单因论」；合读 [60](./60-latin-alphabet-pictographic-fossils-treatise.md) 看接力链。
 
 **配图目录：** `60-languages/assets/62-greek-alphabet/`（原文插图 + 元音革命教学示意）。

@@ -54,15 +54,20 @@ flowchart TB
 | 「充满…的」 | **-full**<br>full → -ful（joyful 欢乐的） | **-ōsus / -ulent-**<br>joyous（欢乐的）、<br>opulent（富裕的）、<br>fraudulent（欺诈的） | — |
 | 「没有…」 | **-lēas**<br>lēas → -less（fearless 无畏的） | **in- / im- / absque-**<br>inert（惰性的）、<br>absent（缺席的） | **a- / an-**<br>atypical（非典型的）、<br>anaerobic（厌氧的）<br>*（经拉丁进入）* |
 | 「像…的」 | **-līc → -like；-isc → -ish（childish 孩子气的）；-en**<br>wooden（木制的） | **-ālis / -āris / -ārius**<br>royal（皇家的）、<br>solar（太阳的）、<br>ordinary（普通的）<br>*（royal 经法语音变）* | **-ikos / -oidēs**<br>heroic（英雄的）、<br>humanoid（类人的）<br>*（-ic 经拉丁进入）* |
-| 「能…的」 | -ende（分词残留，如 ending） | **-bilis**<br>visible（可见的）、<br>capable（有能力的）、<br>legible（易读的） | **-tos（多经拉丁）**<br>baptized（受洗的） |
+| 「能…的」 | -ende（分词残留，如 ending） | **-bilis**<br>visible（可见的）、<br>capable（有能力的）、<br>legible（易读的） | **-tos（多经拉丁）**<br>baptized（受洗的）† |
 | 「倾向…的」 | **-sum**<br>tīdsum → -some（troublesome 麻烦的） | **-īvus / -ax / -idus**<br>active（积极的）、<br>pugnacious（好斗的）、<br>vivid（生动的） | **-tikos**<br>emetic（催吐的）、<br>heuristic（启发式的）<br>*（经拉丁进入）* |
 | 「由…制成」 | **-en**<br>golden（金制的）、<br>wooden（木制的） | **-ēnus / -aceus**<br>subterranean（地下的）、<br>herbaceous（草本的） | — |
 | 「来自…的」 | **-isc / -ing**<br>English（英国的）、<br>Danish（丹麦的） | **-ānus / -ēnsis / -īnus**<br>Roman（罗马的）、<br>Canadian（加拿大的）、<br>canine（犬的） | **-ios**<br>Arabian（阿拉伯的，混合形式） |
 | 比较级 | **-ra / -ost**<br>elder/eldest（更年长/最年长）、<br>further/furthest（更远/最远） | **-ior / -issimus**<br>senior（年长的）、<br>supreme（最高的） | — |
 | 最高级 | 同上 | **optimus / maximus / minimus**<br>optimal（最优的）、<br>maximal（最大的） | -istos<br>*（罕见）* |
-| 否定前缀 | un-（OE un-）、for-（forbid 禁止） | **in- / im- / il- / ir- / dis- / non-**<br>invisible（不可见的）、<br>disagree（不同意） | **a- / an- / dys-**<br>amoral（非道德的）、<br>dysphoric（烦躁的）<br>*（经拉丁进入）* |
+| 否定前缀 | un-（OE un-）、for-（forbid 禁止） | **in- / im- / il- / ir- / dis- / non-**<br>invisible（不可见的）、<br>disagree（不同意）† | **a- / an- / dys-**<br>amoral（非道德的）、<br>dysphoric（烦躁的）<br>*（经拉丁进入）* |
 | 程度前缀 | ofer-（over- 过度）、under-（不足） | **super- / sub- / ultra- / per-**<br>supernatural（超自然的）、<br>ultraviolet（紫外的） | **hyper- / hypo- / meta-**<br>hyperactive（过度活跃的）、<br>hypotension（低血压）<br>*（经拉丁进入）* |
-| 使动化（动词化） | **-ian**<br>clean → clean（v. 打扫） | **-ificāre / -izāre**<br>clarify（澄清）、<br>realize（实现）<br>*（-ize 经法语音变）* | **-izein / -oun**<br>crystallize（结晶）<br>*（经拉丁进入）* |
+| 使动化（动词化） | **-ian**<br>clean → clean（v. 打扫）† | **-ificāre / -izāre**<br>clarify（澄清）、<br>realize（实现）<br>*（-ize 经法语音变）* | **-izein / -oun**<br>crystallize（结晶）<br>*（经拉丁进入）* |
+
+> **† 归档勘误（不删原文例词，仅加核对）：**  
+> 1. *baptized* 是过去分词 / 宗教术语，不宜与 *-ible* 类「能…的」形容词后缀平行；更稳例：*cryptic*、*plastic*（经拉丁进入的 *-ic*）。  
+> 2. *disagree* 是动词；形容词例宜用 *disagreeable*，或换 *disloyal*。  
+> 3. OE 使动化不宜写 *-ian*；*clean*（形）→ *clean*（动）为零派生（zero-derivation），不是 *-ian* 缀。
 
 ---
 
@@ -82,7 +87,7 @@ flowchart TB
 | 坏 | yfel → evil | **mal- / pejor-**<br>malice（恶意）、<br>pejorative（贬义的） | **kak- / dys-**<br>cacophony（刺耳的声音）、<br>dysfunction（功能障碍）<br>*（dys- 经拉丁进入）* |
 | 美 | fæger → fair（美丽的/公平的）；<br>scīene → sheen（光泽/漂亮） | **bell- / pulcher-**<br>belle（美女）、<br>pulchritude（美丽，罕见） | **kallo- / eu-**<br>calligraphy（书法，"美写"）<br>*（eu- 经拉丁进入）* |
 | 丑 | — | **foed- / turpi-**<br>foul（污秽的，与OE fūl 有争议）、<br>turpitude（卑鄙/邪恶） | **aischro-**<br>aischrology（猥亵语） |
-| 对/正 | riht → right（正确的/右边）；<br>sōþ → sooth（真实的） | **rect- / just- / ver-**<br>correct（正确的）、<br>just（公正的）、<br>verity（真理） | **orth- / dik-**<br>orthodox（正统的）、<br>dictate（口述/命令）<br>*（ortho- 经拉丁进入）* |
+| 对/正 | riht → right（正确的/右边）；<br>sōþ → sooth（真实的） | **rect- / just- / ver-**<br>correct（正确的）、<br>just（公正的）、<br>verity（真理） | **orth- / dik-**<br>orthodox（正统的）、<br>dictate（口述/命令）‡<br>*（ortho- 经拉丁进入）* |
 | 错 | wrong（借自古诺斯语 vrangr） | **err- / fals-**<br>errant（周游的/错误的）、<br>false（错误的） | **hamart-**<br>hamartia（悲剧性缺陷，"过失"） |
 | 真 | sōþ → sooth（真实的）；<br>trēowe → true（真实的/忠诚的） | **ver- / fid-**<br>verify（验证）、<br>fidelity（忠诚/保真） | **aleth-**<br>alethiology（真理论） |
 | 假 | — | **fals- / simul-**<br>false（假的 ← L falsus，早期借入）、<br>simulate（模拟） （ fals- 早期借入，经法语音变） | **pseud-**<br>pseudonym（假名/笔名）<br>*（经拉丁进入）* |
@@ -130,7 +135,7 @@ flowchart TB
 
 | 功能 / 含义 | 古英语 / 日耳曼层 | 拉丁层 | 希腊层 |
 | :--- | :--- | :--- | :--- |
-| 快 | hræd → ready（准备好的/迅速的）；<br>swift（swift 快的，OE swift？） | **celer- / veloc- / rapid-**<br>celerity（迅速，罕见）、<br>velocity（速度）、<br>rapid（迅速的）<br>*（rapid 经法语音变）* | **tachy- / okys-**<br>tachycardia（心动过速）<br>*（tachy- 经拉丁进入）* |
+| 快 | hræd → ready（准备好的/迅速的）‡；<br>swift（swift 快的，OE swift？） | **celer- / veloc- / rapid-**<br>celerity（迅速，罕见）、<br>velocity（速度）、<br>rapid（迅速的）<br>*（rapid 经法语音变）* | **tachy- / okys-**<br>tachycardia（心动过速）<br>*（tachy- 经拉丁进入）* |
 | 慢 | slāw → slow（慢的） | **lent- / tard- / segn-**<br>lentissimo（极慢的，音乐术语）、<br>tardy（迟缓的） | **brady-**<br>bradycardia（心动过缓）<br>*（经拉丁进入）* |
 | 易 | ēþe → easy（容易的，可能受ON影响） | **facil- / lev-**<br>facility（便利/设施）、<br>levity（轻浮/轻率） | **rhaidio-**<br>rhadamanthine（公正的/严厉的，与易无关，存疑） |
 | 难 | — | **difficil- / ardu-**<br>difficult（困难的）、<br>arduous（艰巨的） | **chalepo-**<br>chalone（抑素，"放松"，存疑） |
@@ -142,6 +147,8 @@ flowchart TB
 | 轻 | — | **lev-**<br>levitate（漂浮）、<br>alleviate（减轻） | **kouph- / elaphr-**<br>coupé（双座马车，经法语，存疑）、<br>elaphry（敏捷的，罕见） |
 | 紧 | þræng → throng（拥挤的人群）；<br>þynne → thin（薄的） | **strict- / dens- / tens-**<br>strict（严格的）、<br>dense（密集的）、<br>tense（紧张的） | **syntono-**<br>syntonic（共振的/紧张的）<br>*（经拉丁进入）* |
 | 松 | — | **lax- / remiss- / solūt-**<br>lax（松懈的）、<br>remiss（疏忽的）、<br>solute（溶解的） | **chalao-**<br>chalazion（睑板腺囊肿，"小肿块"，存疑） |
+
+> **‡ 归档勘误（§1「对/正」与上表「快」）：** *dictate* 主要是动词（*dict-*「说」），不宜作 *orth-*「正」的形容词例；更稳例：*orthodox*、*orthogonal*。*ready* 并非来自 OE *hræd*（假朋友）；OE *hræd*「快」的现代对应更近 *rather*（语义漂移）或另举 *swift* / *quick*（*cwicu*）。
 
 ### 5. 感官性状
 

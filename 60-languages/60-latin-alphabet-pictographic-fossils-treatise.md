@@ -153,7 +153,7 @@
 
 **构词与用法**
 
-A 作为前缀 alpha-（阿尔法-）保留了「第一、最初、起始」的意思，例如 alphabet（字母表，字面「AB」即 alpha+beta）、alpha male（头狼/老大）、alpha particle（α粒子，原子物理里最早被发现的粒子）。英文里「A 就是开头、甲等」的语义由此而来：grade A（甲级）、Plan A（首选方案）、A-list（一线名单）。
+A 作为前缀 alpha-（阿尔法-）保留了「第一、最初、起始」的意思，例如 alphabet（字母表，字面「AB」即 alpha+beta）、alpha male（头狼/老大）、alpha particle（α 粒子：放射性研究早期用希腊字母命名的带电粒子，不宜说成「物理学史上最早发现的粒子」）。英文里「A 就是开头、甲等」的语义由此而来：grade A（甲级）、Plan A（首选方案）、A-list（一线名单）。
 
 **例词**
 
@@ -948,6 +948,15 @@ Z 是字母表里「兜底」的那个：罗马人嫌它没用，删了又补，
 | **链接** | https://mp.weixin.qq.com/s/slfSHqlDqYI5gHKJrlAHCQ |
 | **原文标注** | 生成日期：2026年12月02日 |
 
-字形演变综合通行文字学通说；Q 的猴子 / 针眼、C 的骆驼 / 投掷棒等已在正文注明。例词里凡写「教学联想」者，均不得读成严格同源证明。
+字形演变综合通行文字学通说；Q 的猴子 / 针眼、C 的骆驼 / 投掷棒等已在正文注明。例词里凡写「教学联想」者，均不得读成严格同源证明。年代数字（约前 1500 / 1050 / 800…）为教材常用近似，西闪米特字母年表有争议。
 
-**整理说明：** 统一 A–Z 卡片字段；补读音与「演化详解 / 字源故事」标题；压缩开篇重复；校正过强字源与「唯一生日」类表述；配图见 `assets/60-latin-alphabet/`（封面、接力示意、象形一览、各字母字形条）。
+**延伸阅读（字形史，非公众号）：**
+
+| 文献 | 用途 |
+|------|------|
+| Peter T. Daniels & William Bright (eds.), *The World's Writing Systems*, OUP | 字母类型学总览 |
+| Joseph Naveh, *Early History of the Alphabet* | 西闪米特字母早期史 |
+| Barry B. Powell, *Homer and the Origin of the Greek Alphabet* | 希腊元音化语境（合读 [62](./62-greek-alphabet-phoenician-reshaping-treatise.md)） |
+| L. H. Jeffery, *The Local Scripts of Archaic Greece* | 古希腊地方字母变体 |
+
+**整理说明：** 统一 A–Z 卡片字段；补读音与「演化详解 / 字源故事」标题；压缩开篇重复；校正过强字源与「唯一生日」类表述；α 粒子表述已改为放射性史命名，避免「最早发现的粒子」；配图见 `assets/60-latin-alphabet/`（封面、接力示意、象形一览、各字母字形条）。

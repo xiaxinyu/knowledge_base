@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="520" viewBox="0 0 980 520" role="img" aria-label="七层介词嵌套：主干只有一头一尾">
+  <defs>
+    <linearGradient id="bg3" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f7f3ea"/>
+      <stop offset="100%" stop-color="#ebe6db"/>
+    </linearGradient>
+  </defs>
+  <rect width="980" height="520" fill="url(#bg3)"/>
+  <text x="490" y="36" text-anchor="middle" font-family="Georgia, 'Songti SC', serif" font-size="20" fill="#1f2a24">七层介词 · 一句到底</text>
+  <text x="490" y="60" text-anchor="middle" font-family="Helvetica, 'PingFang SC', sans-serif" font-size="13" fill="#5a6a62">主干：The rise … has raised questions …</text>
+
+  <!-- trunk -->
+  <rect x="40" y="85" width="160" height="50" rx="10" fill="#2f5d50"/>
+  <text x="120" y="116" text-anchor="middle" font-family="Georgia, serif" font-size="16" fill="#fff">The rise</text>
+
+  <!-- layers -->
+  <g font-family="Helvetica, 'PingFang SC', sans-serif" font-size="13">
+    <rect x="230" y="80" width="700" height="44" rx="8" fill="#fff" stroke="#2f5d50"/>
+    <text x="250" y="107" fill="#2f5d50">① in the number</text>
+    <text x="520" y="107" fill="#5a6a62">增长，是「在数量上」的增长</text>
+
+    <rect x="250" y="134" width="680" height="44" rx="8" fill="#fff" stroke="#7a5c2e"/>
+    <text x="270" y="161" fill="#7a5c2e">② of people</text>
+    <text x="520" y="161" fill="#5a6a62">数量，是「人」的数量</text>
+
+    <rect x="270" y="188" width="660" height="44" rx="8" fill="#fff" stroke="#3a5f8b"/>
+    <text x="290" y="215" fill="#3a5f8b">③ with access</text>
+    <text x="520" y="215" fill="#5a6a62">人，是「有接入」的人</text>
+
+    <rect x="290" y="242" width="640" height="44" rx="8" fill="#fff" stroke="#8b3a3a"/>
+    <text x="310" y="269" fill="#8b3a3a">④ to the internet</text>
+    <text x="520" y="269" fill="#5a6a62">接入，是「对互联网」的接入</text>
+
+    <rect x="310" y="296" width="620" height="44" rx="8" fill="#fff" stroke="#2f5d50"/>
+    <text x="330" y="323" fill="#2f5d50">⑤ in rural areas</text>
+    <text x="520" y="323" fill="#5a6a62">这一接入，发生在农村</text>
+
+    <rect x="330" y="350" width="600" height="44" rx="8" fill="#fff" stroke="#7a5c2e"/>
+    <text x="350" y="377" fill="#7a5c2e">⑥ of countries</text>
+    <text x="520" y="377" fill="#5a6a62">地区，是「国家」的地区</text>
+
+    <rect x="350" y="404" width="580" height="44" rx="8" fill="#fff" stroke="#3a5f8b"/>
+    <text x="370" y="431" fill="#3a5f8b">⑦ without adequate infrastructure</text>
+    <text x="700" y="431" fill="#5a6a62">基础设施不足</text>
+  </g>
+
+  <text x="490" y="490" text-anchor="middle" font-family="Helvetica, 'PingFang SC', sans-serif" font-size="13" fill="#33443c">每一层：介词把名词拉进来 → 该名词又成下一层中心语 · 递归无语法上限</text>
+</svg>

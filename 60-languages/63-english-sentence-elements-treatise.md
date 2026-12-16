@@ -1,22 +1,24 @@
-# 英语句子成分：方法、例证与练习
+# 英语句子成分：方法、例证、练习与五大句型
 
 > 句子成分就是词或词组在句子里担任的「职务」。同一个词，职务不同，作用就不同。  
-> 七大成分：**主语、谓语、宾语、表语、定语、状语、补语**——主语和谓语是必备核心，其余按需补充。
+> 七大成分：**主语、谓语、宾语、表语、定语、状语、补语**——主语和谓语是必备核心，其余按需补充。  
+> 长难句再收一层：**主干（主 + 谓 + 宾/表）+ 修饰（定、状）+ 补充（补语）**；五大基本句型是所有长难句的母体。
 
 ![封面 · 墨池英语](./assets/63-sentence-elements/00-cover-mochi.jpg)
 
 先给一个直接答案：
 
-> **先找能随主语、时间变化的谓语，再问「谁 + 谓语」找主语；用「等号测试」分清宾语 / 表语 / 补语，用「修饰谁」分清定语 / 状语；长句用「抓主干四步」拿掉雕花。** 词类与位置细节见第二部分例证总表。
+> **先找能随主语、时间变化的谓语，再问「谁 + 谓语」找主语；用「等号测试」分清宾语 / 表语 / 补语，用「修饰谁」分清定语 / 状语；长句用「抓主干四步」拿掉雕花。** 词类与位置细节见第二部分例证总表；**五大基本句型**见第四部分。
 
-**来源（两篇合订，不删原文论述 / 例句 / 练习 / 答案）：**
+**来源（三篇合订，不删原文论述 / 例句 / 练习 / 答案）：**
 
 1. [墨池英语 ·《大学英语语法系列第 01 讲——句子成分》](https://mp.weixin.qq.com/s/sn7nqYlpaNihjJDkjs0NIg) → 本文**第一部分**（方法）与**第三部分**（练习、原文、答案）  
-2. [幸福园地 ·《英语七大句子成分》](https://mp.weixin.qq.com/s/zXKB_sLJUteX4c9E_j48_A) → 本文**第二部分**（按成分展开的例证总表与系动词清单）
+2. [幸福园地 ·《英语七大句子成分》](https://mp.weixin.qq.com/s/zXKB_sLJUteX4c9E_j48_A) → 本文**第二部分**（按成分展开的例证总表与系动词清单）  
+3. [青笺墨痕 ·《英语句子七大成分、五大基本句型》](https://mp.weixin.qq.com/s/fEhKHZJq3Id9t-3fdUEomA) → 本文**第四部分**（核心公式、七大成分精讲、五大句型、易混区分、标准示例）
 
-**60-languages 位置：** 本域收自然语言的字形、语法与学习方法。`63` 句子成分合订；介词见 [61](./61-english-prepositions-relational-logic-treatise.md)；字母象形见 [60](./60-latin-alphabet-pictographic-fossils-treatise.md)；希腊元音化见 [62](./62-greek-alphabet-phoenician-reshaping-treatise.md)；形容词语源三层见 [64](./64-english-adjective-etymology-layers-treatise.md)。品牌译介仍属战略 [51](../50-strategy/51-brand-cultural-translation.md)；大语言模型编年（AI 侧）见 [17](../10-chronicle/17-large-language-model-chronicle.md)，勿与「学英语」混读。
+**60-languages 位置：** 本域收自然语言的字形、语法与学习方法。`63` 句子成分合订；非谓语与分词见 [65](./65-english-nonfinite-participle-treatise.md)；时态见 [66](./66-english-sixteen-tenses-treatise.md)；动词力量链与层级见 [67](./67-english-native-verb-force-hierarchy-treatise.md)；介词见 [61](./61-english-prepositions-relational-logic-treatise.md)；字母象形见 [60](./60-latin-alphabet-pictographic-fossils-treatise.md)；希腊元音化见 [62](./62-greek-alphabet-phoenician-reshaping-treatise.md)；形容词语源三层见 [64](./64-english-adjective-etymology-layers-treatise.md)。品牌译介仍属战略 [51](../50-strategy/51-brand-cultural-translation.md)；大语言模型编年（AI 侧）见 [17](../10-chronicle/17-large-language-model-chronicle.md)，勿与「学英语」混读。
 
-**读法：** 1. 第一部分学方法并做「马上练」→ 2. 第二部分按需查例证（不必通读）→ 3. 第三部分做练习、对答案。空号 `64` 留给后续句型等讲次。
+**读法：** 1. 第一部分学方法并做「马上练」→ 2. 第二部分按需查例证（不必通读）→ 3. 第三部分做练习、对答案 → 4. 第四部分用公式与五大句型把成分收成句型母体。非谓语专章见 [65](./65-english-nonfinite-participle-treatise.md)；及物与「一句多动词」见 [67](./67-english-native-verb-force-hierarchy-treatise.md)。
 
 ## 学习目标
 
@@ -25,12 +27,13 @@
 3. 能用「等号测试」分清宾语、表语和补语，按「修饰谁」分清定语和状语  
 4. 能用「抓主干四步」找出长句的主干  
 5. 能按词类与位置规律，为各成分举出典型例句  
+6. 能说出五大基本句型，并把长句还原到其中一种母体  
 
 ## 摘要
 
-方法侧：梁柱（主谓宾/表）与雕花（定状）；变化测试认谓语；中心词认主语；等号测试分宾/表/补。例证侧：七大成分各有可充当词类与位置规律，系动词分 be / 感官 / 变化 / 保持四类。练习与原文见第三部分。
+方法侧：梁柱（主谓宾/表）与雕花（定状）；变化测试认谓语；中心词认主语；等号测试分宾/表/补。例证侧：七大成分各有可充当词类与位置规律，系动词分 be / 感官 / 变化 / 保持四类。练习与原文见第三部分。第四部分补上「主干 + 修饰 + 补充」公式与五大基本句型，便于把成分判断接到句型识别。
 
-**关键词：** 句子成分；抓主干；等号测试；主语；谓语；宾语；表语；定语；状语；补语；系动词
+**关键词：** 句子成分；抓主干；等号测试；主语；谓语；宾语；表语；定语；状语；补语；系动词；五大基本句型
 
 ---
 
@@ -61,7 +64,15 @@
 15. [原文 Authentic English](#15-原文-authentic-english)
 16. [要点 Summary](#16-要点-summary)
 17. [参考答案与解析](#17-参考答案与解析)
-18. [来源与边界](#18-来源与边界)
+
+**第四部分 · 七大成分与五大句型（青笺墨痕）**
+
+18. [英语句子核心结构](#18-英语句子核心结构)
+19. [七大成分精讲](#19-七大成分精讲)
+20. [英语五大基本句型](#20-英语五大基本句型)
+21. [高频易混成分终极区分](#21-高频易混成分终极区分)
+22. [标准示例](#22-标准示例)
+23. [来源与边界](#23-来源与边界)
 
 ---
 
@@ -136,7 +147,7 @@ water 是谓语：做什么？浇水。
 
 中文句子可以没有动词，英语不行。中文说「我的家乡很美」「今天星期一」，句子里没有动词；英语里形容词、名词不能单独作谓语，必须用系动词 be 来「搭桥」：*My hometown **is** very beautiful.* / *Today **is** Monday.*
 
-怎样认出谓语？做「变化测试」。谓语动词会跟着主语和时间变：能加 -s、能变过去式，比如 wants → wanted。*to study* 不随主语和时间变化，不是谓语，这类形式叫非谓语（第 31 讲）。
+怎样认出谓语？做「变化测试」。谓语动词会跟着主语和时间变：能加 -s、能变过去式，比如 *wants → wanted*。*to study* 不随主语和时间变化，不是谓语，这类形式叫非谓语（详见 [65](./65-english-nonfinite-participle-treatise.md)；时态形式见 [66](./66-english-sixteen-tenses-treatise.md)）。
 
 **例句**
 
@@ -168,13 +179,15 @@ water 是谓语：做什么？浇水。
 
 主语是谓语陈述的对象，一般在谓语前面。找到谓语后问「谁（什么）+ 谓语？」，就能找到主语。
 
-能作主语的不只名词、代词，还有动名词短语、不定式短语，甚至一整个从句（第 19 讲）。
+能作主语的不只名词、代词，还有动名词短语、不定式短语，甚至一整个从句（见下文 [第 19 节 · 主语从句原文例](#19-原文-authentic-english)；非谓语作主语见 [65](./65-english-nonfinite-participle-treatise.md)）。
 
 **为什么**
 
 ![主语中心词与占位](./assets/63-sentence-elements/13-subject-center.jpg)
 
-谓语用单数还是复数，由主语决定（第 3 讲主谓一致），所以要找准主语的中心词：*The **quality** of these products has improved.* 中心词是 quality，不是 products。
+谓语用单数还是复数，由主语决定（主谓一致；Cambridge：[Subject–verb agreement](https://dictionary.cambridge.org/grammar/british-grammar/subject-verb-agreement)），所以要找准主语的中心词：*The **quality** of these products has improved.* 中心词是 *quality*，不是 *products*。
+
+> **术语提示：** 主语是「被陈述的对象」，常为施事，但不限于施事（*The glass broke.* / *The proposal was rejected.*）。及物与力量链见 [67](./67-english-native-verb-force-hierarchy-treatise.md)。
 
 完整陈述句通常不能没有主语（祈使句省略 you 是常见例外，见 [第 15 节](#15-原文-authentic-english)）。中文常省主语，比如「下雨了」「在我们学校有很多图书馆」；英语对应要补出主语：*It is raining.* / *Our university has many libraries.* 这里的 it 只是占位，不表示具体事物。
 
@@ -290,7 +303,7 @@ water 是谓语：做什么？浇水。
 
 全句：*With the rapid development of technology, online learning platforms have offered students in remote areas new opportunities.*
 
-注意 *have offered* 后面跟了两个宾语：students（给谁）和 opportunities（给什么）。动词后面能跟什么、跟几个，正是第 2 讲「五种基本句型」要讲的。
+注意 *have offered* 后面跟了两个宾语：*students*（给谁）和 *opportunities*（给什么）。动词后面能跟什么、跟几个，正是本文 [第四部分 · 五大基本句型](#20-五大基本句型) 与 [67](./67-english-native-verb-force-hierarchy-treatise.md)（及物 / 双及物）要讲的。
 
 ---
 
@@ -932,7 +945,7 @@ make / let / have 这三个使役动词接不定式宾补时，不定式符号 t
 2. 在这次活动中，许多志愿者帮助了老人。（the elderly）
 3. 每天读英文报纸能提高阅读能力。
 
-温故：第 1 讲是系列第一讲，没有温故题。从第 2 讲开始，每讲都会从前面的讲次里抽题。
+温故：第 1 讲是系列第一讲，没有温故题。从第 2 讲开始，每讲都会从前面的讲次里抽题。（原文指墨池《大学英语语法》课程序号；本知识库对应专章见 [65](./65-english-nonfinite-participle-treatise.md) / [66](./66-english-sixteen-tenses-treatise.md) 等，非彼「第 N 讲」文件。）
 
 ---
 
@@ -956,7 +969,7 @@ make / let / have 这三个使役动词接不定式宾补时，不定式符号 t
 
 有一条举世公认的真理：一个有钱的单身汉，必定需要一位太太。
 
-**看结构：** 主干是 *It is a truth*。it 是占位的主语，真正的主语是 that 后面的整句话（第 19 讲的主语从句）；*universally acknowledged* 是定语，修饰 truth。这正是要点 2 说的：英语句子不能缺主语，真正的主语太长时，先用 it 占住主语的位置。
+**看结构：** 主干是 *It is a truth*。*it* 是占位的主语，真正的主语是 *that* 后面的整句话（主语从句；本段即例）；*universally acknowledged* 是定语，修饰 *truth*。这正是要点 2 说的：英语句子不能缺主语，真正的主语太长时，先用 *it* 占住主语的位置。
 
 **文化：** 这是英国文学最有名的开头之一。19 世纪初的英国乡绅家庭里，财产往往只传给男性继承人，女儿的出路很大程度上取决于婚姻。奥斯汀用一句一本正经的「真理」开场，其实是在调侃：真正急着找丈夫的，是那些有女儿要出嫁的人家。
 
@@ -968,7 +981,7 @@ make / let / have 这三个使役动词接不定式宾补时，不定式符号 t
 
 **试一试：** 找出这句话的主语、谓语和表语。后半句 *one giant leap for mankind* 省略了什么？
 
-**文化：** 阿姆斯特朗踏上月面时说了这句话，全世界数亿人通过电视看到了这一幕。man 前面有没有 a，至今仍有争议：阿姆斯特朗事后说，他想说的是 *for a man*（一个人）；NASA 的文字记录里，把 a 放在括号中。没有 a 的话，man 就是泛指「人类」，和后面的 mankind 意思重复了。一个小小的冠词，改变了整句话的逻辑——冠词放在第 48 讲讲。
+**文化：** 阿姆斯特朗踏上月面时说了这句话，全世界数亿人通过电视看到了这一幕。*man* 前面有没有 *a*，至今仍有争议：阿姆斯特朗事后说，他想说的是 *for a man*（一个人）；NASA 的文字记录里，把 *a* 放在括号中。没有 *a* 的话，*man* 就是泛指「人类」，和后面的 *mankind* 意思重复了。一个小小的冠词，改变了整句话的逻辑——冠词细则见 Cambridge：[Articles: a/an and the](https://dictionary.cambridge.org/grammar/british-grammar/a-an-and-the)（本域暂无独立冠词专章，`68+` 可补）。
 
 ---
 
@@ -1036,16 +1049,193 @@ make / let / have 这三个使役动词接不定式宾补时，不定式符号 t
 
 ---
 
-## 18. 来源与边界
+## 第四部分 · 七大成分与五大句型（青笺墨痕）
+
+## 18. 英语句子核心结构
+
+所有英文长难句统一底层公式：
+
+**主干（主 + 谓 + 宾/表） + 修饰（定语、状语） + 补充（补语）**
+
+![七大成分 · 底层公式](./assets/63-sentence-elements/18-seven-elements-formula.jpg)
+
+英语句子共 **七大成分**：
+
+主语、谓语、宾语、表语、定语、状语、补语
+
+## 19. 七大成分精讲
+
+**二、七大成分精讲（定义 + 功能 + 例句）**
+
+### 19.1 主语（Subject / S）
+
+定义：整句话描述的主体，动作发出者、被说明对象。
+
+构成：名词、代词、动名词、不定式、从句。
+
+例句：She reads books.
+
+- 主语：She（她）
+
+### 19.2 谓语（Verb / V）
+
+定义：句子唯一核心，表示动作、状态、变化。
+
+特点：存在时态、语态、单复数变化，不可省略。
+
+**两类谓语**
+
+1. 实义动词：表动作（read、explore、commit）  
+2. 系动词：表状态（be、seem、remain、become）
+
+例句：She reads books.
+
+- 谓语：reads（阅读）
+
+### 19.3 宾语（Object / O）
+
+定义：实义动词的动作承受对象。
+
+位置：及物动词、介词后方。
+
+**分类**
+
+- 直接宾语：动作直接作用的事物  
+- 间接宾语：动作指向的人
+
+例句：He told me a story.
+
+- 间接宾语：me  
+- 直接宾语：a story
+
+### 19.4 表语（Predicative / P）
+
+定义：系动词之后，描述主语身份、状态、特征。
+
+回答：主语「是什么、怎么样」。
+
+构成：形容词、名词、介词短语、从句。
+
+例句：The sea is beautiful.
+
+- 系动词：is  
+- 表语：beautiful（美丽的）
+
+句型：主系表 S+V+P
+
+### 19.5 定语（Attribute / Att）
+
+定义：修饰名词/代词，翻译为「……的」。
+
+功能：限定、修饰人或事物。
+
+**位置**
+
+- 前置定语：a bright future  
+- 后置定语：分词短语、介词短语、定语从句（长难句高频）
+
+例句：The girl standing there is my friend.
+
+- 定语：standing there（站在那里的 → 修饰 girl）
+
+### 19.6 状语（Adverbial / Adv）
+
+定义：修饰动词、形容词、整句话。
+
+功能：交代时间、地点、原因、方式、让步、条件、目的、伴随。
+
+核心区别：不修名词！
+
+例句：In the morning, she walks along the coast.
+
+- 时间状语：In the morning  
+- 地点状语：along the coast
+
+### 19.7 补语（Complement / C）
+
+定义：补充说明主语或宾语，删掉句子语义残缺。
+
+**两类**
+
+1. 宾补：补充说明宾语状态  
+2. 主补：被动句中补充主语
+
+例句：We keep the room tidy.
+
+- 宾语：the room  
+- 宾补：tidy（整洁的）
+
+## 20. 英语五大基本句型
+
+**三、英语五大基本句型（所有长难句的母体）**
+
+![五大基本句型](./assets/63-sentence-elements/17-five-basic-patterns.jpg)
+
+### 20.1 S+V 主谓（不及物动词）
+
+Birds fly.
+
+### 20.2 S+V+O 主谓宾
+
+I study English.
+
+### 20.3 S+V+P 主系表
+
+You are smart.
+
+### 20.4 S+V+IO+DO 主谓双宾
+
+I gave you a book.
+
+### 20.5 S+V+O+C 主谓宾补
+
+We make the plan clear.
+
+## 21. 高频易混成分终极区分
+
+**四、高频易混成分终极区分**
+
+1. 定语 = 修饰名词 → ……的  
+2. 状语 = 修饰动作/整句 → 时间/地点/原因/方式  
+3. 表语 = 只跟系动词后  
+4. 补语 = 缺了句意不完整
+
+## 22. 标准示例
+
+**五、标准示例（可直接套用）**
+
+The girl standing there reads books quietly.
+
+✅ 整句翻译：站在那里的女孩安静地看书。
+
+- 【主语】The girl 女孩  
+- 【后置定语】standing there 站在那里的  
+- 【谓语】reads 阅读  
+- 【宾语】books 书籍  
+- 【方式状语】quietly 安静地
+
+## 23. 来源与边界
 
 | 项 | 说明 |
 |----|------|
-| **合订标题** | 英语句子成分：方法、例证与练习 |
+| **合订标题** | 英语句子成分：方法、例证、练习与五大句型 |
 | **来源 1** | 墨池英语 · 大学英语语法系列第 01 讲——句子成分 · https://mp.weixin.qq.com/s/sn7nqYlpaNihjJDkjs0NIg |
 | **来源 2** | 幸福园地 · 英语七大句子成分 · https://mp.weixin.qq.com/s/zXKB_sLJUteX4c9E_j48_A |
+| **来源 3** | 青笺墨痕 · 英语句子七大成分、五大基本句型 · https://mp.weixin.qq.com/s/fEhKHZJq3Id9t-3fdUEomA |
 | **文件名** | `63-english-sentence-elements-treatise.md` |
-| **空号** | 原分册 `64` 已并入本篇；`64` 留给后续句型等讲次 |
+| **目录** | `60-languages/`（语法方法域）；配图 `assets/63-sentence-elements/` |
 
-**校正说明：** 归档时订正明显笔误（*novals*→*novels*、「和高兴」→「很高兴」、*English teacher* 补冠词），并在例句旁标注；「定语：动词除外」改为限定动词不能单独作定语。教学上，表语常并入系动词谓语；本文从「七大成分」教材口径单独成节，与「等号测试」合读即可。练习中原文「加底色」改为 **加粗**。版式：圈号与 `§` 改为有序列表 /「第 N 节」链接；全角空格分隔改为 `·` 或 `/`；成分用语统一为「作主语 / 作状语」等；三大部分降为 `##`，与同域 60–62 大纲层级一致。
+**校正说明：** 归档时订正明显笔误（*novals*→*novels*、「和高兴」→「很高兴」、*English teacher* 补冠词），并在例句旁标注；「定语：动词除外」改为限定动词不能单独作定语。教学上，表语常并入系动词谓语；本文从「七大成分」教材口径单独成节，与「等号测试」合读即可。练习中原文「加底色」改为 **加粗**。版式：圈号与 `§` 改为有序列表 /「第 N 节」链接；全角空格分隔改为 `·` 或 `/`；成分用语统一为「作主语 / 作状语」等；各大部分降为 `##`，与同域 60–67 大纲层级一致。墨池原系列「第 N 讲」交叉引用已改为本域锚点或 Cambridge / [65](./65-english-nonfinite-participle-treatise.md) / [66](./66-english-sixteen-tenses-treatise.md) / [67](./67-english-native-verb-force-hierarchy-treatise.md)。
+
+**来源 3 校对：** 原推五大句型序号在抓取文本中缺「3. S+V+P」，`You are smart.` 误挂在 S+V+O 下；合订按标准五大句型补回 **S+V+P 主系表**，例句原文保留不删。微信封面图拉取 403，公式与五大句型示意图据原文逻辑补绘。
+
+**权威核对：**
+
+| 主题 | 链接 |
+|------|------|
+| 句子结构 | [Cambridge · Clause structure](https://dictionary.cambridge.org/grammar/british-grammar/about-words-clauses-and-sentences) |
+| 系动词 | [Cambridge · Linking verbs](https://dictionary.cambridge.org/grammar/british-grammar/link-verbs) |
+| 主谓一致 | [Cambridge · Subject–verb agreement](https://dictionary.cambridge.org/grammar/british-grammar/subject-verb-agreement) |
+| 宾语 / 补语 | [British Council · Objects and complements](https://learnenglish.britishcouncil.org/grammar/english-grammar-reference/objects) |
 
 **配图目录：** `60-languages/assets/63-sentence-elements/`

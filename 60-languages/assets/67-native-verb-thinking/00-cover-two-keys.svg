@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="420" viewBox="0 0 1000 420" role="img" aria-label="英语母语思维两把钥匙：力量链与动词层级">
+  <defs>
+    <linearGradient id="cbg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1f2a24"/>
+      <stop offset="55%" stop-color="#2f5d50"/>
+      <stop offset="100%" stop-color="#7a5c2e"/>
+    </linearGradient>
+  </defs>
+  <rect width="1000" height="420" fill="url(#cbg)"/>
+  <text x="500" y="70" text-anchor="middle" font-family="Georgia, 'Songti SC', serif" font-size="28" fill="#f7f3ea">英语母语思维 · 两把钥匙</text>
+  <text x="500" y="108" text-anchor="middle" font-family="Helvetica, 'PingFang SC', sans-serif" font-size="15" fill="#d7ebe3">力量是否传出去 · 动作如何挂层级</text>
+
+  <rect x="80" y="150" width="380" height="200" rx="16" fill="rgba(255,255,255,0.1)" stroke="rgba(247,243,234,0.45)" stroke-width="1.5"/>
+  <text x="270" y="195" text-anchor="middle" font-family="Helvetica, 'PingFang SC', sans-serif" font-size="18" font-weight="700" fill="#f7f3ea">钥匙一 · 力量链</text>
+  <text x="270" y="235" text-anchor="middle" font-family="Georgia, serif" font-size="16" fill="#ebe4d6">及物 / 不及物</text>
+  <text x="270" y="275" text-anchor="middle" font-family="Helvetica, 'PingFang SC', sans-serif" font-size="14" fill="#d7ebe3">动作有没有撞到另一个东西？</text>
+  <text x="270" y="305" text-anchor="middle" font-family="Helvetica, 'PingFang SC', sans-serif" font-size="13" fill="#c9d8d1">Agent → Action → Patient</text>
+
+  <rect x="540" y="150" width="380" height="200" rx="16" fill="rgba(255,255,255,0.1)" stroke="rgba(247,243,234,0.45)" stroke-width="1.5"/>
+  <text x="730" y="195" text-anchor="middle" font-family="Helvetica, 'PingFang SC', sans-serif" font-size="18" font-weight="700" fill="#f7f3ea">钥匙二 · 动词层级</text>
+  <text x="730" y="235" text-anchor="middle" font-family="Georgia, serif" font-size="16" fill="#ebe4d6">主发动机 + 挂车</text>
+  <text x="730" y="275" text-anchor="middle" font-family="Helvetica, 'PingFang SC', sans-serif" font-size="14" fill="#d7ebe3">一句话真正的主动作是什么？</text>
+  <text x="730" y="305" text-anchor="middle" font-family="Helvetica, 'PingFang SC', sans-serif" font-size="13" fill="#c9d8d1">其余动作：目的 / 时间 / 原因 / 并列…</text>
+
+  <text x="500" y="390" text-anchor="middle" font-family="Helvetica, 'PingFang SC', sans-serif" font-size="13" fill="#c9d8d1">莎士比亚鸭 · 英语母语思维系列</text>
+</svg>
