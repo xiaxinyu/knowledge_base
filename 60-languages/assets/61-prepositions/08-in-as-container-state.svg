@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 210" role="img" aria-labelledby="t d">
+  <title id="t">in：容器经验延伸到抽象状态</title>
+  <desc id="d">物理房间内部 → in love / in trouble / in danger</desc>
+  <rect width="720" height="210" fill="#f7f4ef"/>
+  <text x="360" y="26" text-anchor="middle" font-family="Georgia, serif" font-size="15" fill="#1a1a1a">物理容器 → 抽象状态（概念隐喻助记）</text>
+  <rect x="50" y="50" width="240" height="130" rx="6" fill="none" stroke="#1e4d7b" stroke-width="3"/>
+  <text x="170" y="80" text-anchor="middle" font-family="Helvetica Neue, Arial, sans-serif" font-size="12" fill="#1e4d7b">房间（有边界）</text>
+  <circle cx="170" cy="125" r="22" fill="#1e4d7b"/>
+  <text x="170" y="130" text-anchor="middle" font-family="Helvetica Neue, Arial, sans-serif" font-size="11" fill="#fff">人</text>
+  <text x="170" y="168" text-anchor="middle" font-family="Georgia, serif" font-size="13" fill="#1e4d7b">in the room</text>
+  <path d="M310 115 H380" stroke="#333" stroke-width="2" marker-end="url(#b)"/>
+  <defs><marker id="b" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 Z" fill="#333"/></marker></defs>
+  <text x="345" y="105" text-anchor="middle" font-size="11" fill="#555">延伸</text>
+  <rect x="400" y="50" width="270" height="130" rx="6" fill="none" stroke="#6b2d5c" stroke-width="3" stroke-dasharray="6 4"/>
+  <text x="535" y="80" text-anchor="middle" font-family="Helvetica Neue, Arial, sans-serif" font-size="12" fill="#6b2d5c">状态（像有边界）</text>
+  <text x="535" y="115" text-anchor="middle" font-family="Georgia, serif" font-size="14" fill="#6b2d5c">in love</text>
+  <text x="535" y="138" text-anchor="middle" font-family="Georgia, serif" font-size="14" fill="#6b2d5c">in trouble · in danger</text>
+  <text x="535" y="165" text-anchor="middle" font-family="Helvetica Neue, Arial, sans-serif" font-size="11" fill="#777">助记，非每次真的「进屋」</text>
+</svg>

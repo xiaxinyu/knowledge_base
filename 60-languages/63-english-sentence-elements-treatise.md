@@ -10,13 +10,13 @@
 
 > **先找能随主语、时间变化的谓语，再问「谁 + 谓语」找主语；用「等号测试」分清宾语 / 表语 / 补语，用「修饰谁」分清定语 / 状语；长句用「抓主干四步」拿掉雕花。** 词类与位置细节见第二部分例证总表；**五大基本句型**见第四部分。
 
-**来源（三篇合订，不删原文论述 / 例句 / 练习 / 答案）：**
+**来源（一篇专论 · 三篇材料编入；论述 / 例句 / 练习 / 答案不删）：**
 
 1. [墨池英语 ·《大学英语语法系列第 01 讲——句子成分》](https://mp.weixin.qq.com/s/sn7nqYlpaNihjJDkjs0NIg) → 本文**第一部分**（方法）与**第三部分**（练习、原文、答案）  
 2. [幸福园地 ·《英语七大句子成分》](https://mp.weixin.qq.com/s/zXKB_sLJUteX4c9E_j48_A) → 本文**第二部分**（按成分展开的例证总表与系动词清单）  
 3. [青笺墨痕 ·《英语句子七大成分、五大基本句型》](https://mp.weixin.qq.com/s/fEhKHZJq3Id9t-3fdUEomA) → 本文**第四部分**（核心公式、七大成分精讲、五大句型、易混区分、标准示例）
 
-**60-languages 位置：** 本域收自然语言的字形、语法与学习方法。`63` 句子成分合订；非谓语与分词见 [65](./65-english-nonfinite-participle-treatise.md)；时态见 [66](./66-english-sixteen-tenses-treatise.md)；动词力量链与层级见 [67](./67-english-native-verb-force-hierarchy-treatise.md)；介词见 [61](./61-english-prepositions-relational-logic-treatise.md)；字母象形见 [60](./60-latin-alphabet-pictographic-fossils-treatise.md)；希腊元音化见 [62](./62-greek-alphabet-phoenician-reshaping-treatise.md)；形容词语源三层见 [64](./64-english-adjective-etymology-layers-treatise.md)。品牌译介仍属战略 [51](../50-strategy/51-brand-cultural-translation.md)；大语言模型编年（AI 侧）见 [17](../10-chronicle/17-large-language-model-chronicle.md)，勿与「学英语」混读。
+**60-languages 位置：** 本域收自然语言的字形、语法与学习方法。`63` 句子成分专论；非谓语与分词见 [65](./65-english-nonfinite-participle-treatise.md)；时态见 [66](./66-english-sixteen-tenses-treatise.md)；动词力量链与层级见 [67](./67-english-native-verb-force-hierarchy-treatise.md)；介词见 [61](./61-english-prepositions-relational-logic-treatise.md)；字母象形见 [60](./60-latin-alphabet-pictographic-fossils-treatise.md)；希腊元音化见 [62](./62-greek-alphabet-phoenician-reshaping-treatise.md)；形容词语源三层见 [64](./64-english-adjective-etymology-layers-treatise.md)。品牌译介仍属战略 [51](../50-strategy/51-brand-cultural-translation.md)；大语言模型编年（AI 侧）见 [17](../10-chronicle/17-large-language-model-chronicle.md)，勿与「学英语」混读。
 
 **读法：** 1. 第一部分学方法并做「马上练」→ 2. 第二部分按需查例证（不必通读）→ 3. 第三部分做练习、对答案 → 4. 第四部分用公式与五大句型把成分收成句型母体。非谓语专章见 [65](./65-english-nonfinite-participle-treatise.md)；及物与「一句多动词」见 [67](./67-english-native-verb-force-hierarchy-treatise.md)。
 
@@ -351,7 +351,7 @@ water 是谓语：做什么？浇水。
 
 ## 6. 主语
 
-**主语：** 句子描述的核心主体，是动作的发出者或被陈述的对象，回答「谁/什么」的问题。
+**主语：** 句子描述的核心主体，是**被陈述的对象**（常为施事，但不限于施事；被动句里承受者也可作主语），回答「谁 / 什么」的问题。
 
 **可充当的词类：** 名词、代词、数词、不定式、动名词，甚至完整的从句都能作主语。
 
@@ -415,11 +415,13 @@ water 是谓语：做什么？浇水。
 
 **还原：** The bus is coming.
 
-**例句：** Under the tall old tree sit a group of retired elders.
+**例句：** Under the tall old tree sits a group of retired elders.
 
 **译文：** 一群退休的老人坐在那棵高大的老树下。
 
-**还原：** A group of retired elders sit under the tall old tree.
+**还原：** A group of retired elders sits under the tall old tree.
+
+> **出版校对（主谓一致）：** 全倒装后，动词仍与**真正主语**一致。*a group of …* 在正式英式用法里多接单数动词（Cambridge subject–verb agreement）。原推若作 *sit*，归档按一致规则改为 *sits*。
 
 ### 6.9 主语后置 3：形式主语 it
 
@@ -511,7 +513,9 @@ water 是谓语：做什么？浇水。
 
 ### 8.5 完整的宾语从句作宾语
 
-**例句：** I think that you will pass the final exam smoothly.
+**例句：** I think that you will pass the final exam.
+
+> **出版校对：** 原推「pass … smoothly」搭配生硬；英式常用 *pass the exam* / *do well in the exam*，归档改为自然搭配。
 
 **译文：** 我认为你会顺利通过期末考试。
 
@@ -762,9 +766,11 @@ make / let / have 这三个使役动词接不定式宾补时，不定式符号 t
 
 **译文：** 英语老师要求我们按时完成作业。
 
-**宾补例句：** I saw them get on a taxi.
+**宾补例句：** I saw them get into a taxi.
 
 **译文：** 我看见他们坐上了一辆出租车。
+
+> **出版校对：** 英式上车：出租车用 *get into / get in*；公交车 / 火车用 *get on*（Oxford / Cambridge 交通搭配）。原推 *get on a taxi* 已改。
 
 **主补例句：** His novels are said to have been translated into five languages.（原文拼作 *novals*）
 
@@ -1067,7 +1073,7 @@ make / let / have 这三个使役动词接不定式宾补时，不定式符号 t
 
 ### 19.1 主语（Subject / S）
 
-定义：整句话描述的主体，动作发出者、被说明对象。
+定义：整句话描述的主体，**被陈述的对象**（常为施事，但不限于施事；被动句里承受者也可作主语）。
 
 构成：名词、代词、动名词、不定式、从句。
 

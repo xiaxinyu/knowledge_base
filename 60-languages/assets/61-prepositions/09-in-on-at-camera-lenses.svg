@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 200" role="img" aria-labelledby="t d">
+  <title id="t">in / on / at 三种观察镜头</title>
+  <desc id="d">容器内部 · 接触面 · 定位点</desc>
+  <rect width="720" height="200" fill="#f7f4ef"/>
+  <text x="360" y="26" text-anchor="middle" font-family="Georgia, serif" font-size="15" fill="#1a1a1a">三种镜头，不是三个中文「在」</text>
+  <g font-family="Helvetica Neue, Arial, sans-serif">
+    <rect x="30" y="48" width="200" height="130" rx="8" fill="#fff" stroke="#1e4d7b" stroke-width="2"/>
+    <text x="130" y="75" text-anchor="middle" font-weight="700" font-size="16" fill="#1e4d7b">IN</text>
+    <text x="130" y="100" text-anchor="middle" font-size="12" fill="#333">有边界的容器内部</text>
+    <text x="130" y="124" text-anchor="middle" font-family="Georgia, serif" font-size="12" fill="#555">in the room</text>
+    <text x="130" y="148" text-anchor="middle" font-size="11" fill="#777">强调：在里面</text>
+
+    <rect x="260" y="48" width="200" height="130" rx="8" fill="#fff" stroke="#8b4513" stroke-width="2"/>
+    <text x="360" y="75" text-anchor="middle" font-weight="700" font-size="16" fill="#8b4513">ON</text>
+    <text x="360" y="100" text-anchor="middle" font-size="12" fill="#333">接触面 / 依托</text>
+    <text x="360" y="124" text-anchor="middle" font-family="Georgia, serif" font-size="12" fill="#555">on the table</text>
+    <text x="360" y="148" text-anchor="middle" font-size="11" fill="#777">强调：贴着 / 靠着</text>
+
+    <rect x="490" y="48" width="200" height="130" rx="8" fill="#fff" stroke="#2c5f4a" stroke-width="2"/>
+    <text x="590" y="75" text-anchor="middle" font-weight="700" font-size="16" fill="#2c5f4a">AT</text>
+    <text x="590" y="100" text-anchor="middle" font-size="12" fill="#333">定位点 / 活动场景</text>
+    <text x="590" y="124" text-anchor="middle" font-family="Georgia, serif" font-size="12" fill="#555">at the station</text>
+    <text x="590" y="148" text-anchor="middle" font-size="11" fill="#777">强调：落在哪一点</text>
+  </g>
+</svg>

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 200" role="img" aria-labelledby="t d">
+  <title id="t">被定位物与参照物</title>
+  <desc id="d">The glass is on the table — glass 被定位，table 参照</desc>
+  <rect width="720" height="200" fill="#f7f4ef"/>
+  <text x="360" y="28" text-anchor="middle" font-family="Georgia, serif" font-size="15" fill="#1a1a1a">介词画的是关系线，不是贴中文标签</text>
+  <rect x="40" y="60" width="200" height="100" rx="8" fill="#fff" stroke="#2c5f4a" stroke-width="2"/>
+  <text x="140" y="95" text-anchor="middle" font-family="Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="700" fill="#2c5f4a">被定位的事物</text>
+  <text x="140" y="120" text-anchor="middle" font-family="Georgia, serif" font-size="16" fill="#111">the glass</text>
+  <text x="140" y="142" text-anchor="middle" font-family="Helvetica Neue, Arial, sans-serif" font-size="11" fill="#666">正在描述的东西</text>
+  <path d="M250 110 H320" stroke="#8b4513" stroke-width="2.5" marker-end="url(#a)"/>
+  <defs><marker id="a" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 Z" fill="#8b4513"/></marker></defs>
+  <text x="285" y="100" text-anchor="middle" font-family="Georgia, serif" font-size="14" fill="#8b4513">on</text>
+  <rect x="340" y="60" width="200" height="100" rx="8" fill="#fff" stroke="#8b4513" stroke-width="2"/>
+  <text x="440" y="95" text-anchor="middle" font-family="Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="700" fill="#8b4513">参照物</text>
+  <text x="440" y="120" text-anchor="middle" font-family="Georgia, serif" font-size="16" fill="#111">the table</text>
+  <text x="440" y="142" text-anchor="middle" font-family="Helvetica Neue, Arial, sans-serif" font-size="11" fill="#666">借它定位 / 定关系</text>
+  <text x="600" y="115" text-anchor="middle" font-family="Helvetica Neue, Arial, sans-serif" font-size="12" fill="#444">接触 · 支撑</text>
+</svg>
