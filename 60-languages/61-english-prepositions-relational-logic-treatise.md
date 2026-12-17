@@ -16,9 +16,14 @@
 
 **放置判断：** 明字堂篇讲「为什么英语靠介词转得动、译名怎样补了一课、长句如何一层层挂」——与本文「先看关系再选词」同一题目的上游；**宜并入** `61`，不宜另立号。
 
-**60-languages 位置：** 本域收自然语言的字形、语法与学习方法。`61` 英语介词的关系逻辑；字母象形见 [60](./60-latin-alphabet-pictographic-fossils-treatise.md)；希腊元音化见 [62](./62-greek-alphabet-phoenician-reshaping-treatise.md)；句子成分见 [63](./63-english-sentence-elements-treatise.md)；形容词语源三层见 [64](./64-english-adjective-etymology-layers-treatise.md)；非谓语见 [65](./65-english-nonfinite-participle-treatise.md)；动词力量链与层级见 [67](./67-english-native-verb-force-hierarchy-treatise.md)。大语言模型编年（AI 侧）见 [17](../10-chronicle/17-large-language-model-chronicle.md)，勿与本域「学英语」混读。
+**60-languages 位置：** 本域收自然语言的字形、语法与学习方法。`61` 英语介词的关系逻辑；*of* 关系网络专论见 [68](./68-english-of-relation-network-treatise.md)；字母象形见 [60](./60-latin-alphabet-pictographic-fossils-treatise.md)；希腊元音化见 [62](./62-greek-alphabet-phoenician-reshaping-treatise.md)；句子成分见 [63](./63-english-sentence-elements-treatise.md)；形容词语源三层见 [64](./64-english-adjective-etymology-layers-treatise.md)；非谓语见 [65](./65-english-nonfinite-participle-treatise.md)；动词力量链与层级见 [67](./67-english-native-verb-force-hierarchy-treatise.md)。大语言模型编年（AI 侧）见 [17](../10-chronicle/17-large-language-model-chronicle.md)，勿与本域「学英语」混读。
 
-**读法：** 第 1 节建立「卫星框架」直觉 → 第 2 节弄清「英语是介词的语言」本义与七层挂法 → 第 3 节扫分类地图 → 第 4–11 节按空间画面选词 → 第 12 节用方向猜动词短语 → 第 13–15 节思维、跟练与核对。合读 [63](./63-english-sentence-elements-treatise.md) 看成分，介词常作状语或表语。
+**读法（最快）：**  
+1. §1 一句话：动词给力，介词定航向  
+2. §4–5 先拿下 *in / on / at*（地点 + 时间同一套）  
+3. §6–11 按「空间画面」一组一组学，不要按中文「在 / 给」死记  
+4. §12 用 *up / down / out* 方向猜短语；拿不准回 §15 权威页  
+合读 [68](./68-english-of-relation-network-treatise.md) 专攻 *of*；[63](./63-english-sentence-elements-treatise.md) 看介词在句中作什么成分。
 
 ## 学习目标
 
@@ -35,7 +40,7 @@
 
 英语属卫星框架语言：路径常由介词 / 小品词承担，动词词根更常带方式。「英语是介词的语言」指的是关系大半由介词挂出——虚词带宾语、接管旧格关系、把环境与方式外包。先立这一本义与译名沿革，再建立分类地图（构成与功能）与可复用的空间关系图（点 / 面 / 内，横切 / 穿透 / 贴边等），延伸到时间与抽象用法；动词短语则把小词的方向意象延伸为增加、完成、暴露、脱离等抽象义。固定搭配仍以词典例句为准。
 
-**关键词：** 介词；前置词；小品词；动词短语；phrasal verbs；satellite-framed；介宾短语；嵌套；in/on/at；up/down/out/off；Cambridge；British Council；Oxford；明字堂
+**关键词：** 介词；前置词；小品词；动词短语；*phrasal verbs*；*satellite-framed*；介宾短语；嵌套；*in / on / at*；*up / down / out / off*；Cambridge；British Council；Oxford；明字堂
 
 ---
 
@@ -99,7 +104,8 @@
 
 ![三条理由](./assets/61-prepositions/01-why-preposition-language.svg)
 
-**第一**，英语里能带宾语的虚词，几乎只有介词一个。连词不带，冠词不带，介词带——「*in the room*」「*to him*」，后面直接接名词、代词。虚词而能带宾语，这在词类系统里是个特例。
+**第一**，中学语法书里，**带名词 / 代词宾语的虚词结构，最常见的就是介词**（「*in the room*」「*to him*」）。连词、冠词一般不带这类宾语；虚词而能直接接名词短语，在词类系统里仍是特例。  
+> **出版注：** 「几乎只有介词」是教学压缩说法。另有 *ago* 一类后置时间词、短语动词的小品词换位（*look the word up*），以及从句补足语——对错仍以 Cambridge / British Council 为准，见 [§1 术语速分](#1-英语到底在扣什么动词给力关系定航向)。
 
 **第二**，英语的名词早就丢了格，代词还留着一点，而留着的那点宾格，正好用在介词后头：*to me*、*with him*、*by them*。名词的格系统塌了，介词却还在管格——它是英语里最后一处还管名词形式的地方。
 
@@ -306,6 +312,11 @@
 ## 4. 地点：*in / on / at*——空间的「分辨率」
 
 权威依据：Cambridge *At, on and in (place)*；British Council *Prepositions of place*。[^cam-place][^bc-place]
+
+![地点 · at / on / in 三种分辨率](./assets/61-prepositions/05-in-on-at-place.svg)
+
+**图 1 · 地点分辨率：** *at* = 点，*on* = 面，*in* = 内；先判关系，再选词。  
+来源：整理（据 Cambridge / British Council 教学图示补绘）
 
 把三者想成三种分辨率，会比死记「都是在」清晰得多：
 

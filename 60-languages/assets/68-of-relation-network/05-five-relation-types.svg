@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="340" viewBox="0 0 960 340" role="img" aria-label="掌握 of：先问两个东西是什么关系">
+  <defs>
+    <linearGradient id="bg3" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f6f1e8"/>
+      <stop offset="100%" stop-color="#e8e0d2"/>
+    </linearGradient>
+  </defs>
+  <rect width="960" height="340" fill="url(#bg3)"/>
+  <text x="480" y="36" text-anchor="middle" font-family="Georgia, 'Songti SC', serif" font-size="20" fill="#1f2a24">不要问「of 是什么意思」· 要问「两个东西是什么关系」</text>
+
+  <g font-family="Helvetica, 'PingFang SC', sans-serif" font-size="13">
+    <rect x="30" y="70" width="170" height="100" rx="12" fill="#fff" stroke="#2f5d50" stroke-width="1.5"/>
+    <text x="115" y="105" text-anchor="middle" font-weight="700" fill="#2f5d50">整体—部分</text>
+    <text x="115" y="130" text-anchor="middle" fill="#33443c">the door of</text>
+    <text x="115" y="150" text-anchor="middle" fill="#5a6a62">the room</text>
+
+    <rect x="215" y="70" width="170" height="100" rx="12" fill="#fff" stroke="#7a5c2e" stroke-width="1.5"/>
+    <text x="300" y="105" text-anchor="middle" font-weight="700" fill="#7a5c2e">容器—内容</text>
+    <text x="300" y="130" text-anchor="middle" fill="#33443c">a cup of</text>
+    <text x="300" y="150" text-anchor="middle" fill="#5a6a62">coffee</text>
+
+    <rect x="400" y="70" width="170" height="100" rx="12" fill="#fff" stroke="#3a5f8b" stroke-width="1.5"/>
+    <text x="485" y="105" text-anchor="middle" font-weight="700" fill="#3a5f8b">抽象—对象</text>
+    <text x="485" y="130" text-anchor="middle" fill="#33443c">the importance</text>
+    <text x="485" y="150" text-anchor="middle" fill="#5a6a62">of family</text>
+
+    <rect x="585" y="70" width="170" height="100" rx="12" fill="#fff" stroke="#8b3a3a" stroke-width="1.5"/>
+    <text x="670" y="105" text-anchor="middle" font-weight="700" fill="#8b3a3a">人物—关系圈</text>
+    <text x="670" y="130" text-anchor="middle" fill="#33443c">a friend of</text>
+    <text x="670" y="150" text-anchor="middle" fill="#5a6a62">mine</text>
+
+    <rect x="770" y="70" width="160" height="100" rx="12" fill="#fff" stroke="#5a6a62" stroke-width="1.5"/>
+    <text x="850" y="105" text-anchor="middle" font-weight="700" fill="#5a6a62">事物—属性</text>
+    <text x="850" y="130" text-anchor="middle" fill="#33443c">the color of</text>
+    <text x="850" y="150" text-anchor="middle" fill="#5a6a62">the car</text>
+  </g>
+
+  <rect x="80" y="210" width="800" height="90" rx="14" fill="#2f5d50"/>
+  <text x="480" y="250" text-anchor="middle" font-family="Helvetica, 'PingFang SC', sans-serif" font-size="15" fill="#f7f3ea">先看前面的核心概念，再看后面补充什么关系</text>
+  <text x="480" y="278" text-anchor="middle" font-family="Helvetica, 'PingFang SC', sans-serif" font-size="13" fill="#d7ebe3">母语思维：用介词把事物、人物、事件、抽象概念织成关系网络</text>
+</svg>

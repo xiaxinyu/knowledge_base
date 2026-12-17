@@ -4,6 +4,9 @@
 
 ![封面](./assets/62-greek-alphabet/00-cover.jpg)
 
+**图 1 · 元音革命入口：** 腓尼基辅音表经希腊改任固定元音，形成元辅音兼备字母。  
+来源：原文封面
+
 先给一个直接答案：
 
 > **希腊字母不是腓尼基字母的简单翻版。** 它保留可用辅音，把希腊语里没有的喉音符号改成 α、ε、ι、ο、υ 等元音，并规整书写方向与字形，最终扩容为约 24 字母。文字由此更能承载长文本；至于「因此诞生哲学与科学」属于文明史推论，宜与字形史分开读。
@@ -13,6 +16,13 @@
 **60-languages 位置：** 本域收自然语言的字形、语法与学习方法。[60](./60-latin-alphabet-pictographic-fossils-treatise.md) 拉丁字母象形化石；[61](./61-english-prepositions-relational-logic-treatise.md) 英语介词；[63](./63-english-sentence-elements-treatise.md) 句子成分；[64](./64-english-adjective-etymology-layers-treatise.md) 形容词语源（希腊层经拉丁进入英语）；本文写**希腊如何改造腓尼基辅音表**——拉丁字母接力链上承腓尼基、下接伊特鲁里亚/拉丁的关键一棒。
 
 **读法：** 第 2–4 节腓尼基侧（造字、优势、局限、传播）→ 第 5 节希腊缺口（线形文字 B 与黑暗时代）→ 第 6–7 节语言差异与元音革命 → 第 8–9 节要点与边界。合读 [60](./60-latin-alphabet-pictographic-fossils-treatise.md) 看字母「长什么样」；本文看希腊「为何必须写出元音」。
+
+## 学习目标
+
+1. 能说出希腊元音化相对腓尼基辅音表的结构差异（喉音符号改任固定元音）  
+2. 能区分「书写条件跃迁」与「文明单因论」（哲学 / 科学为何出现）  
+3. 能概述线形文字 B 断代 → 黑暗时代 → 再引入腓尼基字母的时间线  
+4. 合读 [60](./60-latin-alphabet-pictographic-fossils-treatise.md) 时，能把本篇放进「腓尼基—希腊—拉丁」接力链  
 
 ## 摘要
 
@@ -304,7 +314,5 @@
 | Roger D. Woodard, *Greek Writing from Knossos to Homer* | 线形文字 B → 字母 |
 | Joseph Naveh, *Early History of the Alphabet* | 腓尼基侧背景 |
 | Peter T. Daniels & William Bright (eds.), *The World's Writing Systems* | 比较文字学 |
-
-**学习目标（补）：** 能说出希腊元音化相对腓尼基辅音表的结构差异；能区分「书写条件跃迁」与「文明单因论」；合读 [60](./60-latin-alphabet-pictographic-fossils-treatise.md) 看接力链。
 
 **配图目录：** `60-languages/assets/62-greek-alphabet/`（原文插图 + 元音革命教学示意）。

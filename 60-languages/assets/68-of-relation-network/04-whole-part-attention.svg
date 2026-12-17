@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="360" viewBox="0 0 920 360" role="img" aria-label="整体 → 局部：of 引导注意力">
+  <defs>
+    <linearGradient id="bg2" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f4f7f5"/>
+      <stop offset="100%" stop-color="#e2ebe6"/>
+    </linearGradient>
+  </defs>
+  <rect width="920" height="360" fill="url(#bg2)"/>
+  <text x="460" y="36" text-anchor="middle" font-family="Georgia, 'Songti SC', serif" font-size="20" fill="#1f2a24">第二层 · 从整体出发，注意力移到局部</text>
+
+  <rect x="310" y="60" width="300" height="56" rx="12" fill="#2f5d50"/>
+  <text x="460" y="95" text-anchor="middle" font-family="Georgia, serif" font-size="18" fill="#fff">the house / the mall</text>
+
+  <line x1="460" y1="116" x2="200" y2="170" stroke="#2f5d50" stroke-width="2"/>
+  <line x1="460" y1="116" x2="460" y2="170" stroke="#2f5d50" stroke-width="2"/>
+  <line x1="460" y1="116" x2="720" y2="170" stroke="#2f5d50" stroke-width="2"/>
+
+  <rect x="80" y="170" width="240" height="70" rx="10" fill="#fff" stroke="#7a5c2e" stroke-width="1.5"/>
+  <text x="200" y="200" text-anchor="middle" font-family="Georgia, serif" font-size="15" fill="#7a5c2e">the roof of the house</text>
+  <text x="200" y="222" text-anchor="middle" font-family="Helvetica, 'PingFang SC', sans-serif" font-size="12" fill="#5a6a62">屋顶 ← 房子</text>
+
+  <rect x="340" y="170" width="240" height="70" rx="10" fill="#fff" stroke="#3a5f8b" stroke-width="1.5"/>
+  <text x="460" y="200" text-anchor="middle" font-family="Georgia, serif" font-size="15" fill="#3a5f8b">the middle of the room</text>
+  <text x="460" y="222" text-anchor="middle" font-family="Helvetica, 'PingFang SC', sans-serif" font-size="12" fill="#5a6a62">中间 ← 房间</text>
+
+  <rect x="600" y="170" width="260" height="70" rx="10" fill="#fff" stroke="#8b3a3a" stroke-width="1.5"/>
+  <text x="730" y="200" text-anchor="middle" font-family="Georgia, serif" font-size="14" fill="#8b3a3a">the entrance of the mall</text>
+  <text x="730" y="222" text-anchor="middle" font-family="Helvetica, 'PingFang SC', sans-serif" font-size="12" fill="#5a6a62">入口 ← 商场整体</text>
+
+  <rect x="120" y="270" width="680" height="60" rx="12" fill="#fff" stroke="#2f5d50" stroke-width="1.5"/>
+  <text x="460" y="295" text-anchor="middle" font-family="Helvetica, 'PingFang SC', sans-serif" font-size="14" fill="#1f2a24">of 前 = 你正在看的部分；of 后 = 部分所依附的整体 / 参照</text>
+  <text x="460" y="315" text-anchor="middle" font-family="Helvetica, 'PingFang SC', sans-serif" font-size="12" fill="#5a6a62">没有 mall，entrance 的位置就不明确</text>
+</svg>

@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="300" viewBox="0 0 960 300" role="img" aria-label="读 of 三步法：圈出两端 → 问关系 → 再翻译">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f7f3ea"/>
+      <stop offset="100%" stop-color="#ebe4d6"/>
+    </linearGradient>
+  </defs>
+  <rect width="960" height="300" fill="url(#bg)"/>
+  <text x="480" y="36" text-anchor="middle" font-family="Georgia, 'Songti SC', serif" font-size="20" fill="#1f2a24">读 *of* 三步法（先练这个）</text>
+
+  <rect x="40" y="70" width="280" height="140" rx="14" fill="#fff" stroke="#2f5d50" stroke-width="2"/>
+  <text x="180" y="110" text-anchor="middle" font-family="Helvetica, 'PingFang SC', sans-serif" font-size="16" font-weight="700" fill="#2f5d50">① 圈出两端</text>
+  <text x="180" y="145" text-anchor="middle" font-family="Georgia, serif" font-size="18" fill="#1f2a24">A  of  B</text>
+  <text x="180" y="175" text-anchor="middle" font-family="Helvetica, 'PingFang SC', sans-serif" font-size="13" fill="#5a6a62">前面一个概念 · 后面一个概念</text>
+
+  <rect x="340" y="70" width="280" height="140" rx="14" fill="#fff" stroke="#7a5c2e" stroke-width="2"/>
+  <text x="480" y="110" text-anchor="middle" font-family="Helvetica, 'PingFang SC', sans-serif" font-size="16" font-weight="700" fill="#7a5c2e">② 问一种关系</text>
+  <text x="480" y="145" text-anchor="middle" font-family="Helvetica, 'PingFang SC', sans-serif" font-size="13" fill="#33443c">部分？内容？属性？</text>
+  <text x="480" y="175" text-anchor="middle" font-family="Helvetica, 'PingFang SC', sans-serif" font-size="13" fill="#5a6a62">对象？关系圈？计量？</text>
+
+  <rect x="640" y="70" width="280" height="140" rx="14" fill="#fff" stroke="#8b3a3a" stroke-width="2"/>
+  <text x="780" y="110" text-anchor="middle" font-family="Helvetica, 'PingFang SC', sans-serif" font-size="16" font-weight="700" fill="#8b3a3a">③ 再译整句</text>
+  <text x="780" y="145" text-anchor="middle" font-family="Helvetica, 'PingFang SC', sans-serif" font-size="13" fill="#33443c">最后才用中文</text>
+  <text x="780" y="175" text-anchor="middle" font-family="Helvetica, 'PingFang SC', sans-serif" font-size="13" fill="#5a6a62">不要一上来把 of 译成「的」</text>
+
+  <text x="480" y="260" text-anchor="middle" font-family="Helvetica, 'PingFang SC', sans-serif" font-size="14" fill="#1f2a24">例：the roof of the house → roof + house → 部分属于整体 → 「房子的屋顶」</text>
+</svg>

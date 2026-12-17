@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 220" role="img" aria-labelledby="t d">
+  <title id="t">of 四种关系 · 学习地图</title>
+  <desc id="d">从左到右：容器计量、整体部分、抽象对象、人际圈子</desc>
+  <rect width="720" height="220" fill="#f7f4ef"/>
+  <text x="360" y="28" text-anchor="middle" font-family="Georgia, serif" font-size="16" fill="#1a1a1a">看到 A of B → 先选关系型（再翻译）</text>
+  <g font-family="Helvetica Neue, Arial, sans-serif" font-size="12">
+    <rect x="24" y="52" width="150" height="140" rx="8" fill="#fff" stroke="#2c5f4a" stroke-width="2"/>
+    <text x="99" y="78" text-anchor="middle" font-weight="700" fill="#2c5f4a">① 容器 / 计量</text>
+    <text x="99" y="102" text-anchor="middle" fill="#333">a cup of coffee</text>
+    <text x="99" y="126" text-anchor="middle" fill="#555">杯 ↔ 咖啡</text>
+    <text x="99" y="150" text-anchor="middle" fill="#777">两样东西</text>
+    <text x="99" y="174" text-anchor="middle" fill="#777">装 / 量</text>
+
+    <rect x="198" y="52" width="150" height="140" rx="8" fill="#fff" stroke="#8b4513" stroke-width="2"/>
+    <text x="273" y="78" text-anchor="middle" font-weight="700" fill="#8b4513">② 整体 → 部分</text>
+    <text x="273" y="102" text-anchor="middle" fill="#333">the roof of the house</text>
+    <text x="273" y="126" text-anchor="middle" fill="#555">屋顶 ↔ 房子</text>
+    <text x="273" y="150" text-anchor="middle" fill="#777">同一物上</text>
+    <text x="273" y="174" text-anchor="middle" fill="#777">部位 / 位置</text>
+
+    <rect x="372" y="52" width="150" height="140" rx="8" fill="#fff" stroke="#1e4d7b" stroke-width="2"/>
+    <text x="447" y="78" text-anchor="middle" font-weight="700" fill="#1e4d7b">③ 抽象 → 对象</text>
+    <text x="447" y="102" text-anchor="middle" fill="#333">the fear of failure</text>
+    <text x="447" y="126" text-anchor="middle" fill="#555">恐惧 ↔ 失败</text>
+    <text x="447" y="150" text-anchor="middle" fill="#777">摸不着的词</text>
+    <text x="447" y="174" text-anchor="middle" fill="#777">落到具体</text>
+
+    <rect x="546" y="52" width="150" height="140" rx="8" fill="#fff" stroke="#6b2d5c" stroke-width="2"/>
+    <text x="621" y="78" text-anchor="middle" font-weight="700" fill="#6b2d5c">④ 人际圈子</text>
+    <text x="621" y="102" text-anchor="middle" fill="#333">a friend of mine</text>
+    <text x="621" y="126" text-anchor="middle" fill="#555">朋友 ↔ 我的</text>
+    <text x="621" y="150" text-anchor="middle" fill="#777">双重属格</text>
+    <text x="621" y="174" text-anchor="middle" fill="#777">圈子里的一个</text>
+  </g>
+</svg>

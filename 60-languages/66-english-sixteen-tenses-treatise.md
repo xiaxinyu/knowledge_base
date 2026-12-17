@@ -4,6 +4,9 @@
 
 ![十六种时态矩阵](./assets/66-sixteen-tenses/00-sixteen-tenses-matrix.jpg)
 
+**图 1 · 十六格矩阵：** 横轴四时间参照 × 纵轴四体态；选型口诀见文首，用法核对见 [§8](#8-来源与边界)（经历 / 状态动词 / *will* vs *be going to*）。  
+来源：整理（据原文公式补绘）
+
 **直接答案：**
 
 > **先定参照点（现在 / 过去 / 将来 / 过去将来），再定体态（一般 / 进行 / 完成 / 完成进行）。**  
@@ -19,7 +22,7 @@
 
 **60-languages 位置：** 本域收自然语言的字形、语法与学习方法。时态见本文；非谓语见 [65](./65-english-nonfinite-participle-treatise.md)；动词力量链与层级见 [67](./67-english-native-verb-force-hierarchy-treatise.md)；句子成分见 [63](./63-english-sentence-elements-treatise.md)。
 
-**读法：** 1. 先看矩阵与四种体态 → 2. 按四大时间块读满 16 例（同一 travel journal 场景）→ 3. 回看一句话总结。
+**读法（最快）：** 1. 看图 1 矩阵 → 2. 只记四种体态口诀（§6）→ 3. 按「现在 / 过去 / 将来 / 过去将来」各读 4 例（同一 *travel journal*）→ 4. 例外回 §8。不必一次背 16 个名字。
 
 ## 学习目标
 
@@ -30,7 +33,7 @@
 
 ## 摘要
 
-用一条公式收拢教材里的「十六种时态」：时间轴定参照点，体态定动作样貌。全文 16 例共用「读旅行游记」场景，降低换词干扰；末尾四条体态总结可作选型口诀。
+用一条公式收拢教材里的「十六种时态」：时间轴定参照点，体态定动作样貌。全文 16 例共用「读旅行游记」场景，降低换词干扰；末尾四条体态总结可作选型口诀。先会选型，再记格名。
 
 **关键词：** 时态；体；一般；进行；完成；完成进行；现在；过去；将来；过去将来
 
@@ -66,7 +69,7 @@
 
 ## 2. 现在（以此时此刻为参照）
 
-**一、现在（以此时此刻为参照）**
+**本节学什么：** 站在「现在」这一点，四种体态各长什么样。四例同一场景，只换体态。
 
 ### 2.1 一般现在时
 
@@ -86,6 +89,12 @@ I have read this travel journal.
 
 我已经读完这篇旅行游记了。（动作完成，对现在有影响）
 
+> **用法补强（Cambridge / British Council）：** 现在完成不只有「已经读完」。常见还有：  
+> 1. **结果 / 近况：** *I have read this travel journal.*（读过了，和现在有关）  
+> 2. **经历：** *Have you ever read a travel journal?*（不一定「刚读完」；问有没有过这经历）  
+> 3. **未完持续：** *I have lived here for three years.*（从过去持续到现在）  
+> 核对：[Cambridge · Present perfect](https://dictionary.cambridge.org/grammar/british-grammar/present-perfect-simple-i-have-worked) · [British Council](https://learnenglish.britishcouncil.org/grammar/b1-b2-grammar/present-perfect)；例外速记见 [§8](#8-来源与边界)。
+
 ### 2.4 现在完成进行时
 
 I have been reading a travel journal all afternoon.
@@ -96,7 +105,7 @@ I have been reading a travel journal all afternoon.
 
 ## 3. 过去（以过去某个时间点为参照）
 
-**二、过去（以过去某个时间点为参照）**
+**本节学什么：** 站在「过去某一点」；完成体是「过去的过去」，进行体是「那一刻正在」。
 
 ### 3.1 一般过去时
 
@@ -126,7 +135,7 @@ I had been reading a travel journal for an hour before I went to bed.
 
 ## 4. 将来（以现在为起点，看向未来）
 
-**三、将来（以现在为起点，看向未来）**
+**本节学什么：** 从现在望未来；*will* 四格是教材网格，口语还常见 *be going to* / 现在表将来（见 §8）。
 
 ### 4.1 一般将来时
 
@@ -156,7 +165,7 @@ I will have been reading the travel journal for three hours by noon tomorrow.
 
 ## 5. 过去将来（站在过去的视角看当时的「未来」）
 
-**四、过去将来（站在过去的视角，看当时的「未来」，多用于从句、转述承诺/想法）**
+**本节学什么：** 人已经站在过去，再谈「当时将会怎样」——多见于转述、条件、叙事从句；不是日常「明天会」的主战场。
 
 ### 5.1 过去将来一般时
 

@@ -6,6 +6,9 @@
 
 ![封面：字母的旅程](./assets/60-latin-alphabet/cover-wechat.jpg)
 
+**图 1 · 字母的旅程：** 图画 → 腓尼基辅音 → 希腊元音化 → 拉丁定型；钩子服务记忆，不是词源定谳。  
+来源：原文封面
+
 先给一个直接答案：
 
 > **今日的拉丁字母以表音为主，但祖型多半不是无意义的笔画。** 牛头、房屋、门、窗、手掌、水、鱼、眼睛、嘴、头、牙齿、记号……一批最熟悉的实物，曾被请进辅音字母表。用「一个汉字钩住一个字母」，钩的是**记忆画面**，不是声称字母等于汉字、或每个英文单词都能还原成那件实物。G、J、U、W 等后起字母，更是人为分化或补丁，不能硬套象形故事。
@@ -15,6 +18,13 @@
 **60-languages 位置：** 本域收自然语言的字形、语法与学习方法。`60` 字母象形字源；希腊如何重塑腓尼基字母见 [62](./62-greek-alphabet-phoenician-reshaping-treatise.md)；英语介词见 [61](./61-english-prepositions-relational-logic-treatise.md)；句子成分见 [63](./63-english-sentence-elements-treatise.md)；形容词语源三层见 [64](./64-english-adjective-etymology-layers-treatise.md)。品牌跨文化译介仍属战略，见 [51](../50-strategy/51-brand-cultural-translation.md)；符号的数学「表示」见 [48](../40-paradigm/48-ai-mathematical-foundations-treatise.md)。
 
 **读法：** 先读第 1 节分清「字形史 / 词根史 / 教学钩」三层 → 第 2 节看四棒接力 → 第 3 节按需查 A–Z 卡片（可先扫 3.0 钩子表）。合读 [62](./62-greek-alphabet-phoenician-reshaping-treatise.md) 看希腊元音化这一棒。
+
+## 学习目标
+
+1. 能区分「字形史 / 词根史 / 教学钩」三层，不把记忆画面当成词源定谳  
+2. 能说出腓尼基 → 希腊 → 伊特鲁里亚 / 拉丁的字母表接力大纲  
+3. 能用「一字一钩」速查表辅助记忆，并知道 G、J、U、W 等后起字母不宜硬套象形故事  
+4. 合读 [62](./62-greek-alphabet-phoenician-reshaping-treatise.md) 时，能说明希腊元音化相对腓尼基辅音表的结构差异  
 
 ## 摘要
 

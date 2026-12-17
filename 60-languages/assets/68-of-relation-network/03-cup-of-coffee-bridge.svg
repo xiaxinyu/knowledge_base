@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="280" viewBox="0 0 920 280" role="img" aria-label="of 像一座桥：cup — of — coffee">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f7f3ea"/>
+      <stop offset="100%" stop-color="#ebe4d6"/>
+    </linearGradient>
+  </defs>
+  <rect width="920" height="280" fill="url(#bg)"/>
+  <text x="460" y="40" text-anchor="middle" font-family="Georgia, 'Songti SC', serif" font-size="20" fill="#1f2a24">of = 一座桥 · 不是「……的」万能胶</text>
+  <text x="460" y="68" text-anchor="middle" font-family="Helvetica, 'PingFang SC', sans-serif" font-size="13" fill="#5a6a62">a cup of coffee · 容器 ↔ 内容</text>
+
+  <rect x="60" y="100" width="220" height="110" rx="14" fill="#fff" stroke="#2f5d50" stroke-width="2"/>
+  <text x="170" y="145" text-anchor="middle" font-family="Georgia, serif" font-size="22" fill="#2f5d50">cup</text>
+  <text x="170" y="175" text-anchor="middle" font-family="Helvetica, 'PingFang SC', sans-serif" font-size="14" fill="#33443c">容器 / 计量单位</text>
+
+  <line x1="300" y1="155" x2="380" y2="155" stroke="#7a5c2e" stroke-width="3"/>
+  <polygon points="380,148 395,155 380,162" fill="#7a5c2e"/>
+  <rect x="400" y="120" width="120" height="70" rx="12" fill="#7a5c2e"/>
+  <text x="460" y="162" text-anchor="middle" font-family="Georgia, serif" font-size="24" fill="#fff">of</text>
+  <line x1="540" y1="155" x2="620" y2="155" stroke="#7a5c2e" stroke-width="3"/>
+  <polygon points="620,148 635,155 620,162" fill="#7a5c2e"/>
+
+  <rect x="640" y="100" width="220" height="110" rx="14" fill="#fff" stroke="#8b3a3a" stroke-width="2"/>
+  <text x="750" y="145" text-anchor="middle" font-family="Georgia, serif" font-size="22" fill="#8b3a3a">coffee</text>
+  <text x="750" y="175" text-anchor="middle" font-family="Helvetica, 'PingFang SC', sans-serif" font-size="14" fill="#33443c">内容物</text>
+
+  <text x="460" y="250" text-anchor="middle" font-family="Helvetica, 'PingFang SC', sans-serif" font-size="13" fill="#5a6a62">同理：a bottle of water · a glass of milk · a piece of cake</text>
+</svg>

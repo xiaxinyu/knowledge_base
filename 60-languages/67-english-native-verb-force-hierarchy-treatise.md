@@ -5,10 +5,13 @@
 
 ![封面 · 两把钥匙](./assets/67-native-verb-thinking/00-cover-two-keys.svg)
 
+**图 1 · 两把钥匙：** 力量链（及物 / 不及物）+ 动词层级（主发动机 + 挂车）。  
+来源：整理
+
 **直接答案：**
 
 > **力量撞到对象 → 及物（要宾语）；力量停在主体内部 → 不及物。**  
-> **一句话先定主发动机（定式谓语），其余动作降级为挂车（and / because / after / to do / doing / done…），把关系说清楚。**
+> **一句话先定主发动机（定式谓语），其余动作降级为挂车（*and* / *because* / *after* / *to do* / *doing* / *done*…），把关系说清楚。**
 
 **来源（两篇合订，不删原文论述 / 例句 / 对照）：**
 
@@ -16,11 +19,20 @@
 2. [莎士比亚鸭 ·《英语母语思维：一句话为什么不能塞好几个谓语？》](https://mp.weixin.qq.com/s/Xn7J6luCyNfbd0QXgOrn2Q) → 本文**第二部分**（动词层级 · 主发动机 + 挂车）  
    - 文首说明：本文转载自小红书 @莎士比亚鸭，本账号之前帖子隐藏，12 月继续更新。
 
-**放置判断：** **不宜并入** [65](./65-english-nonfinite-participle-treatise.md)（非谓语选型专章）或 [63](./63-english-sentence-elements-treatise.md)（七大成分）。本题是「母语者如何看动词」的认知框架合订，单独立号 `67`；与 [65](./65-english-nonfinite-participle-treatise.md) 交叉阅读：先立「一句一主发动机」，再选型 to do / doing / done。
+**放置判断：** **不宜并入** [65](./65-english-nonfinite-participle-treatise.md)（非谓语选型专章）或 [63](./63-english-sentence-elements-treatise.md)（七大成分）。本题是「母语者如何看动词」的认知框架合订，单独立号 `67`；与 [65](./65-english-nonfinite-participle-treatise.md) 交叉阅读：先立「一句一主发动机」，再选型 *to do* / *doing* / *done*。
 
-**60-languages 位置：** 本域收自然语言的字形、语法与学习方法。动词力量链与层级见本文；非谓语见 [65](./65-english-nonfinite-participle-treatise.md)；句子成分见 [63](./63-english-sentence-elements-treatise.md)；介词关系见 [61](./61-english-prepositions-relational-logic-treatise.md)；时态见 [66](./66-english-sixteen-tenses-treatise.md)。
+**60-languages 位置：** 本域收自然语言的字形、语法与学习方法。动词力量链与层级见本文；*of* 关系网络见同系列 [68](./68-english-of-relation-network-treatise.md)；非谓语见 [65](./65-english-nonfinite-participle-treatise.md)；句子成分见 [63](./63-english-sentence-elements-treatise.md)；介词关系见 [61](./61-english-prepositions-relational-logic-treatise.md)；时态见 [66](./66-english-sixteen-tenses-treatise.md)。
 
-**读法：** 1. 第一部分用「力量有没有撞到目标」重看及物 / 不及物 → 2. 第二部分用「主发动机 + 挂车」重看一句多动词 → 3. 合读 [65](./65-english-nonfinite-participle-treatise.md) 把挂车落到 to do / doing / done。
+**读法（最快）：**  
+1. **第一部分**只问一件事：力量有没有撞到对象？（及物要宾语 / 不及物不硬加）  
+2. **第二部分**只问一件事：哪一个是主发动机？其余怎么挂？（*and* / *because* / *to do*…）  
+3. 合读 [65](./65-english-nonfinite-participle-treatise.md) 把挂车落到 *to do* / *doing* / *done*  
+不要一次背「及物表」——先会看画面。
+
+> **勘误提要（浏览全文前先看）：**  
+> 1. 原文背诵表「*explain* 要加 *to*」易误记成不及物 → 正文 §1 表已改为：*explain the problem* / *explain sth to sb*（Oxford）。  
+> 2. 原文「负面迁徙」→ 通称「**负迁移**」（negative transfer），正文已改并旁注。  
+> 3. 两节同标「五、」的第二节 → 现为第 14 节，原题保留。
 
 ## 学习目标
 
@@ -28,7 +40,7 @@
 2. 能说明同一事件为何既能 *The door opened* 又能 *I opened the door*（镜头选择）  
 3. 能解释为何 *arrive* 要 *at the station* 而不能 *arrive the station*  
 4. 能在长句里先找出主发动机（定式谓语），再给其余动词分工  
-5. 能用 and / because / after / to do / doing 等把中文「然后」链改写成英语层级句  
+5. 能用 *and* / *because* / *after* / *to do* / *doing* 等把中文「然后」链改写成英语层级句  
 
 ## 摘要
 
