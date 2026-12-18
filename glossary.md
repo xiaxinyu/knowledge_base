@@ -23,13 +23,18 @@
 | HITL | Human in the Loop | 人在环上 | 人在 AI/Agent 决策回路中保留审核权 |
 | IaC | Infrastructure as Code | 基础设施即代码 | 用声明式代码管理基础设施配置 |
 | IaaS | Infrastructure as a Service | 基础设施即服务 | 云计算服务模型之一 |
+| ISO/IEC 42001 | AI Management System | AI 管理体系 | 组织级 AI 治理与管理体系标准 |
 | LLM | Large Language Model | 大语言模型 | 基于大规模文本训练的生成式 AI 模型 |
 | MCP | Model Context Protocol | 模型上下文协议 | Agent 连接外部工具与数据的标准协议 |
+| NIST AI RMF | AI Risk Management Framework | AI 风险管理框架 | NIST 发布的 AI 风险识别、测量、管理与治理框架 |
+| OWASP | Open Worldwide Application Security Project | 开放全球应用安全项目 | 应用安全社区；含 LLM / Agentic 应用风险清单 |
 | MEA | Monitor, Evaluate and Assess | 监控·评估与考核 | COBIT 管理领域之一 |
 | MTTD | Mean Time to Detect | 平均检测时间 | 从故障发生到被检测到的平均时长 |
 | MTTR | Mean Time to Repair / Restore | 平均恢复时间 | 从故障发生到恢复的平均时长 |
 | PaaS | Platform as a Service | 平台即服务 | 云计算服务模型之一 |
 | RACI | Responsible, Accountable, Consulted, Informed | 负责·当责·咨询·知会 | 权责分配矩阵 |
+| OTel | OpenTelemetry | 开放遥测 | 可观测性信号（traces / metrics / logs）的厂商中立标准 |
+| OTel GenAI | OpenTelemetry GenAI semantic conventions | GenAI 语义约定 | LLM / Agent 调用的遥测属性约定（仓库可能独立迁徙，引用须写版本） |
 | RAG | Retrieval-Augmented Generation | 检索增强生成 | 先检索再生成的 AI 架构 |
 | RPO | Recovery Point Objective | 恢复点目标 | 灾难后可容忍的最大数据丢失量 |
 | RTO | Recovery Time Objective | 恢复时间目标 | 灾难后系统恢复的最长时间要求 |

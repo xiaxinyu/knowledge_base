@@ -43,18 +43,19 @@
 | 67 | [English Native Verb Thinking](./67-english-native-verb-force-hierarchy-treatise.md) | 力量链（及物）+ 动词层级（主发动机） |
 | 68 | [English Of as Relation Network](./68-english-of-relation-network-treatise.md) | *of* ≠「的」；看成关系网络 |
 
-`69` 起空号（**待写专论 · 建议顺序**，与 Cambridge / BC 课程骨架对齐）：
+**待写专论 · 阅读序（专题 A–H）**，与 Cambridge / BC 课程骨架对齐。  
+**文件号禁令：** 不得占用 `70–79`（协议域）或 `80–99`；新稿文件号不越出 `60–69`。`69` 可收束为路线图文，或留给「冠词 / 限定词」首篇；其余专题落盘时再取 `60–69` 内空号，**阅读序字母保持稳定**。
 
-| 号 | 专论 | 为何补 | 先挂哪里 |
-|----|------|--------|----------|
-| 69 | 冠词 / 限定词（*a / an / the* / zero） | 例句处处用到，尚无系统章 | [63](./63-english-sentence-elements-treatise.md) Armstrong 段 |
-| 70 | 主谓一致 | 倒装、集合名词、*there is/are*；[63](./63-english-sentence-elements-treatise.md) 仅散点 | [63](./63-english-sentence-elements-treatise.md) 要点 2 |
-| 71 | 定语从句 / 关系从句 | *who / which / that*、限定与非限定 | [63](./63-english-sentence-elements-treatise.md) |
-| 72 | 可数 / 不可数与量词 | 影响 *much/many*、[68](./68-english-of-relation-network-treatise.md) *a cup of* | [68](./68-english-of-relation-network-treatise.md) |
-| 73 | 情态动词 | 能力 / 许可 / 推测；[63](./63-english-sentence-elements-treatise.md) 仅一行 | [63](./63-english-sentence-elements-treatise.md) |
-| 74 | 条件句（0–3 / 混合） | [66](./66-english-sixteen-tenses-treatise.md) 过去将来仅触及 | [66](./66-english-sixteen-tenses-treatise.md) |
-| 75 | 转述引语 | 时态后退、*say / tell / ask* | [66](./66-english-sixteen-tenses-treatise.md) / [67](./67-english-native-verb-force-hierarchy-treatise.md) |
-| 76 | 标点与口语节奏（选读） | 防逗号粘连；服务多动词句 | [67](./67-english-native-verb-force-hierarchy-treatise.md) |
+| 阅读序 | 专论 | 为何补 | 先挂哪里 |
+|--------|------|--------|----------|
+| A | 冠词 / 限定词（*a / an / the* / zero） | 例句处处用到，尚无系统章 | [63](./63-english-sentence-elements-treatise.md) Armstrong 段 |
+| B | 主谓一致 | 倒装、集合名词、*there is/are*；[63](./63-english-sentence-elements-treatise.md) 仅散点 | [63](./63-english-sentence-elements-treatise.md) 要点 2 |
+| C | 定语从句 / 关系从句 | *who / which / that*、限定与非限定 | [63](./63-english-sentence-elements-treatise.md) |
+| D | 可数 / 不可数与量词 | 影响 *much/many*、[68](./68-english-of-relation-network-treatise.md) *a cup of* | [68](./68-english-of-relation-network-treatise.md) |
+| E | 情态动词 | 能力 / 许可 / 推测；[63](./63-english-sentence-elements-treatise.md) 仅一行 | [63](./63-english-sentence-elements-treatise.md) |
+| F | 条件句（0–3 / 混合） | [66](./66-english-sixteen-tenses-treatise.md) 过去将来仅触及 | [66](./66-english-sixteen-tenses-treatise.md) |
+| G | 转述引语 | 时态后退、*say / tell / ask* | [66](./66-english-sixteen-tenses-treatise.md) / [67](./67-english-native-verb-force-hierarchy-treatise.md) |
+| H | 标点与口语节奏（选读） | 防逗号粘连；服务多动词句 | [67](./67-english-native-verb-force-hierarchy-treatise.md) |
 
 已有骨架（60–68）优先保证**例句与权威口径正确**；上表是下一阶段完整度，不在本轮强行灌长文。
 

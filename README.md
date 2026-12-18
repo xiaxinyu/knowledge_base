@@ -21,23 +21,26 @@
 
 本页只立**立意、三境与态度**。**文稿索引、河床判断不在本页**——见各域 README。
 
-| 用途 | 入口 |
+| 快捷 | 入口 |
 |------|------|
+| **知识地图** | 下表区号 · 各域 README「文稿 / 河床」 |
+| **学习路线** | 取势 → 明道 → 优术；日常：域 README → 文首「直接答案 / 摘要」→ 再深入 |
+| **常见问题** | 压缩 MTTR → [42](./40-paradigm/42-agentic-sre-operations-playbook.md)；只读调查评测 → [92](./90-research/92-readonly-sre-investigation-playbook.md)；堆 Agent？→ [45](./40-paradigm/45-agent-teams-collaboration-treatise.md)；换模型如何比好坏？→ [91](./90-research/91-kb-qa-eval-playbook.md)；Agent 权限？→ [80](./80-security/80-llm-agent-security-framework.md) |
+| **最近更新** | [80](./80-security/README.md)/[90](./90-research/README.md)；KB QA [baseline](./90-research/evals/kb-qa/baseline.md)；只读 SRE [baseline](./90-research/evals/sre-readonly/baseline.md)；[conventions](./conventions.md) |
 | 缩写 | [glossary.md](./glossary.md) |
 | 命名与体裁 | [conventions.md](./conventions.md) |
 | 协议专区 | [70-protocols/README.md](./70-protocols/README.md) |
 
-**日常读法：** 开域 README → 开文「直接答案 / 摘要」→ 再深入。
-
-文稿按 **取势 → 明道 → 优术** 排布；物理目录用 Johnny Decimal（十位为域，个位为序）。
+文稿按 **取势 → 明道 → 优术** 排布；物理目录用 Johnny Decimal（十位为域，个位为序）。**已有文件名冻结**；阅读序由各域 README 管理。
 
 | 境界 | 区号 | 入口 |
 |------|------|------|
 | 取势 | 10 | [10-chronicle](./10-chronicle/README.md) |
-| 明道 | 20 · 30 · 70 | [20-architecture](./20-architecture/README.md) · [30-governance](./30-governance/README.md) · [70-protocols](./70-protocols/README.md) |
+| 明道 | 20 · 30 · 70 · 80 | [20-architecture](./20-architecture/README.md) · [30-governance](./30-governance/README.md) · [70-protocols](./70-protocols/README.md) · [80-security](./80-security/README.md) |
 | 优术 | 40 · 50 · 60 | [40-paradigm](./40-paradigm/README.md) · [50-strategy](./50-strategy/README.md) · [60-languages](./60-languages/README.md) |
+| 方法 | 90 | [90-research](./90-research/README.md) |
 
-预留：`80–89` 安全与风险；`90–99` 方法与元知识。有需要再开，不建空壳。**新协议稿从 `70` 起号**；`16` / `27` / `28` / `28b` 等编号暂不改，检索仍可用原号。
+**新协议稿从 `70` 起号**；`16` / `27` / `28` / `28b` 等编号暂不改，检索仍可用原号。`60-languages` 文件号不越出 `60–69`（勿占 `70+`）。
 
 ---
 
