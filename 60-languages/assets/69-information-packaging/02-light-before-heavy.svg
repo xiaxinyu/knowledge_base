@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="320" viewBox="0 0 920 320" role="img" aria-label="先轻后重：小盒子与大箱子">
+  <defs>
+    <linearGradient id="bg69b" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f4f7f5"/>
+      <stop offset="100%" stop-color="#dde8e2"/>
+    </linearGradient>
+  </defs>
+  <rect width="920" height="320" fill="url(#bg69b)"/>
+  <text x="460" y="36" text-anchor="middle" font-family="Georgia, 'Songti SC', serif" font-size="22" fill="#1f2a24">先轻后重 · 信息进入大脑的顺序</text>
+
+  <rect x="60" y="80" width="360" height="180" rx="12" fill="#fff" stroke="#2f5d50" stroke-width="2"/>
+  <text x="240" y="115" text-anchor="middle" font-family="Helvetica, 'PingFang SC', sans-serif" font-size="15" font-weight="700" fill="#2f5d50">第一种 · 小盒子</text>
+  <text x="240" y="155" text-anchor="middle" font-family="Georgia, serif" font-size="15" fill="#1f2a24">It is difficult…</text>
+  <text x="240" y="190" text-anchor="middle" font-family="Helvetica, 'PingFang SC', sans-serif" font-size="13" fill="#33443c">先建预测框架</text>
+  <text x="240" y="225" text-anchor="middle" font-family="Georgia, serif" font-size="14" fill="#1f2a24">→ to learn English</text>
+
+  <rect x="500" y="80" width="360" height="180" rx="12" fill="#fff" stroke="#8b3a3a" stroke-width="2"/>
+  <text x="680" y="115" text-anchor="middle" font-family="Helvetica, 'PingFang SC', sans-serif" font-size="15" font-weight="700" fill="#8b3a3a">第二种 · 大箱子</text>
+  <text x="680" y="155" text-anchor="middle" font-family="Georgia, serif" font-size="14" fill="#1f2a24">To learn English…</text>
+  <text x="680" y="190" text-anchor="middle" font-family="Helvetica, 'PingFang SC', sans-serif" font-size="13" fill="#33443c">先扛重量</text>
+  <text x="680" y="225" text-anchor="middle" font-family="Georgia, serif" font-size="14" fill="#1f2a24">→ is difficult</text>
+
+  <text x="460" y="295" text-anchor="middle" font-family="Helvetica, 'PingFang SC', sans-serif" font-size="13" fill="#5a6a62">意思可相同 · 节奏不同 · 英语偏爱先骨架再填重</text>
+</svg>

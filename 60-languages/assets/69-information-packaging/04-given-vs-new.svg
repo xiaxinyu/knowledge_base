@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="300" viewBox="0 0 920 300" role="img" aria-label="旧信息与新信息：There be 引入后再用 the">
+  <defs>
+    <linearGradient id="bg69d" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f7f1ea"/>
+      <stop offset="100%" stop-color="#eadfce"/>
+    </linearGradient>
+  </defs>
+  <rect width="920" height="300" fill="url(#bg69d)"/>
+  <text x="460" y="36" text-anchor="middle" font-family="Georgia, 'Songti SC', serif" font-size="22" fill="#1f2a24">旧信息 vs. 新信息</text>
+
+  <rect x="50" y="70" width="390" height="170" rx="12" fill="#fff" stroke="#2f5d50" stroke-width="2"/>
+  <text x="245" y="105" text-anchor="middle" font-family="Helvetica, 'PingFang SC', sans-serif" font-size="15" font-weight="700" fill="#2f5d50">第一步 · 引入新人</text>
+  <text x="245" y="145" text-anchor="middle" font-family="Georgia, serif" font-size="15" fill="#1f2a24">There is a man waiting outside.</text>
+  <text x="245" y="185" text-anchor="middle" font-family="Helvetica, 'PingFang SC', sans-serif" font-size="13" fill="#5a6a62">把新人物带进房间</text>
+  <text x="245" y="215" text-anchor="middle" font-family="Helvetica, 'PingFang SC', sans-serif" font-size="12" fill="#7a5c2e">不能假定对方已经知道他</text>
+
+  <rect x="480" y="70" width="390" height="170" rx="12" fill="#fff" stroke="#5a4a8b" stroke-width="2"/>
+  <text x="675" y="105" text-anchor="middle" font-family="Helvetica, 'PingFang SC', sans-serif" font-size="15" font-weight="700" fill="#5a4a8b">第二步 · 已成话题</text>
+  <text x="675" y="145" text-anchor="middle" font-family="Georgia, serif" font-size="15" fill="#1f2a24">The man is waiting outside.</text>
+  <text x="675" y="185" text-anchor="middle" font-family="Helvetica, 'PingFang SC', sans-serif" font-size="13" fill="#5a6a62">已经认识，直接谈他</text>
+  <text x="675" y="215" text-anchor="middle" font-family="Helvetica, 'PingFang SC', sans-serif" font-size="12" fill="#7a5c2e">旧信息可站句首</text>
+
+  <text x="460" y="275" text-anchor="middle" font-family="Helvetica, 'PingFang SC', sans-serif" font-size="12" fill="#5a6a62">A problem is with… 像谈已知问题 · There is a problem… 才是介绍新问题</text>
+</svg>

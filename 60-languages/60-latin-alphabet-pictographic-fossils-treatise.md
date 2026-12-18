@@ -13,11 +13,7 @@
 
 > **今日的拉丁字母以表音为主，但祖型多半不是无意义的笔画。** 牛头、房屋、门、窗、手掌、水、鱼、眼睛、嘴、头、牙齿、记号……一批最熟悉的实物，曾被请进辅音字母表。用「一个汉字钩住一个字母」，钩的是**记忆画面**，不是声称字母等于汉字、或每个英文单词都能还原成那件实物。G、J、U、W 等后起字母，更是人为分化或补丁，不能硬套象形故事。
 
-**来源：** [走一步看三步 ·《字母的来源，是象形的化石》](https://mp.weixin.qq.com/s/slfSHqlDqYI5gHKJrlAHCQ)（微信公众号，2026-12-02）。本文为整理、核验与配图归档：保留原文主线与例词，校正过强字源联想，并区分「字形史」「词根史」「教学钩子」三层。个别字母（如 Q 的猴子 / 针眼、C 的骆驼 / 投掷棒）本有多说，文中从主流通说。
-
-**60-languages 位置：** 本域收自然语言的字形、语法与学习方法。`60` 字母象形字源；希腊如何重塑腓尼基字母见 [62](./62-greek-alphabet-phoenician-reshaping-treatise.md)；英语介词见 [61](./61-english-prepositions-relational-logic-treatise.md)；句子成分见 [63](./63-english-sentence-elements-treatise.md)；形容词语源三层见 [64](./64-english-adjective-etymology-layers-treatise.md)。品牌跨文化译介仍属战略，见 [51](../50-strategy/51-brand-cultural-translation.md)；符号的数学「表示」见 [48](../40-paradigm/48-ai-mathematical-foundations-treatise.md)。
-
-**读法：** 先读第 1 节分清「字形史 / 词根史 / 教学钩」三层 → 第 2 节看四棒接力 → 第 3 节按需查 A–Z 卡片（可先扫 3.0 钩子表）。合读 [62](./62-greek-alphabet-phoenician-reshaping-treatise.md) 看希腊元音化这一棒。
+合读 [62](./62-greek-alphabet-phoenician-reshaping-treatise.md) 看希腊元音化这一棒。出处见文末「来源与边界」。
 
 ## 学习目标
 

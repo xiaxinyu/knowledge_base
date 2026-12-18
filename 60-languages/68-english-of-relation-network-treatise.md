@@ -6,14 +6,12 @@
 ![教学示意 · 读 *of* 三步法](./assets/68-of-relation-network/06-three-step-read.svg)
 
 **图 1 · 三步法：** 圈 A → 圈 B → 判关系再译；*of* 是桥，不是「的」。  
-来源：整理
-
 > **直接答案：**  
 > **看到 *A of B* → 先圈出 A、B → 问「什么关系？」→ 最后才翻译。**  
 > *of* ≠「的」；*of* = 连接两个名词概念的桥。  
 > 公式：`[焦点 A] + of + [参照 B]`
 
-## 四例入门（先建立画面）
+**入门四例：**
 
 | 英文 | A ↔ B | 关系型（记这个） | 自然中文 |
 |------|-------|------------------|----------|
@@ -22,18 +20,7 @@
 | *the importance of family* | *importance* ↔ *family* | 抽象—对象 | 家庭的重要性 |
 | *a friend of mine* | *friend* ↔ *mine* | 人际圈子 | 我的一个朋友 |
 
-**来源：** [莎士比亚鸭 ·《不要再把 Of 翻译成一个“的”……》](https://mp.weixin.qq.com/s/z1NbIBrYskr9hCaiEYJofw)（全文保留）  
-**60-languages 位置：** `68` · *of* 关系网络专论；介词总论见 [61](./61-english-prepositions-relational-logic-treatise.md)；动词母语思维见 [67](./67-english-native-verb-force-hierarchy-treatise.md)；句子成分见 [63](./63-english-sentence-elements-treatise.md)  
-**核对：** [Oxford · *of*](https://www.oxfordlearnersdictionaries.com/definition/english/of) · [Cambridge · possession](https://dictionary.cambridge.org/grammar/british-grammar/nouns-possession-s-and-of)
-
-**读法（按这个顺序学，最快）：**
-
-1. **§0** 三步法 —— 每次只做三件事  
-2. **§2–5** 四种关系型 —— 每节只学一种；标题已写出「学什么 + 例词」  
-3. **§6–7** 决策卡与速查 —— 考试 / 写作时回查  
-4. **§8** 跟练 —— 先写 A·B·关系型，再对答案  
-
-本文是**一篇** *of* 专论。每节先 **讲解**（据原论述），再 **核对**（公式 / 权威）；公众号原题「第 N 层思维」只在 [§9 附录](#9-来源与边界)，不进正文标题。
+合读 [61](./61-english-prepositions-relational-logic-treatise.md)。出处见文末。
 
 ## 学习目标
 
@@ -53,18 +40,16 @@
 
 ## 目录
 
-| # | 节（学什么） |
-|---|--------------|
-| 0 | [怎么读：三步法](#0-怎么读三步法) |
-| 1 | [为什么 *of* ≠「的」](#1-为什么-of--的) |
-| 2 | [容器 / 计量：*a cup of coffee*](#2-容器--计量a-cup-of-coffee) |
-| 3 | [整体 → 部分：*the roof of the house*](#3-整体--部分the-roof-of-the-house) |
-| 4 | [抽象 → 对象：*the fear of failure*](#4-抽象--对象the-fear-of-failure) |
-| 5 | [人际圈子：*a friend of mine*](#5-人际圈子a-friend-of-mine) |
-| 6 | [收束：问关系，不问「的」](#6-收束问关系不问的) |
-| 7 | [速查 · *'s* vs *of* · 权威](#7-速查--s-vs-of--权威) |
-| 8 | [跟练 8 题](#8-跟练-8-题) |
-| 9 | [来源与边界](#9-来源与边界) |
+0. [怎么读：三步法](#0-怎么读三步法)
+1. [为什么 *of* ≠「的」](#1-为什么-of--的)
+2. [容器 / 计量：*a cup of coffee*](#2-容器--计量a-cup-of-coffee)
+3. [整体 → 部分：*the roof of the house*](#3-整体--部分the-roof-of-the-house)
+4. [抽象 → 对象：*the fear of failure*](#4-抽象--对象the-fear-of-failure)
+5. [人际圈子：*a friend of mine*](#5-人际圈子a-friend-of-mine)
+6. [收束：问关系，不问「的」](#6-收束问关系不问的)
+7. [速查 · *'s* vs *of* · 权威](#7-速查--s-vs-of--权威)
+8. [跟练 8 题](#8-跟练-8-题)
+9. [来源与边界](#9-来源与边界)
 
 ---
 
@@ -87,8 +72,6 @@
 ![四种关系 · 学习地图](./assets/68-of-relation-network/07-four-layers-map.svg)
 
 **图 2 · 四种关系型：** ①容器/计量 ②整体→部分 ③抽象→对象 ④人际圈子。后面 §2–5 各讲一块，不要一次背完。  
-来源：整理
-
 ---
 
 ## 1. 为什么 *of* ≠「的」
@@ -158,8 +141,6 @@
 ![容器—内容桥](./assets/68-of-relation-network/03-cup-of-coffee-bridge.svg)
 
 **图 3 · 容器—内容：** *cup* —*of*— *coffee*；桥两端是两样东西。  
-来源：整理
-
 再看：
 
 - *a bottle of water* — 一瓶水  
@@ -244,8 +225,6 @@
 ![整体 → 局部](./assets/68-of-relation-network/04-whole-part-attention.svg)
 
 **图 4 · 注意力移动：** 整栋房子 → 屋顶 → 窗 → 把手；左边写焦点，右边写大场景。  
-来源：整理
-
 *of* 前面经常是你正在关注的部分，*of* 后面则告诉你，这个部分属于哪个整体，或者依附于哪个参照对象。
 
 #### 核对
@@ -425,8 +404,6 @@
 ![五种关系型](./assets/68-of-relation-network/05-five-relation-types.svg)
 
 **图 5 · 关系型一览：** 写作 / 考试前扫一眼；细则回 §2–5。  
-来源：整理
-
 真正的英语母语思维，不是记住一个介词对应多少个中文意思，而是学会用介词把世界上的事物、人物、事件和抽象概念组织成一张关系网络。
 
 #### 核对 · 决策卡

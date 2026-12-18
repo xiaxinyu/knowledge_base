@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="360" viewBox="0 0 920 360" role="img" aria-label="主动与被动是两个镜头入口">
+  <defs>
+    <linearGradient id="bg69e" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f6f1e8"/>
+      <stop offset="100%" stop-color="#e8e0d2"/>
+    </linearGradient>
+  </defs>
+  <rect width="920" height="360" fill="url(#bg69e)"/>
+  <text x="460" y="36" text-anchor="middle" font-family="Georgia, 'Songti SC', serif" font-size="22" fill="#1f2a24">被动语态 · 镜头先拍谁？</text>
+  <text x="460" y="62" text-anchor="middle" font-family="Helvetica, 'PingFang SC', sans-serif" font-size="13" fill="#5a6a62">事情没变 · 改变的是注意力入口</text>
+
+  <rect x="40" y="90" width="400" height="220" rx="14" fill="#fff" stroke="#8b3a3a" stroke-width="2"/>
+  <text x="240" y="125" text-anchor="middle" font-family="Helvetica, 'PingFang SC', sans-serif" font-size="15" font-weight="700" fill="#8b3a3a">主动 · 先对准「谁」</text>
+  <text x="240" y="165" text-anchor="middle" font-family="Georgia, serif" font-size="16" fill="#1f2a24">Tom broke the window.</text>
+  <text x="240" y="205" text-anchor="middle" font-family="Helvetica, 'PingFang SC', sans-serif" font-size="14" fill="#33443c">镜头：Tom → window</text>
+  <text x="240" y="245" text-anchor="middle" font-family="Helvetica, 'PingFang SC', sans-serif" font-size="13" fill="#5a6a62">Someone broke the window.</text>
+  <text x="240" y="280" text-anchor="middle" font-family="Helvetica, 'PingFang SC', sans-serif" font-size="12" fill="#7a5c2e">入口在施事</text>
+
+  <rect x="480" y="90" width="400" height="220" rx="14" fill="#fff" stroke="#2f5d50" stroke-width="2"/>
+  <text x="680" y="125" text-anchor="middle" font-family="Helvetica, 'PingFang SC', sans-serif" font-size="15" font-weight="700" fill="#2f5d50">被动 · 先对准「那东西」</text>
+  <text x="680" y="165" text-anchor="middle" font-family="Georgia, serif" font-size="16" fill="#1f2a24">The window was broken by Tom.</text>
+  <text x="680" y="205" text-anchor="middle" font-family="Helvetica, 'PingFang SC', sans-serif" font-size="14" fill="#33443c">镜头：window → Tom</text>
+  <text x="680" y="245" text-anchor="middle" font-family="Georgia, serif" font-size="14" fill="#1f2a24">The window was broken.</text>
+  <text x="680" y="280" text-anchor="middle" font-family="Helvetica, 'PingFang SC', sans-serif" font-size="12" fill="#7a5c2e">入口在受影响者 / 已知话题</text>
+
+  <text x="460" y="340" text-anchor="middle" font-family="Helvetica, 'PingFang SC', sans-serif" font-size="13" fill="#5a6a62">画面里可有窗户、人、石头 · 摄影师必须决定先拍谁</text>
+</svg>

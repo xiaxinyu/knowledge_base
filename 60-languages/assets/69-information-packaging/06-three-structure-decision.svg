@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="420" viewBox="0 0 960 420" role="img" aria-label="三结构选型：先问听者需要什么">
+  <defs>
+    <linearGradient id="bg69f" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f7f3ea"/>
+      <stop offset="100%" stop-color="#e2ebe6"/>
+    </linearGradient>
+  </defs>
+  <rect width="960" height="420" fill="url(#bg69f)"/>
+  <text x="480" y="40" text-anchor="middle" font-family="Georgia, 'Songti SC', serif" font-size="22" fill="#1f2a24">说话前先问：听者现在最需要什么？</text>
+
+  <rect x="40" y="70" width="280" height="300" rx="14" fill="#fff" stroke="#2f5d50" stroke-width="2"/>
+  <text x="180" y="110" text-anchor="middle" font-family="Georgia, serif" font-size="26" fill="#2f5d50">It</text>
+  <text x="180" y="150" text-anchor="middle" font-family="Helvetica, 'PingFang SC', sans-serif" font-size="14" font-weight="700" fill="#1f2a24">主语太长 / 太重？</text>
+  <text x="180" y="190" text-anchor="middle" font-family="Helvetica, 'PingFang SC', sans-serif" font-size="13" fill="#5a6a62">先放轻主语 It</text>
+  <text x="180" y="220" text-anchor="middle" font-family="Helvetica, 'PingFang SC', sans-serif" font-size="13" fill="#5a6a62">再接 to… / that…</text>
+  <text x="180" y="270" text-anchor="middle" font-family="Georgia, serif" font-size="13" fill="#2f5d50">It is hard to…</text>
+  <text x="180" y="300" text-anchor="middle" font-family="Helvetica, 'PingFang SC', sans-serif" font-size="12" fill="#7a5c2e">先轻后重</text>
+  <text x="180" y="340" text-anchor="middle" font-family="Helvetica, 'PingFang SC', sans-serif" font-size="12" fill="#7a5c2e">形式主语</text>
+
+  <rect x="340" y="70" width="280" height="300" rx="14" fill="#fff" stroke="#5a4a8b" stroke-width="2"/>
+  <text x="480" y="110" text-anchor="middle" font-family="Georgia, serif" font-size="22" fill="#5a4a8b">There be</text>
+  <text x="480" y="150" text-anchor="middle" font-family="Helvetica, 'PingFang SC', sans-serif" font-size="14" font-weight="700" fill="#1f2a24">要介绍新东西？</text>
+  <text x="480" y="190" text-anchor="middle" font-family="Helvetica, 'PingFang SC', sans-serif" font-size="13" fill="#5a6a62">先打开聚光灯</text>
+  <text x="480" y="220" text-anchor="middle" font-family="Helvetica, 'PingFang SC', sans-serif" font-size="13" fill="#5a6a62">再补细节</text>
+  <text x="480" y="270" text-anchor="middle" font-family="Georgia, serif" font-size="13" fill="#5a4a8b">There is a…</text>
+  <text x="480" y="300" text-anchor="middle" font-family="Helvetica, 'PingFang SC', sans-serif" font-size="12" fill="#7a5c2e">引入新存在</text>
+  <text x="480" y="340" text-anchor="middle" font-family="Helvetica, 'PingFang SC', sans-serif" font-size="12" fill="#7a5c2e">existential there</text>
+
+  <rect x="640" y="70" width="280" height="300" rx="14" fill="#fff" stroke="#8b3a3a" stroke-width="2"/>
+  <text x="780" y="110" text-anchor="middle" font-family="Georgia, 'Songti SC', serif" font-size="22" fill="#8b3a3a">被动</text>
+  <text x="780" y="150" text-anchor="middle" font-family="Helvetica, 'PingFang SC', sans-serif" font-size="14" font-weight="700" fill="#1f2a24">镜头先拍谁？</text>
+  <text x="780" y="190" text-anchor="middle" font-family="Helvetica, 'PingFang SC', sans-serif" font-size="13" fill="#5a6a62">已知 / 受影响者</text>
+  <text x="780" y="220" text-anchor="middle" font-family="Helvetica, 'PingFang SC', sans-serif" font-size="13" fill="#5a6a62">可站句首</text>
+  <text x="780" y="270" text-anchor="middle" font-family="Georgia, serif" font-size="13" fill="#8b3a3a">X was broken</text>
+  <text x="780" y="300" text-anchor="middle" font-family="Helvetica, 'PingFang SC', sans-serif" font-size="12" fill="#7a5c2e">选注意力入口</text>
+  <text x="780" y="340" text-anchor="middle" font-family="Helvetica, 'PingFang SC', sans-serif" font-size="12" fill="#7a5c2e">active vs passive</text>
+</svg>

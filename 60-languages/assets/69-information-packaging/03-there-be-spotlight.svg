@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="360" viewBox="0 0 920 360" role="img" aria-label="There be 像聚光灯介绍新存在">
+  <defs>
+    <linearGradient id="bg69c" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1a1f2a"/>
+      <stop offset="100%" stop-color="#2a3344"/>
+    </linearGradient>
+    <radialGradient id="spot" cx="50%" cy="40%" r="45%">
+      <stop offset="0%" stop-color="#fff6c8" stop-opacity="0.95"/>
+      <stop offset="70%" stop-color="#ffe08a" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#2a3344" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="920" height="360" fill="url(#bg69c)"/>
+  <ellipse cx="460" cy="200" rx="280" ry="140" fill="url(#spot)"/>
+  <text x="460" y="40" text-anchor="middle" font-family="Georgia, 'Songti SC', serif" font-size="22" fill="#f5f0e6">There be = 打开手电筒 / 舞台报幕</text>
+  <text x="460" y="68" text-anchor="middle" font-family="Helvetica, 'PingFang SC', sans-serif" font-size="13" fill="#c8d0dc">先把新东西带进共同注意范围</text>
+
+  <rect x="300" y="140" width="320" height="120" rx="10" fill="#fff" fill-opacity="0.92"/>
+  <text x="460" y="175" text-anchor="middle" font-family="Georgia, serif" font-size="18" fill="#1f2a24">There is a problem</text>
+  <text x="460" y="205" text-anchor="middle" font-family="Helvetica, 'PingFang SC', sans-serif" font-size="14" fill="#33443c">注意！舞台上出现新角色</text>
+  <text x="460" y="235" text-anchor="middle" font-family="Georgia, serif" font-size="14" fill="#5a6a62">with the computer</text>
+
+  <text x="160" y="320" text-anchor="middle" font-family="Helvetica, 'PingFang SC', sans-serif" font-size="12" fill="#aeb8c8">There is a chair</text>
+  <text x="460" y="320" text-anchor="middle" font-family="Helvetica, 'PingFang SC', sans-serif" font-size="12" fill="#aeb8c8">There is a problem</text>
+  <text x="760" y="320" text-anchor="middle" font-family="Helvetica, 'PingFang SC', sans-serif" font-size="12" fill="#aeb8c8">There are three people…</text>
+</svg>

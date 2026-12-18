@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="380" viewBox="0 0 920 380" role="img" aria-label="It 形式主语：先轻支架再填重信息">
+  <defs>
+    <linearGradient id="bg69a" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f7f3ea"/>
+      <stop offset="100%" stop-color="#e7dfd0"/>
+    </linearGradient>
+  </defs>
+  <rect width="920" height="380" fill="url(#bg69a)"/>
+  <text x="460" y="36" text-anchor="middle" font-family="Georgia, 'Songti SC', serif" font-size="22" fill="#1f2a24">It：提前放好的椅子 / 空盘</text>
+  <text x="460" y="62" text-anchor="middle" font-family="Helvetica, 'PingFang SC', sans-serif" font-size="13" fill="#5a6a62">先给轻支架，再把重量放进后座</text>
+
+  <rect x="40" y="90" width="400" height="240" rx="14" fill="#fff" stroke="#8b5a2b" stroke-width="2"/>
+  <text x="240" y="125" text-anchor="middle" font-family="Helvetica, 'PingFang SC', sans-serif" font-size="15" font-weight="700" fill="#8b5a2b">重主语先上（更累）</text>
+  <text x="240" y="170" text-anchor="middle" font-family="Georgia, serif" font-size="15" fill="#1f2a24">To learn English</text>
+  <text x="240" y="198" text-anchor="middle" font-family="Helvetica, 'PingFang SC', sans-serif" font-size="13" fill="#5a6a62">大箱子先抱过来</text>
+  <text x="240" y="240" text-anchor="middle" font-family="Georgia, serif" font-size="16" fill="#1f2a24">is difficult.</text>
+  <text x="240" y="290" text-anchor="middle" font-family="Helvetica, 'PingFang SC', sans-serif" font-size="13" fill="#7a5c2e">框架在最后才出现</text>
+
+  <rect x="480" y="90" width="400" height="240" rx="14" fill="#fff" stroke="#2f5d50" stroke-width="2"/>
+  <text x="680" y="125" text-anchor="middle" font-family="Helvetica, 'PingFang SC', sans-serif" font-size="15" font-weight="700" fill="#2f5d50">It 先占座（更顺）</text>
+  <text x="680" y="168" text-anchor="middle" font-family="Georgia, serif" font-size="16" fill="#1f2a24">It → is difficult</text>
+  <text x="680" y="198" text-anchor="middle" font-family="Helvetica, 'PingFang SC', sans-serif" font-size="13" fill="#5a6a62">空盘 / 轻椅子先上桌</text>
+  <text x="680" y="240" text-anchor="middle" font-family="Georgia, serif" font-size="15" fill="#1f2a24">to learn English</text>
+  <text x="680" y="290" text-anchor="middle" font-family="Helvetica, 'PingFang SC', sans-serif" font-size="13" fill="#2f5d50">大菜后上 · 降低处理压力</text>
+
+  <text x="460" y="360" text-anchor="middle" font-family="Helvetica, 'PingFang SC', sans-serif" font-size="13" fill="#5a6a62">形式主语的认知价值：安排座位，不是多一个「它」</text>
+</svg>

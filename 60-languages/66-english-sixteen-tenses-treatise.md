@@ -5,24 +5,12 @@
 ![十六种时态矩阵](./assets/66-sixteen-tenses/00-sixteen-tenses-matrix.jpg)
 
 **图 1 · 十六格矩阵：** 横轴四时间参照 × 纵轴四体态；选型口诀见文首，用法核对见 [§8](#8-来源与边界)（经历 / 状态动词 / *will* vs *be going to*）。  
-来源：整理（据原文公式补绘）
-
 **直接答案：**
 
 > **先定参照点（现在 / 过去 / 将来 / 过去将来），再定体态（一般 / 进行 / 完成 / 完成进行）。**  
 > 一般 = 事实/习惯；进行 = 过程、那一刻正在做；完成 = 终点、已经做完；完成进行 = 持续时长、不间断。
 
-**口径（先读）：** 「十六种时态」是**国内教材常用的 4×4 教学网格**。Cambridge / British Council 更常分开讲 **tense（时）** 与 **aspect（体）**，核心常用约 **12 种有限形式**（现在 / 过去 / 将来 × 四体）；「过去将来」四格多出现在转述、条件与叙事视角，不一定都叫「时态」。本文保留教材网格便于选型，核对用法时以下列权威页为准。
-
-**来源（不删原文论述 / 例句 / 译文）：**
-
-1. [海狸英语教室 ·《一句话讲透英语十六种时态》](https://mp.weixin.qq.com/s/nj2WAaK-jKBXZ8AZCO5VQw)
-
-**放置判断：** **不宜并入** [63](./63-english-sentence-elements-treatise.md)（句子成分）或 [65](./65-english-nonfinite-participle-treatise.md)（非谓语 / 分词）。本题是 **时态—体** 专章，单独立号 `66`。与 [65](./65-english-nonfinite-participle-treatise.md) 同属海狸英语教室系列，可交叉阅读：先立「一句一谓语」，再选时态形式。
-
-**60-languages 位置：** 本域收自然语言的字形、语法与学习方法。时态见本文；非谓语见 [65](./65-english-nonfinite-participle-treatise.md)；动词力量链与层级见 [67](./67-english-native-verb-force-hierarchy-treatise.md)；句子成分见 [63](./63-english-sentence-elements-treatise.md)。
-
-**读法（最快）：** 1. 看图 1 矩阵 → 2. 只记四种体态口诀（§6）→ 3. 按「现在 / 过去 / 将来 / 过去将来」各读 4 例（同一 *travel journal*）→ 4. 例外回 §8。不必一次背 16 个名字。
+**口径（先读）：** 「十六种时态」是**国内教材常用的 4×4 教学网格**。Cambridge / British Council 更常分开讲 **tense（时）** 与 **aspect（体）**，核心常用约 **12 种有限形式**（现在 / 过去 / 将来 × 四体）；「过去将来」四格多出现在转述、条件与叙事视角，不一定都叫「时态」。本文保留教材网格便于选型；核对见 §8。合读 [65](./65-english-nonfinite-participle-treatise.md)（先立一句一谓语，再选时态）。出处见文末。
 
 ## 学习目标
 

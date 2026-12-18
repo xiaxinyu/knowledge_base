@@ -7,8 +7,6 @@
 ![三层语源示意](./assets/64-adjective-etymology/00-cover-three-layers.jpg)
 
 **图 1 · 三层叠置：** 同一「功能 / 含义」可横比日耳曼 / 拉丁 / 希腊三套形态；表内「存疑」「罕见」不作能产规则。  
-来源：整理（据原文结构补绘）
-
 ```mermaid
 flowchart TB
   M["同一「功能 / 含义」"]
@@ -19,13 +17,7 @@ flowchart TB
 
 **图 2 · 读图产出：** 先定语义行，再竖读三层；希腊层多经拉丁进入英语。
 
-| | |
-|--|--|
-| **来源** | [洋葱词典 ·《英语形容词的三大语源：古英语、拉丁词、希腊词》](https://mp.weixin.qq.com/s/MbGxeo4l3ecl1x9m0zQWGA)（全文表文保留；本整理只调层级、目录与图示） |
-| **60-languages 位置** | `64` · 合读 [60](./60-latin-alphabet-pictographic-fossils-treatise.md) · [62](./62-greek-alphabet-phoenician-reshaping-treatise.md) · [61](./61-english-prepositions-relational-logic-treatise.md) · [63](./63-english-sentence-elements-treatise.md) |
-| **读法** | 三层总图 → **§一** 构词成分 → **§二 / 1～9** 语义域对照 → **§三** 体例与借词说明 |
-| **体例** | 表头四列：功能 / 含义｜古英语 / 日耳曼层｜拉丁层｜希腊层。见「经拉丁进入」「经法语音变」「存疑」「罕见」时，以 §三 为准 |
-| **权威核对** | 语源以 [OED](https://www.oed.com/) / [Etymonline](https://www.etymonline.com/) 为准；本表为教学对照，非词源定谳 |
+表头四列：功能 / 含义｜古英语 / 日耳曼层｜拉丁层｜希腊层。见「经拉丁进入」「经法语音变」「存疑」「罕见」时，以 §三 为准。合读 [60](./60-latin-alphabet-pictographic-fossils-treatise.md) · [62](./62-greek-alphabet-phoenician-reshaping-treatise.md)。出处与权威核对见文末。
 
 ## 学习目标
 
@@ -287,6 +279,7 @@ flowchart TB
 | 图示 | `./assets/64-adjective-etymology/`（三层示意、九类语义地图；原文以表为主，学习用补图） |
 | 合读 | [60 拉丁字母化石](./60-latin-alphabet-pictographic-fossils-treatise.md) · [62 希腊字母重塑](./62-greek-alphabet-phoenician-reshaping-treatise.md) · [61 介词](./61-english-prepositions-relational-logic-treatise.md) · [63 句子成分](./63-english-sentence-elements-treatise.md) |
 | 阅读提示 | 原文个别词源括注较简略或存疑（表中已标「存疑」）；归档不改写这些括注 |
+| 权威核对 | 语源以 [OED](https://www.oed.com/) / [Etymonline](https://www.etymonline.com/) 为准；本表为教学对照，非词源定谳 |
 
 ---
 

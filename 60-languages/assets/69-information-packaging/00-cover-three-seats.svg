@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="420" viewBox="0 0 920 420" role="img" aria-label="给听者大脑安排座位：It、There be、被动">
+  <defs>
+    <linearGradient id="bg69cover" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f7f3ea"/>
+      <stop offset="100%" stop-color="#dfe8e2"/>
+    </linearGradient>
+  </defs>
+  <rect width="920" height="420" fill="url(#bg69cover)"/>
+  <text x="460" y="48" text-anchor="middle" font-family="Georgia, 'Songti SC', serif" font-size="26" fill="#1f2a24">给听者的大脑「安排座位」</text>
+  <text x="460" y="78" text-anchor="middle" font-family="Helvetica, 'PingFang SC', sans-serif" font-size="14" fill="#5a6a62">It · There be · 被动语态 = 同一信息组织思维</text>
+
+  <rect x="40" y="110" width="260" height="220" rx="16" fill="#fff" stroke="#2f5d50" stroke-width="2"/>
+  <text x="170" y="150" text-anchor="middle" font-family="Georgia, serif" font-size="28" fill="#2f5d50">It</text>
+  <text x="170" y="190" text-anchor="middle" font-family="Helvetica, 'PingFang SC', sans-serif" font-size="15" fill="#1f2a24">先给复杂信息</text>
+  <text x="170" y="220" text-anchor="middle" font-family="Helvetica, 'PingFang SC', sans-serif" font-size="15" fill="#1f2a24">找一个轻的位置</text>
+  <text x="170" y="270" text-anchor="middle" font-family="Helvetica, 'PingFang SC', sans-serif" font-size="13" fill="#7a5c2e">空盘 / 轻椅子先上</text>
+
+  <rect x="330" y="110" width="260" height="220" rx="16" fill="#fff" stroke="#5a4a8b" stroke-width="2"/>
+  <text x="460" y="150" text-anchor="middle" font-family="Georgia, serif" font-size="24" fill="#5a4a8b">There be</text>
+  <text x="460" y="190" text-anchor="middle" font-family="Helvetica, 'PingFang SC', sans-serif" font-size="15" fill="#1f2a24">先告诉你</text>
+  <text x="460" y="220" text-anchor="middle" font-family="Helvetica, 'PingFang SC', sans-serif" font-size="15" fill="#1f2a24">「有东西出现了」</text>
+  <text x="460" y="270" text-anchor="middle" font-family="Helvetica, 'PingFang SC', sans-serif" font-size="13" fill="#7a5c2e">聚光灯 / 报幕员</text>
+
+  <rect x="620" y="110" width="260" height="220" rx="16" fill="#fff" stroke="#8b3a3a" stroke-width="2"/>
+  <text x="750" y="150" text-anchor="middle" font-family="Georgia, 'Songti SC', serif" font-size="22" fill="#8b3a3a">被动</text>
+  <text x="750" y="190" text-anchor="middle" font-family="Helvetica, 'PingFang SC', sans-serif" font-size="15" fill="#1f2a24">先把已知的东西</text>
+  <text x="750" y="220" text-anchor="middle" font-family="Helvetica, 'PingFang SC', sans-serif" font-size="15" fill="#1f2a24">放到前面</text>
+  <text x="750" y="270" text-anchor="middle" font-family="Helvetica, 'PingFang SC', sans-serif" font-size="13" fill="#7a5c2e">镜头对准谁</text>
+
+  <text x="460" y="380" text-anchor="middle" font-family="Helvetica, 'PingFang SC', sans-serif" font-size="14" fill="#33443c">不要让听者一次搬太重的东西</text>
+</svg>
