@@ -7,7 +7,7 @@
 
 > **先画关系，再选介词；小词的方向还能帮你猜动词短语。** 动词给动力，介词 / 小品词定航向；地点与时间用 *at*（点）/ *on*（面）/ *in*（内）同一套分辨率；*up / down / out / in / off* 常从空间延伸到增加、完成、暴露、脱离等抽象义；拿不准时对照 Cambridge / British Council / Oxford，不要用中文结果去倒推英文单词。
 
-合读 [68](./68-english-of-relation-network-treatise.md) 专攻 *of*。出处与材料编入说明见文末「来源与边界」。
+合读 [68](./68-english-of-relation-network-treatise.md) 专攻 *of*；口语里如何整组调用搭配，见 [71](./71-english-lexical-chunks-treatise.md)。出处与材料编入说明见文末「来源与边界」。
 
 ## 学习目标
 
@@ -17,15 +17,15 @@
 4. 能区分 *preposition* /「前置词」与「介词」译名所强调的不同侧面  
 5. 能说出介词按构成 / 按功能的主要分类，并知道介词后接名词、宾格代词、动词 -ing  
 6. 地点与时间上分清 *in / on / at*（容器 / 面 / 点）  
-7. 分清 *to / for*、*like / as*，以及 *across / through / by*、*over / above*、*under / below*、*off / out*、*into / against / up / down* 的空间画面  
+7. 分清 *to / for*、*like / as*，以及 *across / through / by*、*over / above*、*under / below*、*off / out*、*into / against / up / down* 的空间画面；并能用边界画面读 *behind / beyond / within / against*  
 8. 能借助 *up / down / out / in / off* 的方向意象，猜测常见动词短语的意思  
 9. 能按「场景 → 空间图像 → 词块」三步学介词；拿不准时知道去哪个权威页面核对
 
 ## 摘要
 
-英语属卫星框架语言：路径常由介词 / 小品词承担，动词词根更常带方式。「英语是介词的语言」指的是关系大半由介词挂出——虚词带宾语、接管旧格关系、把环境与方式外包。§2 先画关系图（被定位 / 参照），再把容器、接触、定位延伸到抽象，并用三种「镜头」区分 *in / on / at*；动态侧补 *into / out of*。其后建立分类地图与可复用的空间关系图，延伸到时间与动词短语。固定搭配仍以词典例句为准。
+英语属卫星框架语言：路径常由介词 / 小品词承担，动词词根更常带方式。「英语是介词的语言」指的是关系大半由介词挂出——虚词带宾语、接管旧格关系、把环境与方式外包。§2 先画关系图（被定位 / 参照），再把容器、接触、定位延伸到抽象，并用三种「镜头」区分 *in / on / at*；动态侧补 *into / out of*。其后建立分类地图与可复用的空间关系图，延伸到时间与动词短语。§13 专攻 *behind / beyond / within / against*：后面、越过边界、边界之内、接触与抵抗。固定搭配仍以词典例句为准。
 
-**关键词：** 介词；前置词；小品词；动词短语；*phrasal verbs*；*satellite-framed*；介宾短语；嵌套；*in / on / at*；*into / out of*；概念隐喻；*up / down / out / off*；Cambridge；British Council；Oxford
+**关键词：** 介词；前置词；小品词；动词短语；*phrasal verbs*；*satellite-framed*；介宾短语；嵌套；*in / on / at*；*into / out of*；*behind / beyond / within / against*；概念隐喻；*up / down / out / off*；Cambridge；British Council；Oxford
 
 ---
 
@@ -43,23 +43,25 @@
 10. [*over / above* · *under / below*](#10-垂直关系over--aboveunder--below)
 11. [*off* vs *out*](#11-分离off-与-out)
 12. [*into / against / up / down*](#12-能量与过程into--against--up--down)
-13. [动词短语：用方向猜意思](#13-动词短语动词--介词--副词到底在表达什么)
-14. [三种思维习惯](#14-介词背后的三种英语思维习惯)
-15. [跟练一段](#15-一整段跟练)
-16. [如何核对没写错](#16-如何验证自己没写错)
-17. [参考文献](#17-参考文献)
-18. [来源与边界](#18-来源与边界)
+13. [*behind / beyond / within / against*](#13-边界关系behind--beyond--within--against)
+14. [动词短语：用方向猜意思](#14-动词短语动词--介词--副词到底在表达什么)
+15. [三种思维习惯](#15-介词背后的三种英语思维习惯)
+16. [跟练一段](#16-一整段跟练)
+17. [如何核对没写错](#17-如何验证自己没写错)
+18. [参考文献](#18-参考文献)
+19. [来源与边界](#19-来源与边界)
 
 ```mermaid
 flowchart LR
   A["§1 发动机+方向盘"] --> B["§2 关系图+三镜头"]
   B --> C["§5–6 in/on/at 细则"]
   C --> D["§7–12 一组组画面"]
-  D --> E["§13 短语方向"]
-  E --> F["§16 权威核对"]
+  D --> E["§13 边界四词"]
+  E --> F["§14 短语方向"]
+  F --> G["§17 权威核对"]
 ```
 
-**图 0 · 学习路径：** 初学者先走 §1→2→5–6→7–12→13→16；§3–4 第二遍再读。
+**图 0 · 学习路径：** 初学者先走 §1→2→5–6→7–13→14→17；§3–4 第二遍再读。
 
 ---
 
@@ -83,7 +85,7 @@ flowchart LR
 
 日常学习里，介词与小品词常贴在一起出现（如 *go out of the room*）。本文按「关系画面」来教；对错以 Cambridge / British Council / Oxford 的公开用法为准，不在术语上钻牛角尖。
 
-> **术语速分（权威口径）：** 后面还能接名词短语的，多半是 **介词**（*look at the door*）；可与宾语换位、或单独收尾的，多半是短语动词里的 **小品词 / particle**（*look the word up* / *look up*）。详见 Cambridge：[Phrasal verbs](https://dictionary.cambridge.org/grammar/british-grammar/phrasal-verbs)；多义网络可参 Tyler & Evans（见 [§17](#17-参考文献)）。
+> **术语速分（权威口径）：** 后面还能接名词短语的，多半是 **介词**（*look at the door*）；可与宾语换位、或单独收尾的，多半是短语动词里的 **小品词 / particle**（*look the word up* / *look up*）。详见 Cambridge：[Phrasal verbs](https://dictionary.cambridge.org/grammar/british-grammar/phrasal-verbs)；多义网络可参 Tyler & Evans（见 [§18](#18-参考文献)）。
 
 **读句四步（请先背这个）：**
 
@@ -228,7 +230,7 @@ flowchart LR
 
 它们是英语中已经形成的惯用表达。我们可以把其中一部分理解为某种活动正在运行、某种安排正在生效，或者某个人正处于特定的活动角色中。
 
-> **整理注（权威核对）：** *the TV is on*、*on the phone*、*on duty* 等以 Oxford / Cambridge 整组例句为准；空间「接触 / 依托」是助记，不能推出全部义项。详见 [§16](#16-如何验证自己没写错)。
+> **整理注（权威核对）：** *the TV is on*、*on the phone*、*on duty* 等以 Oxford / Cambridge 整组例句为准；空间「接触 / 依托」是助记，不能推出全部义项。详见 [§17](#17-如何验证自己没写错)。
 
 ### 2.3 *in / on / at*：三种观察镜头
 
@@ -347,9 +349,10 @@ flowchart LR
 所以，学习介词最好的路径，不是抛弃记忆，而是改变记忆的方式：先理解关系，再建立图像；先观察场景，再学习词块；先掌握核心用法，再逐步熟悉那些无法完全预测的惯用表达。
 
 > **补强（与本文件他节对接）：**  
-> - 词块对错 → [§16](#16-如何验证自己没写错) Cambridge / British Council / Oxford  
+> - 词块对错 → [§17](#17-如何验证自己没写错) Cambridge / British Council / Oxford  
 > - *of* 专论 → [68](./68-english-of-relation-network-treatise.md)  
-> - 动词短语方向意象 → [§13](#13-动词短语动词--介词--副词到底在表达什么)
+> - 边界四词 → [§13](#13-边界关系behind--beyond--within--against)  
+> - 动词短语方向意象 → [§14](#14-动词短语动词--介词--副词到底在表达什么)
 
 ---
 
@@ -839,6 +842,8 @@ Oxford 主线包括：intended for、help、purpose、reason、duration 等。[^
 - *race against the clock*  
 - *against the rules*（顶着规则）
 
+*against* 不止「反对」：还有靠着、对照、反向、防护。完整边界画面见 [§13](#13-边界关系behind--beyond--within--against)。
+
 ***up*：填满、升高、做完到顶**
 
 - *eat up* · *clean up* · *Time is up.*
@@ -847,13 +852,119 @@ Oxford 主线包括：intended for、help、purpose、reason、duration 等。[^
 
 - *calm down* · *slow down* · *write down*
 
-这里最能看清 Talmy 说的那种英语习惯：**动词给一个粗动作，后面的关系词把过程的方向与结果补全。**下一节把同一套方向意象，系统用到动词短语上。
+这里最能看清 Talmy 说的那种英语习惯：**动词给一个粗动作，后面的关系词把过程的方向与结果补全。**下一节把 *behind / beyond / within / against* 收成边界画面；再下一节把方向意象用到动词短语上。
+
+---
+
+## 13. 边界关系：*behind / beyond / within / against*
+
+**本节学什么：** 这四个词不要先对中文标签。先画边界：后面藏着什么、有没有越过、有没有越出、两股力量有没有碰上。
+
+很多初学记法是：*behind* = 在后面，*beyond* = 超过，*within* = 在里面，*against* = 反对。单独看，这些译文都能用。真正卡住的是下面这些句子：
+
+| 常见疑问 | 更合适的画面 |
+|----------|----------------|
+| 为何是 *the reason behind his decision*，不是 *after his decision*？ | *behind* 标隐藏原因；*after* 主要标时间先后 |
+| 为何是 *It's beyond my understanding*，不宜改成 *outside my understanding*？ | 英语固定说「超出理解边界」；*outside* 更常标物理在外 |
+| 为何常见 *within yourself*？ | 把自身想成有内外边界的范围；不是说 *in yourself* 一律错 |
+| 为何 *against the wall* 是靠着，*against the idea* 是反对？ | 同一接触画面：碰上之后，可以是依托，也可以是对立 |
+
+母语者通常不是先译成中文再找介词，而是先建立空间关系，再把这套关系投到原因、能力、时间、规则和态度上。身体经验——前后、里外、靠近、抵抗、越过——常成为理解抽象关系的底图。认知语言学把这类投射叫作**概念隐喻**（conceptual metaphor）。这是教学框架，不是说每个介词义都能从一幅画推出来。
+
+### 13.1 *behind*：看不见的后面
+
+**核心画面：** 眼睛先看到前台；真正起作用的原因、力量或支持，往往在后面。
+
+舞台上有演员、灯光、音乐；导演、灯光师、音响师多半在幕后。观众看见的是前台，支撑演出的许多工作在 *behind*。所以 *behind* 不只是物理位置，还可以标：不直接显现、却在背后影响事情的因素。
+
+| 英文 | 中文 | 画面 |
+|------|------|------|
+| *The reason behind his decision.* | 他做这个决定背后的原因 | 决定看得见；经历、恐惧、利益、动机在幕后推动 |
+| *What's behind his behaviour?* | 他的行为背后是什么？ | 从表面行为追到隐藏原因 |
+| *A lot of work goes on behind the scenes.* | 很多工作在幕后进行 | 成片看得见；拍摄、剪辑、协调看不见 |
+| *I stand behind my decision.* | 我支持自己的决定，并愿意负责 | 人站在决定后面，不把责任推开 |
+| *The whole team is behind you.* | 整个团队都支持你 | 站在你身后，给你支撑 |
+
+Cambridge 把 *behind* 的抽象义分开写：一是 responsible for / the cause of（*What was behind his neighbour's sudden friendliness?*），二是 support（*we're all behind him*）。空间义仍是 at the back of。*after* 也能表示在后，但 *the reason after his decision* 会把听者带向「决定之后」，不是「决定背后的原因」。
+
+遇到 *behind*，不要只问「在哪里」，还要问：它是不是在标一个看不见的原因、力量或支持？
+
+### 13.2 *beyond*：已经越过边界
+
+**核心画面：** 重点不只是「在外面」，而是越过了某个范围、能力、认知或限制。
+
+墙是边界。你可以站在墙内或墙外。*beyond* 更强调：已经越过这条线，线外还有东西。
+
+| 英文 | 中文 | 画面 |
+|------|------|------|
+| *It's beyond my understanding.* / *Physics is beyond me.* | 这超出我的理解 | 能理解的范围有边；这个问题落到边外 |
+| *The situation is beyond my control.* | 局面已不受我控制 | 控制范围被越过 |
+| *The results went beyond our expectations.* | 结果超出预期 | 预期是事先画好的线，结果继续向前 |
+| *The problem goes beyond money.* | 问题不只是钱 | 超出金钱这一维，还涉及信任、责任等 |
+
+*outside* 更常回答「是否位于边界之外」：*The children are outside the house.* *beyond* 更常回答「是否越过限制，以及限制之外是什么」。所以 *It's beyond my understanding* 是惯用说法；*outside my understanding* 不是对等替换。
+
+Cambridge 还收了一批「越过能力边界」的固定说法：
+
+| 英文 | 中文 |
+|------|------|
+| *beyond repair* | 无法修复 |
+| *beyond recognition* | 变得认不出来 |
+| *beyond doubt* | 毫无疑问 |
+| *beyond description* | 无法用语言描述 |
+| *beyond belief* | 难以置信 |
+
+修复、辨认、描述、相信，都可以想成有边界的能力。事情越过这些边界，就用 *beyond*。这比单记五个中文意思更稳。法律英语里还有 *beyond reasonable doubt*（美式也作 *beyond a reasonable doubt*），意思是证明已达到排除合理怀疑的程度，不要和日常 *beyond doubt* 混成同一强度。
+
+### 13.3 *within*：没有越过边界
+
+**核心画面：** 有一条明确边界，事情停在边界之内，没有越出去。
+
+房间有墙、门、窗，形成一个范围。*within* 把这种「不越界」扩到时间、距离、规则和预算。
+
+| 英文 | 中文 | 画面 |
+|------|------|------|
+| *I'll be back within five minutes.* | 我五分钟之内回来 | 五分钟是上限；一分钟回来也算，不必等满五分钟 |
+| *The supermarket is within walking distance.* | 超市在步行可到的范围内 | 以你为中心的活动圈 |
+| *Within the next few days, we'll make a decision.* | 未来几天之内会做决定 | 给未来设上限 |
+| *Stay within your budget.* | 不要超出预算 | 预算是围栏，栏内可以选，栏外不行 |
+| *There are strict rules within the organization.* | 组织内部有严格规则 | 组织作为整体，有内部秩序与活动范围 |
+
+Cambridge 明确区分 *within* 与 *in*：*within* 强调不超过某一范围或时间；*in* 只标位置或时段。所以 *Your shirt is in the drawer*，不说 *within the drawer*；*I always have tea in the afternoon*，不说 *within the afternoon*。*within* 不是 *in* 的高级版。
+
+> **整理注：** 原文开篇问「为何说 *within yourself*，不说 *in yourself*」，正文没有展开。英语里两者都可能出现：*within yourself / within myself* 常见于「向内看、在自身之内」；*in myself* 在英式口语里还可表示身体不适时的心境（*better in myself*）。不要把开篇问句读成「*in yourself* 一律错误」。
+
+*within* 因此不只是位置词，还常传达范围、限制、内部秩序和可控感。
+
+### 13.4 *against*：接触、抵抗或对照
+
+**核心画面：** 两个东西碰上了。碰上之后，可以是依托，可以是对抗，也可以是拿来比较的背景。
+
+一见 *against* 就译成「反对」，会漏掉最直观的物理义。手推墙：手施压，墙反推，接触和抵抗同时在场。Cambridge 把 *against* 分成接触、反对、反向、防护等义，并说明比赛对手也用 *against*。
+
+| 英文 | 中文 | 画面 |
+|------|------|------|
+| *He was leaning against the wall.* | 他靠墙站着 | 身体接触墙，墙支撑身体；没有反对义 |
+| *fight against injustice* | 与不公正作斗争 | 两股力量对顶 |
+| *This decision goes against the rules.* | 这个决定违反规则 | 行动撞上规则这堵墙 |
+| *I'm not against the idea.* | 我并不反对这个想法 | 观点没有站到对立面 |
+| *measure our performance against last year's results* | 拿今年表现对照去年结果 | 去年成绩像标尺 |
+| *running against the wind* | 顶风跑 | 方向相反 |
+| *insure the car against fire* | 给车保火险 | against 标防护对象 |
+
+推门、顶风、争论、违规、对照成绩，都是接触或对顶的经验，再投射到抽象关系。空间画面能串起这些义项，但不能代替逐条核对：*against the law*、*against the clock* 仍以词典整组例句为准。
+
+### 13.5 先看关系，再对译文
+
+若只背中文，*against* 至少要记靠着、反对、对抗、违反、对照。若先抓住「接触 / 抵抗 / 对照」，再按语境取义，负担会小很多。*behind / beyond / within* 同理：先问隐藏、越过、未越过，最后才翻译。
+
+> **整理注：** 原文收束提到「脑神经科学」解释语言理解，但未给出文献或实验。本文只保留可核对的部分：理解介词不只靠词典对译，还靠语境、空间经验和上下文预测。空间模型是助记，固定搭配仍以 Cambridge / Oxford 为准。原文序号从「四」跳到「六」，未见第五节；不补造缺失章节。
 
 ---
 
 **终篇 · 短语、习惯与核对**
 
-## 13. 动词短语：动词 + 介词 / 副词，到底在表达什么？
+## 14. 动词短语：动词 + 介词 / 副词，到底在表达什么？
 
 **本节学什么：** 小词 *up / down / out / in / off* 常保留方向意象，可用来猜短语意思；固定搭配仍以词典为准。
 
@@ -928,7 +1039,7 @@ Oxford 主线包括：intended for、help、purpose、reason、duration 等。[^
 
 ---
 
-## 14. 介词背后的三种英语思维习惯
+## 15. 介词背后的三种英语思维习惯
 
 **本节学什么：** 收束三种习惯——空间可视化、过程描述、关系写明——对应前文选型思路。
 
@@ -949,7 +1060,7 @@ Oxford 主线包括：intended for、help、purpose、reason、duration 等。[^
 
 ---
 
-## 15. 一整段跟练
+## 16. 一整段跟练
 
 中文提示：  
 「我周一早上九点在图书馆。这本书是给你的。周末我通常在家。他以前当过老师，游泳却像鱼一样。别直接穿过草地，沿着湖边走；有问题再仔细想一遍。」
@@ -962,7 +1073,7 @@ Oxford 主线包括：intended for、help、purpose、reason、duration 等。[^
 
 ---
 
-## 16. 如何验证自己没写错
+## 17. 如何验证自己没写错
 
 不要问「感觉对不对」，问「权威页怎么写」。
 
@@ -972,6 +1083,8 @@ Oxford 主线包括：intended for、help、purpose、reason、duration 等。[^
    - 地点：<https://dictionary.cambridge.org/grammar/british-grammar/at-on-and-in-place>  
    - 时间：<https://dictionary.cambridge.org/grammar/british-grammar/in-on-and-at-time>  
    - *as/like*：<https://dictionary.cambridge.org/grammar/british-grammar/as-or-like>  
+   - *within*：<https://dictionary.cambridge.org/grammar/british-grammar/within>  
+   - *beyond*：<https://dictionary.cambridge.org/grammar/british-grammar/beyond>  
    - 介词总述：<https://dictionary.cambridge.org/grammar/british-grammar/prepositions_2>
 
 2. **British Council LearnEnglish**  
@@ -988,7 +1101,7 @@ Oxford 主线包括：intended for、help、purpose、reason、duration 等。[^
 
 ---
 
-## 17. 参考文献
+## 18. 参考文献
 
 [^talmy2000]: Leonard Talmy, *Toward a Cognitive Semantics*, Vol. II, MIT Press, 2000（esp. motion-event typology: verb-framed vs satellite-framed）。概述亦见 Talmy 相关公开文稿。  
 [^talmy-main]: Leonard Talmy, “Properties of Main Verbs” 等后续讨论：Path 常落在 satellite and/or preposition；英语为 satellite-framed。  
@@ -1005,22 +1118,23 @@ Oxford 主线包括：intended for、help、purpose、reason、duration 等。[^
 [^tyler-evans]: Andrea Tyler & Vyvyan Evans, *The Semantics of English Prepositions*, Cambridge University Press, 2003.  
 [^dixon2021]: R. M. W. Dixon, *English Prepositions: Their Meanings and Uses*, Oxford University Press, 2021.
 
-**声明：** 本文是一篇介词专论（材料编入 §2、§3、§4、§13）。Talmy 提供类型学框架；对错以 Cambridge / British Council / Oxford 为准。空间画面是助记，不是否认例外。发表前用 [§16](#16-如何验证自己没写错) 抽查关键句。
+**声明：** 本文是一篇介词专论（材料编入 §2、§3、§4、§13、§14）。Talmy 提供类型学框架；对错以 Cambridge / British Council / Oxford 为准。空间画面是助记，不是否认例外。发表前用 [§17](#17-如何验证自己没写错) 抽查关键句。
 
 ---
 
-## 18. 来源与边界
+## 19. 来源与边界
 
 | 项 | 说明 |
 |----|------|
-| **体裁** | **一篇**介词专论；材料来自教程骨架 + 四篇公众号（论述/例句编入 §2、§3、§4、§13） |
-| **结构** | 上篇怎么想（§1–2）→ 中篇为什么与地图（§3–4）→ 下篇怎么选（§5–12）→ 终篇短语与核对（§13–16） |
+| **体裁** | **一篇**介词专论；材料来自教程骨架 + 五篇公众号（论述/例句编入 §2、§3、§4、§13、§14） |
+| **结构** | 上篇怎么想（§1–2）→ 中篇为什么与地图（§3–4）→ 下篇怎么选（§5–13）→ 终篇短语与核对（§14–17） |
 | **用法权威** | Cambridge Dictionary Grammar；British Council LearnEnglish；Oxford Learner’s Dictionaries |
 | **类型学** | Leonard Talmy, satellite-framed / Path in satellite or preposition |
 | **材料 A** | [莎士比亚鸭](https://mp.weixin.qq.com/s/_mI7iqzv-xLPnHYonsjVoQ) → §2 |
 | **材料 B** | [明字堂](https://mp.weixin.qq.com/s/qTl7xLsyQH4KFIUlVeRSYA) → §3 |
 | **材料 C** | [米拉学英语](https://mp.weixin.qq.com/s/-ZmGmz69SbPIZrAfyrhLXQ) → §4 |
-| **材料 D** | [语言生成中](https://mp.weixin.qq.com/s/ouXM2ZSaJNzU6tjHB_TL3g) → §13 |
+| **材料 D** | [语言生成中](https://mp.weixin.qq.com/s/ouXM2ZSaJNzU6tjHB_TL3g) → §14 |
+| **材料 E** | 莎士比亚鸭 · 陆梦露（2026-12-04）· [原文](https://mp.weixin.qq.com/s/NTQHDYFkzZLqnnYsJ4pViA) → §13 |
 | **文件名** | `61-english-prepositions-relational-logic-treatise.md` |
 | **目录** | `60-languages/` |
 
@@ -1045,7 +1159,7 @@ Oxford 主线包括：intended for、help、purpose、reason、duration 等。[^
 > 以上就是介词的主要分类，在后面的文章里会陆续介绍各种介词的详细使用方法，有需要可以关注！  
 > 感谢您的阅读。公众号内容为本人编辑发布，个人能力精力有限，难免有疏漏之处，敬请广大读者交流改正，共同学习成长！（原文作「疏漏之出」。）
 
-**语言生成中（§13 原收束）：**
+**语言生成中（§14 原收束）：**
 
 > 每周不定时更新
 
