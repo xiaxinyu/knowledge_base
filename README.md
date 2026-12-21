@@ -40,7 +40,7 @@
 | 优术 | 40 · 50 · 60 | [40-paradigm](./40-paradigm/README.md) · [50-strategy](./50-strategy/README.md) · [60-languages](./60-languages/README.md) |
 | 方法 | 90 | [90-research](./90-research/README.md) |
 
-**新协议稿从 `70` 起号**；`16` / `27` / `28` / `28b` 等编号暂不改，检索仍可用原号。`60-languages` 文件号不越出 `60–69`（勿占 `70+`）。
+**新协议稿从 `70` 起号**；`16` / `27` / `28` / `28b` 等编号暂不改，检索仍可用原号。`60-languages` 默认不越出 `60–69`；已授权破例的 `70` 见该域 README，与 `70-protocols/` 靠目录区分。
 
 ---
 
