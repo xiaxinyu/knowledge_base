@@ -28,6 +28,7 @@ RFC 9293 将 TCP 定义为 *reliable, in-order, byte-stream service*，并指出
 3. [粘包与半包](#3-粘包与半包)
 4. [成因分层](#4-成因分层)
 5. [三种分帧与选型](#5-三种分帧与选型)
+    - [5.1 定长与分隔符的最小读写](#51-定长与分隔符的最小读写)
 6. [长度前缀实现](#6-长度前缀实现)
 7. [误区与排查](#7-误区与排查)
 8. [收束](#8-收束)
@@ -63,7 +64,7 @@ RFC 9293 将 TCP 定义为 *reliable, in-order, byte-stream service*，并指出
 
 RFC 9293 §3.7：应用可按消息粒度调用 `write`，但 TCP **不保证**所发 TCP 段边界、以及对端读缓冲边界与这些消息边界一致。[^rfc9293] Linux：*TCP does not preserve record boundaries*。[^tcp7]
 
-流套接字上，`recv` 通常返回当前已到达、且不超过请求长度的数据，并不等待「凑满请求长度 *N*」。[^recv2] 因此接收端必须处理：单次不足一帧、单次超过一帧、以及跨多次调用拼齐一帧。
+流套接字上，`recv` 通常返回当前已到达、且不超过请求长度的数据，并不等待「凑满请求长度 *N*」。[^recv2][^unp] 因此接收端必须处理：单次不足一帧、单次超过一帧、以及跨多次调用拼齐一帧。
 
 对照 UDP：每次接收至多一个数据报，边界由传输层保留；TCP 将消息定界完全交予应用。[^udp7]
 
@@ -135,7 +136,7 @@ Cleary：面向 TCP 的消息协议须做 framing；主路径为长度前缀与�
 
 | 协议 | 定界方式 |
 | ---- | -------- |
-| HTTP/1.1 | 头部：CRLF；正文：`Content-Length` / chunked[^http11] |
+| HTTP/1.1 | 头部各行以 CRLF 分隔，头部结束于空行 `\r\n\r\n`；正文**不是**靠这个空行定界，而是 `Content-Length` 或 chunked[^http11] |
 | Redis RESP | CRLF；bulk string 携带长度[^resp] |
 | HTTP/2 | 9 字节帧头（含长度）+ payload[^http2] |
 | gRPC | 基于 HTTP/2，消息层另含 length-prefixed 帧 |
@@ -146,6 +147,48 @@ Cleary：面向 TCP 的消息协议须做 framing；主路径为长度前缀与�
 2. 记录长度恒定 → 定长。  
 3. 其余自定义二进制 → **长度前缀**。  
 4. 同一连接上不宜中途更换分帧方案。
+
+把 HTTP 的 `\r\n\r\n` 说成「整条消息的结束符」，是常见误答：它只结束头部。正文长度另由 `Content-Length` 或分块编码给出。[^http11]
+
+### 5.1 定长与分隔符的最小读写
+
+下面只演示「读满一帧」的方向。生产代码还须处理部分发送、最大帧长，以及一次读入里可能跟着下一帧的剩余字节。长度前缀的完整状态机见 §6。示意来自一篇套接字说明，其中「一次 `send` 即发完」「用 `strstr` 找到分隔符就返回整段缓冲」的写法，会在半包和粘包上失败，这里按循环读取改写。[^sock-framing]
+
+定长：每帧固定 *N* 字节，不足则填充。短读必须循环，不能假定一次 `recv` 得到 *N* 字节。
+
+```c
+#define PKG_FIX_LEN 128
+
+int recv_fixed_pkg(int fd, char *out)
+{
+    int total = 0;
+    while (total < PKG_FIX_LEN) {
+        ssize_t n = recv(fd, out + total, PKG_FIX_LEN - total, 0);
+        if (n <= 0) return (int)n; /* 0：对端关闭；-1：出错 */
+        total += (int)n;
+    }
+    return total;
+}
+```
+
+分隔符：在累积缓冲里查找结束标记。找到一帧后，标记之后的字节属于后续消息，必须留在缓冲里，不能随本次返回一起丢掉。载荷若可能含有分隔符，须转义或改用长度字段。下面用 `\n` 表示行结束；真正的协议还要规定最大行长。
+
+```c
+/* buf 保存尚未消费的字节；调用方负责在交付一帧后移走已消费部分并继续解析。 */
+int recv_until_delim(int fd, char *buf, int buf_sz, int *filled, char delim)
+{
+    while (*filled < buf_sz - 1) {
+        for (int i = 0; i < *filled; i++) {
+            if (buf[i] == delim)
+                return i + 1; /* 帧长含分隔符；其后字节仍留在 buf */
+        }
+        ssize_t n = recv(fd, buf + *filled, (size_t)(buf_sz - 1 - *filled), 0);
+        if (n <= 0) return (int)n;
+        *filled += (int)n;
+    }
+    return -1; /* 超过缓冲上限 */
+}
+```
 
 ---
 
@@ -260,7 +303,7 @@ TCP 保证字节可靠、有序到达；应用协议须另行解决字节如何�
 
 ## 10. 参考文献
 
-[^rfc9293]: E. Eddy (Ed.), *Transmission Control Protocol (TCP)*, RFC 9293, 2022（byte-stream；§3.7 Segmentation；PSH 非 record marker）. https://www.rfc-editor.org/rfc/rfc9293 。
+[^rfc9293]: W. Eddy (Ed.), *Transmission Control Protocol (TCP)*, RFC 9293, 2022（byte-stream；§3.7 Segmentation；PSH 非 record marker）. https://www.rfc-editor.org/rfc/rfc9293 。
 
 [^tcp7]: Linux man-pages, *tcp(7)*. https://man7.org/linux/man-pages/man7/tcp.7.html 。
 
@@ -280,10 +323,12 @@ TCP 保证字节可靠、有序到达；应用协议须另行解决字节如何�
 
 [^http11]: R. Fielding et al., *HTTP/1.1*, RFC 9112, 2022. https://www.rfc-editor.org/rfc/rfc9112 。
 
-[^http2]: M. Belshe et al., *HTTP/2*, RFC 7540, 2015. https://www.rfc-editor.org/rfc/rfc7540 。
+[^http2]: M. Thomson & C. Benfield, Eds., *HTTP/2*, RFC 9113, 2022（废止 RFC 7540）. https://www.rfc-editor.org/rfc/rfc9113 。帧头仍为 9 字节，含长度与流标识。
 
 [^resp]: Redis Ltd., *RESP protocol spec*. https://redis.io/docs/latest/develop/reference/protocol-spec/ 。
 
 [^unp]: W. R. Stevens, B. Fenner & A. M. Rudoff, *UNIX Network Programming, Volume 1*, 3rd ed., Addison-Wesley。
+
+[^sock-framing]: 深度Linux · 往事敬秋风，*吃透 TCP Socket底层，面试追问不再慌*，2026-10-30。https://mp.weixin.qq.com/s/AMyQXdnpPsUnQaRqp1df7A 。定长与分隔符的教学示意、以及「HTTP 正文不靠 `\r\n\r\n` 定界」的纠正据此收入；原文长度前缀示例未循环处理短写，生产写法以本文 §6 为准。套接字生命周期见 [16a](./16a-tcp-ip-illustrated-treatise.md)。
 
 **声明：** 本文论述应用层消息分帧，非内核调参手册。行为以当期 RFC 与系统手册为准。

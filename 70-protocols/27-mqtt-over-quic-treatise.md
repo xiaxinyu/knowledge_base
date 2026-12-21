@@ -12,7 +12,7 @@
 
 ## 摘要
 
-TCP 在有线与数据中心长期成立的假设——**丢包多半意味着拥塞**——在移动与蜂窝链路上经常不成立：丢包更常来自衰减、切换与干扰。MQTT 跑在 TCP（及 TCP+TLS）上时，弱网会放大三重结构代价：地址一变就要重建连接与应用会话；单一有序字节流造成传输层队头阻塞；连接生死由内核超时主导，应用发现偏慢。QUIC 在 UDP 上提供多路可靠流、内置 TLS 1.3 级加密、连接迁移与更短握手——既是 HTTP/3 的底层，也被用来承载 MQTT。产业落地以 **单 Stream 映射一条 MQTT 连接** 为主；OASIS MQTT TC 上 *MQTT over QUIC — Single Stream Mode* 仍是 Committee Note **草案**（2026 年已有 Draft 1–3 审阅），不是已定稿的 MQTT 新大版本。多 Stream 可隔离控制流与高低频数据，但映射规则、互操作与部分实现的会话恢复仍有边界。选型先问三句：路径是否允许 UDP？失联窗口与重连风暴是否真是瓶颈？会话恢复靠 MQTT Session 参数，还是还指望传输层迁移？
+TCP 在有线与数据中心长期成立的假设——**丢包多半意味着拥塞**——在移动与蜂窝链路上经常不成立：丢包更常来自衰减、切换与干扰。MQTT 跑在 TCP（及 TCP+TLS）上时，弱网会放大三重结构代价：地址一变就要重建连接与应用会话；单一有序字节流造成传输层队头阻塞；连接生死由内核超时主导，应用发现偏慢。QUIC 在 UDP 上提供多路可靠流、内置 TLS 1.3 级加密、连接迁移与更短握手——既是 HTTP/3 的底层，也被用来承载 MQTT。产业落地以 **单 Stream 映射一条 MQTT 连接** 为主；OASIS MQTT TC 上 *MQTT over QUIC — Single Stream Mode* 仍是 Committee Note **草案**（公开稿已到 2026-09-24 的 Draft 04，仍未批准），不是已定稿的 MQTT 新大版本。多 Stream 可隔离控制流与高低频数据，但映射规则、互操作与部分实现的会话恢复仍有边界。选型先问三句：路径是否允许 UDP？失联窗口与重连风暴是否真是瓶颈？会话恢复靠 MQTT Session 参数，还是还指望传输层迁移？
 
 **关键词：** MQTT；QUIC；Connection ID；连接迁移；队头阻塞；0-RTT；Stream；Keep Alive；Session；弱网；车联网
 
@@ -90,7 +90,7 @@ TCP 在有线与数据中心长期成立的假设——**丢包多半意味着�
 ### 1.2 边界
 
 1. **本文写协议机理与选型边界，不是某一云厂商的操作手册。** 端口、SDK、计费以当时产品文档为准。  
-2. **「MQTT over QUIC」在 OASIS 侧以 Committee Note 草案推进**（*Single Stream Mode*，2026 年 Draft 1–3 审阅中），**不是**已批准的 MQTT 新大版本；互操作以实现与测试矩阵为准。[^oasis-quic]  
+2. **「MQTT over QUIC」在 OASIS 侧以 Committee Note 草案推进**（*Single Stream Mode*，公开稿已到 2026-09-24 的 Draft 04，仍未批准），**不是**已批准的 MQTT 新大版本；互操作以实现与测试矩阵为准。[^oasis-quic]  
 3. **单 Stream 映射 ≠ 多主题已无队头阻塞。** 一流上的 MQTT 包序仍在；多 Stream 才谈业务级隔离。  
 4. **连接迁移是 RFC 9000 能力，不是每个 Broker / SDK 的已交付清单。** 路径验证、CID 轮换、NAT、中间盒与产品开关都会卡住。  
 5. **实现成熟度参差。** 例如 EMQX 文档仍写明：多 Stream 路径下会话状态保留、QoS 1/2 流中断后的消息状态，尚有明确限制——「开了 QUIC」≠「MQTT Session 行为已与 TCP 路径完全等价」。[^emqx-limit]  
@@ -224,7 +224,7 @@ flowchart TB
 
 ### 6.2 单 Stream：今日主流
 
-产业与标准化讨论里，**单双向 Stream 承载一条 MQTT 连接**是当前主路径：实现简单、保序与现有 MQTT 一致，先吃到握手、迁移、用户态恢复等传输红利。OASIS MQTT TC 上 *MQTT over QUIC — Single Stream Mode* Committee Note 草案（不修改 MQTT 包格式；2026 年 Draft 1–3 审阅中）正是这一路径的正式化尝试——**定稿与否以 TC 为准，正文不将其写成已批准标准**。[^oasis-quic]
+产业与标准化讨论里，**单双向 Stream 承载一条 MQTT 连接**是当前主路径：实现简单、保序与现有 MQTT 一致，先吃到握手、迁移、用户态恢复等传输红利。OASIS MQTT TC 上 *MQTT over QUIC — Single Stream Mode* Committee Note 草案（不修改 MQTT 包格式；公开稿已到 2026-09-24 的 Draft 04，仍未批准）正是这一路径的正式化尝试——**定稿与否以 TC 为准，正文不将其写成已批准标准**。[^oasis-quic]
 
 ```text
   QUIC Connection（CID）
@@ -380,7 +380,7 @@ EMQX 自 5.0 实验引入、5.1 起将含多 Stream 的 MQTT over QUIC 视为 ge
 
 [^mqtt5]: OASIS *MQTT Version 5.0*. Clean Start、Session Expiry Interval、Keep Alive 等会话与活性机制。Session 可跨越多次 Network Connection，但仍依赖及时重连。
 
-[^oasis-quic]: OASIS MQTT TC：*MQTT over QUIC — Single Stream Mode* Committee Note 草案。公开轨迹包括 2026-05 Draft 1 上传、GitHub `oasis-tcs/mqtt` 贡献区合并，以及 2026-08 前后 Draft 3 审阅请求（如 PR #133）。**Committee Note 经 TC 全多数票批准后方为正式 CN；本文写作时仍按草案处理，不表述为已批准国际标准。**
+[^oasis-quic]: OASIS MQTT TC：*MQTT over QUIC — Single Stream Mode* Committee Note 草案。公开轨迹包括 2026-05 Draft 1 上传、GitHub `oasis-tcs/mqtt` 贡献区合并、2026-08 Draft 03，以及仓库中的 **Committee Note Draft 04（2026-09-24）**。https://github.com/oasis-tcs/mqtt/blob/main/contributions/EMQX/mqtt-over-quic-cn/mqtt_over_quic_single_stream_CN_1.md 。**Committee Note 经 TC 批准后方为正式 CN；截至 2026-12 的公开材料仍按草案处理，不表述为已批准国际标准。**
 
 [^emqx-quic]: EMQX 文档：*MQTT over QUIC* 介绍与 Features（单 / 多 Stream、回落 TCP、控制流与数据流分工、按主题 / QoS 映射、流内保序、连接迁移叙述等）。*What's New*（5.1）：5.0 实验引入，5.1 起视为 generally available。细节随版本变化。
 

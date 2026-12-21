@@ -20,28 +20,28 @@
 
 - [摘要](#摘要)
 - [0. 导读](#0-导读)
-  - [0.1 四件事：认证 · 授权 · 账号 · 审计](#0-1-四件事认证-授权-账号-审计)
-  - [0.2 角色](#0-2-角色)
-  - [0.3 IAM 里有什么](#0-3-iam-里有什么)
-  - [0.4 按问题选型](#0-4-按问题选型)
-  - [0.5 演进与关联](#0-5-演进与关联)
-  - [0.6 怎么读](#0-6-怎么读)
-  - [0.7 容易漏的几件事](#0-7-容易漏的几件事)
+  - [0.1 四件事：认证 · 授权 · 账号 · 审计](#01-四件事认证--授权--账号--审计)
+  - [0.2 角色](#02-角色)
+  - [0.3 IAM 里有什么](#03-iam-里有什么)
+  - [0.4 按问题选型](#04-按问题选型)
+  - [0.5 演进与关联](#05-演进与关联)
+  - [0.6 怎么读](#06-怎么读)
+  - [0.7 容易漏的几件事](#07-容易漏的几件事)
 - [1. 本地认证到跨系统需求](#1-本地认证到跨系统需求)
 - [2. 目录服务 LDAP](#2-目录服务-ldap)
   - [补注：LDAP 解决什么——以及它不是什么](#补注ldap-解决什么以及它不是什么)
 - [3. 单点登录 SSO](#3-单点登录-sso)
 - [4. CAS](#4-cas)
   - [补注：CAS 解决什么问题](#补注cas-解决什么问题)
-- [5. SAML 2.0](#5-saml-2-0)
+- [5. SAML 2.0](#5-saml-20)
   - [补注：SAML 与 OIDC 怎么选](#补注saml-与-oidc-怎么选)
-- [6. OpenID 2.0](#6-openid-2-0)
-- [7. OAuth 2.0](#7-oauth-2-0)
+- [6. OpenID 2.0](#6-openid-20)
+- [7. OAuth 2.0](#7-oauth-20)
   - [补注：OAuth 模式深讲——解决什么、用在哪、今日是否还能用](#补注oauth-模式深讲解决什么用在哪今日是否还能用)
 - [8. OpenID Connect](#8-openid-connect)
   - [补注：标准 OIDC 案例（企业与 SaaS）](#补注标准-oidc-案例企业与-saas)
 - [9. JWT](#9-jwt)
-  - [补注：Access · ID · Refresh——各解决什么问题](#补注access-id-refresh各解决什么问题)
+  - [补注：Access · ID · Refresh——各解决什么问题](#补注access--id--refresh各解决什么问题)
 - [10. SCIM](#10-scim)
   - [补注：SCIM 解决什么问题](#补注scim-解决什么问题)
 - [11. RBAC](#11-rbac)
@@ -57,25 +57,25 @@
   - [13.7 常见误配](#137-常见误配)
   - [13.8 适用边界](#138-适用边界)
 - [14. 选型与安全基线](#14-选型与安全基线)
-  - [14.1 协议与合同对照](#14-1-协议与合同对照)
-  - [14.2 目录、供给与授权模型](#14-2-目录供给与授权模型)
-  - [14.3 产品与部署地图](#14-3-产品与部署地图)
-  - [14.4 安全基线（学习用清单）](#14-4-安全基线学习用清单)
-  - [14.5 建议学习顺序](#14-5-建议学习顺序)
+  - [14.1 协议与合同对照](#141-协议与合同对照)
+  - [14.2 目录、供给与授权模型](#142-目录供给与授权模型)
+  - [14.3 产品与部署地图](#143-产品与部署地图)
+  - [14.4 安全基线（学习用清单）](#144-安全基线学习用清单)
+  - [14.5 建议学习顺序](#145-建议学习顺序)
 - [15. 厂商实战](#15-厂商实战)
-  - [15.1 先分清两条产品线](#15-1-先分清两条产品线)
-  - [15.2 Microsoft（Entra ID / Microsoft 365 认证）](#15-2-microsoftentra-id--microsoft-365-认证)
-    - [15.2.1 名字怎么叠：Office 365 · Microsoft 365 · Entra](#15-21-名字怎么叠office-365--microsoft-365--entra)
-    - [15.2.2 员工登录时实际发生了什么](#15-22-员工登录时实际发生了什么)
-    - [15.2.3 认证因素与 Microsoft Authenticator](#15-23-认证因素与-microsoft-authenticator)
-    - [15.2.4 谁强制 MFA：Security defaults 与 Conditional Access](#15-24-谁强制-mfasecurity-defaults-与-conditional-access)
-    - [15.2.5 和你们 Keycloak 栈怎么叠](#15-25-和你们-keycloak-栈怎么叠)
-    - [15.2.6 应用注册与 Authorize URL（开发侧）](#15-26-应用注册与-authorize-url开发侧)
-  - [15.3 Google](#15-3-google)
-  - [15.4 腾讯（微信 · QQ · 云上身份）](#15-4-腾讯微信-qq-云上身份)
-  - [15.5 阿里（支付宝 · 云 IDaaS）](#15-5-阿里支付宝-云-idaas)
-  - [15.6 字节（抖音 · 飞书）](#15-6-字节抖音-飞书)
-  - [15.7 对照总表与动手入口](#15-7-对照总表与动手入口)
+  - [15.1 先分清两条产品线](#151-先分清两条产品线)
+  - [15.2 Microsoft（Entra ID / Microsoft 365 认证）](#152-microsoftentra-id--microsoft-365-认证)
+    - [15.2.1 名字怎么叠：Office 365 · Microsoft 365 · Entra](#1521-名字怎么叠office-365--microsoft-365--entra)
+    - [15.2.2 员工登录时实际发生了什么](#1522-员工登录时实际发生了什么)
+    - [15.2.3 认证因素与 Microsoft Authenticator](#1523-认证因素与-microsoft-authenticator)
+    - [15.2.4 谁强制 MFA：Security defaults 与 Conditional Access](#1524-谁强制-mfasecurity-defaults-与-conditional-access)
+    - [15.2.5 和你们 Keycloak 栈怎么叠](#1525-和你们-keycloak-栈怎么叠)
+    - [15.2.6 应用注册与 Authorize URL（开发侧）](#1526-应用注册与-authorize-url开发侧)
+  - [15.3 Google](#153-google)
+  - [15.4 腾讯（微信 · QQ · 云上身份）](#154-腾讯微信--qq--云上身份)
+  - [15.5 阿里（支付宝 · 云 IDaaS）](#155-阿里支付宝--云-idaas)
+  - [15.6 字节（抖音 · 飞书）](#156-字节抖音--飞书)
+  - [15.7 对照总表与动手入口](#157-对照总表与动手入口)
 - [本章要点](#本章要点)
 - [结束语](#结束语)
 - [参考文献](#参考文献)
@@ -197,7 +197,7 @@ flowchart TB
 
 ### 0.6 怎么读
 
-- **现网（Keycloak + Entra/M365）：** [§13](#13-keycloak)（Brokering、Client、token 角色、接 Entra）→ [§15.2](#15-2-microsoftentra-id--microsoft-365-认证)（员工认证与 Authenticator）→ 必要时回 §7～9、§11。  
+- **现网（Keycloak + Entra/M365）：** [§13](#13-keycloak)（Brokering、Client、token 角色、接 Entra）→ [§15.2](#152-microsoftentra-id--microsoft-365-认证)（员工认证与 Authenticator）→ 必要时回 §7～9、§11。  
 - **按协议演进：** §1→§12，再进 §13 / §15。  
 - **安全清单：** §14.4。
 
@@ -547,13 +547,15 @@ OpenID的理念非常先进，他幻想着所有厂家之间都保持着足够�
 
 ## 7. OAuth 2.0
 
+> **先校正：** OAuth 2.0 是**授权**框架，让第三方在用户许可下拿到有范围、有期限的访问令牌；它本身不负责证明「你是谁」。登录身份由 OpenID Connect 补上（§8）。下面前几段保留二手综述的历史口吻，其中「用户验证」「微信登录」容易把授权写成认证；现行口径以本节补注和 RFC 6749 / RFC 9700 为准。
+
 **百度百科：** OAuth2.0是OAuth协议的延续版本，但不向前兼容OAuth 1.0(即完全废止了OAuth1.0)。 OAuth 2.0关注客户端开发者的简易性。要么通过组织在资源拥有者和HTTP服务商之间的被批准的交互动作代表用户，要么允许第三方应用代表用户获得访问的权限。同时为Web应用，桌面应用和手机，和起居室设备提供专门的认证流程。2012年10月，OAuth 2.0协议正式发布为RFC 6749 [1] 。
 
 OAuth（开放授权）是一个开放标准，允许用户让第三方应用访问该用户在某一网站上存储的私密的资源（如照片，视频，联系人列表），而无需将用户名和密码提供给第三方应用。OAuth允许用户提供一个令牌，而不是用户名和密码来访问他们存放在特定服务提供者的数据。每一个令牌授权一个特定的网站（例如，视频编辑网站）在特定的时段（例如，接下来的2小时内）内访问特定的资源（例如仅仅是某一相册中的视频）。这样，OAuth允许用户授权第三方网站访问他们存储在另外的服务提供者上的信息，而不需要分享他们的访问许可或他们数据的所有内容。
 
 OAuth2.0很可能是下一代的“用户验证和授权”标准。现在百度开放平台，腾讯开放平台等大部分的开放平台都是使用的OAuth 2.0协议作为支撑。
 
-简单说OAuth2是一种授权框架，提供了一套详细的授权机制。应用于三方系统的登录认证，比如我们常用的微信登陆、支付宝登录。
+简单说，OAuth 2 是一种授权框架，提供了一套详细的授权机制。微信登录、支付宝登录这类场景，通常是在 OAuth 授权之上再取回用户身份；单靠访问令牌，并不等于完成了认证。
 
 一般包含这样一个过程：
 
@@ -771,7 +773,7 @@ sequenceDiagram
 
 **动手：**  
 1. **Keycloak（自建）：** Realm → Client → 授权码 + PKCE，见 [§13](#13-keycloak)。  
-2. **Entra（云）：** App registration → MSAL / 授权码 + PKCE；读懂 Portal 级 Authorize URL 见 [§15.2](#15-2-microsoftentra-id--microsoft-365-认证)。  
+2. **Entra（云）：** App registration → MSAL / 授权码 + PKCE；读懂 Portal 级 Authorize URL 见 [§15.2](#152-microsoftentra-id--microsoft-365-认证)。  
 两端都用 [jwt.io](https://jwt.io/) 或库解析 `id_token` 的 `iss` / `sub` / `aud` / `exp`。
 
 
@@ -1120,7 +1122,7 @@ sequenceDiagram
 | **Identity Brokering** | 认证发生在外部 OIDC/SAML/社交 IdP；Keycloak 当中间 IdP |
 | **User Federation** | Keycloak 直连 LDAP/AD 等用户存储校验账密、同步用户 |
 
-行业常见落地（自研多系统 + 公司已用 Microsoft 365）：业务 Client → Keycloak（Broker）→ **Microsoft Entra ID**；Outlook/Teams 仍直连 Entra，不经 Keycloak。步骤见 [§13.6](#136-对接-microsoft-entra-id--microsoft-365)；微软侧认证见 [§15.2](#15-2-microsoftentra-id--microsoft-365-认证)。
+行业常见落地（自研多系统 + 公司已用 Microsoft 365）：业务 Client → Keycloak（Broker）→ **Microsoft Entra ID**；Outlook/Teams 仍直连 Entra，不经 Keycloak。步骤见 [§13.6](#136-对接-microsoft-entra-id--microsoft-365)；微软侧认证见 [§15.2](#152-microsoftentra-id--microsoft-365-认证)。
 
 ### 13.3 OIDC 端点
 
@@ -1370,7 +1372,7 @@ flowchart TB
 
 ### 14.5 建议学习顺序
 
-与 [§0.6](#06-建议怎么读--练什么) 一致。最短路径：
+与 [§0.6](#06-怎么读) 一致。最短路径：
 
 1. §0 导读 → OAuth 补注 → OIDC → JWT 补注 → §14.4  
 2. §15：一家标准 OIDC +（可选）一家开放平台，走通注册 → redirect → code → token  
