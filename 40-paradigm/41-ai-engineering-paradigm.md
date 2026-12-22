@@ -10,7 +10,7 @@ AI 降低「写出代码」的边际成本，但若协作方式、验证机制�
 
 > **真正的问题不是「个人能不能变快」——答案已经足够清楚；而是：个人变快之后，组织有没有新的协作方式、验证机制与治理边界来承接这种变化？**
 
-**40-paradigm 系列导读：** 上游见 [40](./40-unix-agent-stateless-philosophy.md) 工具为何要职责明确、可组合；先问「加速的是偶然还是本质」见 [47](./47-no-silver-bullet-ai-essential-difficulty-philosophy.md)；下游见 [42](./42-agentic-sre-operations-playbook.md) 运维如何压缩可验证的恢复时间，以及 [44](./44-agentic-ops-frontier-treatise.md) Agentic Ops 产业前沿；协作机制见 [45](./45-agent-teams-collaboration-treatise.md)。横切镜片见 [43](./43-entropy-complex-systems-philosophy.md)：提效若只压效率维，熵会泄到评审、联调与治理——本文的 5+2 就是在给那些接熵的维度补结构。
+**40-paradigm 系列导读：** 上游见 [40](./40-unix-agent-stateless-philosophy.md) 工具为何要职责明确、可组合；先问「加速的是偶然还是本质」见 [47](./47-no-silver-bullet-ai-essential-difficulty-philosophy.md)；代码变便宜后工程中心移到哪里见 [49](./49-ai-software-engineering-treatise.md)；下游见 [42](./42-agentic-sre-operations-playbook.md) 运维如何压缩可验证的恢复时间，以及 [44](./44-agentic-ops-frontier-treatise.md) Agentic Ops 产业前沿；协作机制见 [45](./45-agent-teams-collaboration-treatise.md)。横切镜片见 [43](./43-entropy-complex-systems-philosophy.md)：提效若只压效率维，熵会泄到评审、联调与治理——本文的 5+2 就是在给那些接熵的维度补结构。
 
 ## 摘要
 
@@ -28,7 +28,7 @@ AI 降低「写出代码」的边际成本，但若协作方式、验证机制�
 3. [What：5+2 新范式——用新的生产关系承接新的生产力](#3-what52-新范式用新的生产关系承接新的生产力)
 4. [新角色：从 Developer 到 Builder](#4-新角色从-developer-到-builder)
 5. [新组织：FDE、产品、平台三层协同](#5-新组织fde产品平台三层协同)
-6. [新工艺：四大闭环 + 两个底座](#6-新工艺四大闭环-两个底座)
+6. [新工艺：四大闭环 + 两个底座](#6-新工艺四大闭环--两个底座)
 7. [新流程：代码与能力在三层流动](#7-新流程代码与能力在三层流动)
 8. [新资产：从文件堆叠到语义连接](#8-新资产从文件堆叠到语义连接)
 9. [新工具：智能中枢与 Harness 工程](#9-新工具智能中枢与-harness-工程)
@@ -549,7 +549,7 @@ AI 时代软件工程的变革，不是「要不要用 AI」——答案已经�
 
 [^peng-2023]: Sida Peng, Eirini Kalliamvakou, Peter Cihon, Mert Demirer, [*The Impact of AI on Developer Productivity: Evidence from GitHub Copilot*](https://arxiv.org/abs/2302.06590), arXiv:2302.06590, 2023（受控实验：Copilot 组完成既定任务约快 55.8%）。另见 [GitHub Blog 摘要](https://github.blog/news-insights/research/research-quantifying-github-copilots-impact-on-developer-productivity-and-happiness/)。
 
-[^metr-2025]: METR, [*Measuring the Impact of Early-2025 AI on Experienced Open-Source Developer Productivity*](https://metr.org/blog/2025-07-10-early-2025-ai-experienced-os-dev-study/)（2025-07-10；资深维护者在自有大仓任务上使用 AI 约慢 19%，但主观仍感知更快）。
+[^metr-2025]: METR, [*Measuring the Impact of Early-2025 AI on Experienced Open-Source Developer Productivity*](https://metr.org/blog/2025-07-10-early-2025-ai-experienced-os-dev-study/)（2025-07-10；资深维护者在自有大仓任务上使用 AI 约慢 19%，但主观仍感知更快）。该页后来标注结果已过时。METR 于 [2026-02-24](https://metr.org/blog/2026-02-24-uplift-update/) 说明后续数据因选择效应只能提供弱信号，不宜把 early-2025 的 19% 当作 2026 年的现状。读法见 [49](./49-ai-software-engineering-treatise.md)。
 
 [^dora-2025]: DORA / Google Cloud, [*2025 DORA Report: State of AI-assisted Software Development*](https://cloud.google.com/blog/products/ai-machine-learning/announcing-the-2025-dora-report)（约 5,000 名从业者；AI 为放大器；吞吐↑与稳定性承压并存；高质量内部平台放大 AI 收益）。研究报告页：[research.google](https://research.google/pubs/dora-2025-state-of-ai-assisted-software-development-report/)。
 

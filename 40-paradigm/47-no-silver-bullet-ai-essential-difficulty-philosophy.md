@@ -225,6 +225,7 @@ AI 很适合加速原型与备选方案的**表达**；它不免除对接口、�
 | 篇 | 合读关系 |
 | -- | -------- |
 | [41](./41-ai-engineering-paradigm.md) | 本文辨认「加速了偶然」；彼文回答吞吐泄到组织何处、如何用 5+2 承接 |
+| [49](./49-ai-software-engineering-treatise.md) | 本质之难露出来之后，需求、约束、测试和评审具体守什么 |
 | [21](../20-architecture/enterprise/21-service-architecture-evolution.md) | 复杂度不会消失只会转移；偶然被 AI 移走后，复杂度涌向产品与治理 |
 | [43](./43-entropy-complex-systems-philosophy.md) | 压编码维，熵鼓到评审、合规与决策维 |
 | [50](../50-strategy/50-ai-industry-disruption-strategy.md) | 预测与生成变便宜 ≠ 自动好决策；护城河在数据与主流程 |
@@ -282,7 +283,7 @@ AI 很适合加速原型与备选方案的**表达**；它不免除对接口、�
 
 [^peng-2023]: Peng, Kalliamvakou, Cihon, Demirer, *The Impact of AI on Developer Productivity: Evidence from GitHub Copilot*, arXiv:2302.06590, 2023。受控实验：Copilot 组完成 JS HTTP Server 任务约快 55.8%（95% CI 约 21%–89%）。属任务层、偏合成设定。
 
-[^metr-2025]: Becker 等，METR, *Measuring the Impact of Early-2025 AI on Experienced Open-Source Developer Productivity*, 2025（arXiv:2507.09089；METR 博客 2025-07-10）。RCT：16 名资深维护者、246 项真实议题；允许 early-2025 前沿工具（主为 Cursor Pro + Claude 3.5/3.7 Sonnet）约慢 19%；事前预期快 24%，事后仍觉快约 20%。属成熟大仓快照；后续 late-2025 扩展研究因选择效应，作者提醒不宜过度外推。
+[^metr-2025]: Becker 等，METR, *Measuring the Impact of Early-2025 AI on Experienced Open-Source Developer Productivity*, 2025（arXiv:2507.09089；METR 博客 2025-07-10）。RCT：16 名资深维护者、246 项真实议题；允许 early-2025 前沿工具（主为 Cursor Pro + Claude 3.5/3.7 Sonnet）约慢 19%；事前预期快 24%，事后仍觉快约 20%。属成熟大仓快照。METR 在 [2026-02-24](https://metr.org/blog/2026-02-24-uplift-update/) 说明后续数据因选择效应只能提供弱信号，并认为不宜把 early-2025 结果直接当作当时现状。分层读法见 [49](./49-ai-software-engineering-treatise.md)。
 
 [^faros-2025]: Faros AI, *The AI Engineering Report 2025: The AI Productivity Paradox*（约 2025 年中；遥测约 1,255 团队 / 万余开发者）。高 AI 采用与更高任务吞吐（约 +21%）、更多合并 PR（约 +98%）相关；同时 PR 评审时间约 +91%、平均 PR 体积约 +154%、人均 bug 约 +9%；公司层交付指标难见同步改善。与 [41](./41-ai-engineering-paradigm.md) 引用一致，细节以报告原文为准。
 
