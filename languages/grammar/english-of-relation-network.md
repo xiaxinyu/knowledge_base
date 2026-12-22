@@ -1,9 +1,23 @@
+---
+title: "英语母语思维：把 *of* 看成一张关系网络"
+aliases:
+  - "68"
+  - "英语 of"
+  - "of 的用法"
+topics:
+  - "英语"
+  - "介词"
+  - "语法"
+  - "of"
+kind: treatise
+former_path: "60-languages/68-english-of-relation-network-treatise.md"
+---
 # 英语母语思维：把 *of* 看成一张关系网络
 
 > 不要再把 *of* 翻译成一个「的」。  
 > 母语者先认出两个事物，再用 *of* 把它们织进一张关系网。
 
-![教学示意 · 读 *of* 三步法](./assets/68-of-relation-network/06-three-step-read.svg)
+![教学示意 · 读 *of* 三步法](../assets/68-of-relation-network/06-three-step-read.svg)
 
 **图 1 · 三步法：** 圈 A → 圈 B → 判关系再译；*of* 是桥，不是「的」。  
 > **直接答案：**  
@@ -20,7 +34,7 @@
 | *the importance of family* | *importance* ↔ *family* | 抽象—对象 | 家庭的重要性 |
 | *a friend of mine* | *friend* ↔ *mine* | 人际圈子 | 我的一个朋友 |
 
-合读 [61](./61-english-prepositions-relational-logic-treatise.md)。出处见文末。
+合读 [61](english-prepositions.md)。出处见文末。
 
 ## 学习目标
 
@@ -41,7 +55,7 @@
 ## 目录
 
 0. [怎么读：三步法](#0-怎么读三步法)
-1. [为什么 *of* ≠「的」](#1-为什么-of--的)
+1. [为什么 *of* ≠「的」](#1-为什么-of-的)
 2. [容器 / 计量：*a cup of coffee*](#2-容器--计量a-cup-of-coffee)
 3. [整体 → 部分：*the roof of the house*](#3-整体--部分the-roof-of-the-house)
 4. [抽象 → 对象：*the fear of failure*](#4-抽象--对象the-fear-of-failure)
@@ -69,7 +83,7 @@
 2. *a bottle of water* → A=*bottle*，B=*water* → 容器—内容 → 「一瓶水」  
 3. *the fear of failure* → A=*fear*，B=*failure* → 抽象—对象 → 「对失败的恐惧」
 
-![四种关系 · 学习地图](./assets/68-of-relation-network/07-four-layers-map.svg)
+![四种关系 · 学习地图](../assets/68-of-relation-network/07-four-layers-map.svg)
 
 **图 2 · 四种关系型：** ①容器/计量 ②整体→部分 ③抽象→对象 ④人际圈子。后面 §2–5 各讲一块，不要一次背完。  
 ---
@@ -78,7 +92,7 @@
 
 **本节学什么：** 中文「的」太万能；英语 *of* 每次只拴 A 与 B。先塞「的」，会译出「咖啡的杯子」这种错句。
 
-![概念图 · *of* 是关系网络](./assets/68-of-relation-network/00-cover-of-network.png)
+![概念图 · *of* 是关系网络](../assets/68-of-relation-network/00-cover-of-network.png)
 
 #### 讲解
 
@@ -138,7 +152,7 @@
 
 它告诉听者：我们现在讨论的这个 *cup*，与 *coffee* 存在一种特定的关联。
 
-![容器—内容桥](./assets/68-of-relation-network/03-cup-of-coffee-bridge.svg)
+![容器—内容桥](../assets/68-of-relation-network/03-cup-of-coffee-bridge.svg)
 
 **图 3 · 容器—内容：** *cup* —*of*— *coffee*；桥两端是两样东西。  
 再看：
@@ -192,7 +206,7 @@
 
 **本节学什么：** 左边是部位 / 位置，右边是整栋建筑或大场景。没有右边，左边说不清。
 
-![概念图 · *of* → 关系网络](./assets/68-of-relation-network/01-whole-to-part.png)
+![概念图 · *of* → 关系网络](../assets/68-of-relation-network/01-whole-to-part.png)
 
 #### 讲解
 
@@ -222,7 +236,7 @@
 
 > **出版校对：** 「入口」的常用固定搭配是 *entrance **to***（Oxford）；本节讲「位置需要大场景」仍成立。整体—部分用 *of* 的稳例见 *the middle of the room* / *the roof of the house*。
 
-![整体 → 局部](./assets/68-of-relation-network/04-whole-part-attention.svg)
+![整体 → 局部](../assets/68-of-relation-network/04-whole-part-attention.svg)
 
 **图 4 · 注意力移动：** 整栋房子 → 屋顶 → 窗 → 把手；左边写焦点，右边写大场景。  
 *of* 前面经常是你正在关注的部分，*of* 后面则告诉你，这个部分属于哪个整体，或者依附于哪个参照对象。
@@ -369,7 +383,7 @@
 
 **本节学什么：** 看到 *of* 不要问「等于哪个中文」；自上而下勾选关系型，再翻译。
 
-![概念图 · 不要翻译，要看关系](./assets/68-of-relation-network/02-relation-network.png)
+![概念图 · 不要翻译，要看关系](../assets/68-of-relation-network/02-relation-network.png)
 
 #### 讲解
 
@@ -401,7 +415,7 @@
 
 它是整体与部分？容器与内容？人物与关系？事物与属性？还是抽象概念与具体对象？
 
-![五种关系型](./assets/68-of-relation-network/05-five-relation-types.svg)
+![五种关系型](../assets/68-of-relation-network/05-five-relation-types.svg)
 
 **图 5 · 关系型一览：** 写作 / 考试前扫一眼；细则回 §2–5。  
 真正的英语母语思维，不是记住一个介词对应多少个中文意思，而是学会用介词把世界上的事物、人物、事件和抽象概念组织成一张关系网络。
@@ -467,7 +481,7 @@
 | *of* | [Oxford](https://www.oxfordlearnersdictionaries.com/definition/english/of) |
 | 属格 | [Cambridge · *'s* and *of*](https://dictionary.cambridge.org/grammar/british-grammar/nouns-possession-s-and-of) |
 | 介词总述 | [Cambridge · Prepositions](https://dictionary.cambridge.org/grammar/british-grammar/prepositions_2) |
-| 本域总章 | [61](./61-english-prepositions-relational-logic-treatise.md) |
+| 本域总章 | [61](english-prepositions.md) |
 
 ---
 
@@ -504,9 +518,9 @@
 | 项 | 说明 |
 |----|------|
 | 文件 | `68-english-of-relation-network-treatise.md` |
-| 目录 | `60-languages/` · 配图 `assets/68-of-relation-network/` |
+| 目录 | `languages/` · 配图 `assets/68-of-relation-network/` |
 | 材料 | [莎士比亚鸭](https://mp.weixin.qq.com/s/z1NbIBrYskr9hCaiEYJofw)（论述与例句编入正文） |
-| 放置 | **独立 `68`**：介词总论见 [61](./61-english-prepositions-relational-logic-treatise.md)；本文专攻 *of* |
+| 放置 | **独立 `68`**：介词总论见 [61](english-prepositions.md)；本文专攻 *of* |
 | 配图 | 概念图 `00`–`02`；教学图 `03`–`07` |
 | 体裁 | **一篇** *of* 专论；每节「讲解 → 核对」，不是多篇并排粘贴 |
 

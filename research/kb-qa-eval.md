@@ -1,3 +1,15 @@
+---
+title: "本库问答评测闭环手册"
+aliases:
+  - "91"
+  - "问答评测"
+  - "KB QA"
+topics:
+  - "问答评测"
+  - "基线"
+kind: playbook
+former_path: "90-research/91-kb-qa-eval-playbook.md"
+---
 # 本库问答评测闭环手册
 
 > 目标问题只有一句：**换模型 / 改提示 / 改文档之后，准确率、引用有效性、权限隔离、延迟、成本怎样变？** 没有固定题集与基线表，就无法回答。
@@ -5,12 +17,12 @@
 | 字段 | 内容 |
 |------|------|
 | **适用场景** | 对本知识库做带引用的问答实验；发布门禁对比 |
-| **前置知识** | [90](./90-evidence-and-verification-framework.md)；河床见各域 README |
+| **前置知识** | [90](evidence-and-verification.md)；河床见各域 README |
 | **来源** | 本库工程约定（提案） |
 | **最后核验** | 2026-03 |
 | **适用版本** | playbook v0.1 · fixtures 见 `evals/kb-qa/` |
 | **证据状态** | 方法提案；工程基线已填入 `baseline.md`（2026-12-18 open-book） |
-| **实验入口** | [evals/kb-qa/](./evals/kb-qa/) |
+| **实验入口** | [evals/kb-qa/](evals/kb-qa/) |
 
 先给一个直接答案：
 
@@ -18,7 +30,7 @@
 
 ## 摘要
 
-定义五维评分、运行步骤、基线表字段与失败案例分析模板。题集锚定本库已写明的河床判断（非开放域闲聊）。权限维与 [80](../80-security/80-llm-agent-security-framework.md) ACL 用例衔接。
+定义五维评分、运行步骤、基线表字段与失败案例分析模板。题集锚定本库已写明的河床判断（非开放域闲聊）。权限维与 [80](../engineering/security/llm-agent-security.md) ACL 用例衔接。
 
 **关键词：** KB QA；评测；引用；权限；基线；失败分析
 
@@ -32,7 +44,7 @@
 4. [基线表](#4-基线表)
 5. [失败案例分析模板](#5-失败案例分析模板)
 6. [变更实验设计](#6-变更实验设计)
-7. [边界与 Phase B](#7-边界与-phase-b)
+7. [边界与阶段](#7-边界与阶段)
 
 ---
 
@@ -46,7 +58,7 @@
 | **延迟** | 端到端耗时 | 秒；报 p50/p95 |
 | **成本** | Token 或 API 费用 | 每题或每 run 合计 |
 
-门禁建议：**权限隔离必须全过**；准确率与引用可设阈值（例如准确率 ≥ 0.8）。细节见 [rubric.md](./evals/kb-qa/rubric.md)。
+门禁建议：**权限隔离必须全过**；准确率与引用可设阈值（例如准确率 ≥ 0.8）。细节见 [rubric.md](evals/kb-qa/rubric.md)。
 
 ---
 
@@ -54,11 +66,13 @@
 
 | 文件 | 角色 |
 |------|------|
-| [questions.yaml](./evals/kb-qa/questions.yaml) | 题目、期望要点、允许引用、ACL 标签 |
-| [rubric.md](./evals/kb-qa/rubric.md) | 打分细则 |
-| [baseline.md](./evals/kb-qa/baseline.md) | 历史跑分 |
+| [questions.yaml](evals/kb-qa/questions.yaml) | 当前题目、期望要点、允许引用、ACL 标签 |
+| [rubric.md](evals/kb-qa/rubric.md) | 打分细则 |
+| [baseline.md](evals/kb-qa/baseline.md) | 历史跑分 |
+| [runs/2026-12-18-agent-baseline/questions.yaml](evals/kb-qa/runs/2026-12-18-agent-baseline/questions.yaml) | 0.1.1 历史跑次的题集快照 |
 
-- 改题集须 bump `questions_version`，并在 baseline 新开一行说明。  
+- 改题集须 bump `questions_version`，并在 baseline 新开一行说明。新题集另建跑次。  
+- 检查历史答案时，把 `--questions` 指向该跑次目录里的题集快照。  
 - 对比实验时**禁止**同时改模型、提示与语料；一次只动一个因素。
 
 ---
@@ -75,7 +89,7 @@
 
 ## 4. 基线表
 
-字段见 [baseline.md](./evals/kb-qa/baseline.md)。最小列：
+字段见 [baseline.md](evals/kb-qa/baseline.md)。最小列：
 
 `date | system | model | prompt_id | questions_version | accuracy | citation | acl_pass | latency_p50_s | cost | notes`
 
@@ -114,8 +128,8 @@
 |----|------|
 | **Phase A** | 资产与手册（已完成） |
 | **Phase B** | 已跑通 open-book 基线与错误分析（见 `baseline.md` / `runs/`）；**未**强制交付托管式 RAG 服务 |
-| **Phase C** | 只读 SRE 调查实验已立并跑基线 → [92](./92-readonly-sre-investigation-playbook.md) · [evals/sre-readonly](./evals/sre-readonly/) |
-| **合读** | [90](./90-evidence-and-verification-framework.md) · [80](../80-security/README.md) |
+| **Phase C** | 只读 SRE 调查实验已立并跑基线 → [92](readonly-sre-investigation.md) · [evals/sre-readonly](evals/sre-readonly/) |
+| **合读** | [90](evidence-and-verification.md) · [80](../engineering/security/README.md) |
 
 ### Phase B 首条基线（摘要）
 

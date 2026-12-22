@@ -1,3 +1,15 @@
+---
+title: "证据与核验：分级、流程与标准引用"
+aliases:
+  - "90"
+  - "证据核验"
+  - "证据分级"
+topics:
+  - "证据核验"
+  - "引用"
+kind: framework
+former_path: "90-research/90-evidence-and-verification-framework.md"
+---
 # 证据与核验：分级、流程与标准引用
 
 > 知识库的可信度不取决于文笔，而取决于读者能否分清：**已证实、实验观察、厂商声明、教学比喻、个人预测**。引用标准名称不等于系统已合规。
@@ -10,7 +22,7 @@
 | **最后核验** | 2026-03 |
 | **适用版本** | 本框架 v0.1；所引标准以文内「适用版本」行为准 |
 | **证据状态** | 方法提案；分级标签供全库逐步采用 |
-| **实验入口** | [91](./91-kb-qa-eval-playbook.md) · [evals/kb-qa/](./evals/kb-qa/) |
+| **实验入口** | [91](kb-qa-eval.md) · [evals/kb-qa/](evals/kb-qa/) |
 
 先给一个直接答案：
 
@@ -18,7 +30,7 @@
 
 ## 摘要
 
-本文定义五级证据状态、核验最小流程、标准引用写法，并注明 OpenTelemetry GenAI 语义约定的仓库迁移注意事项。与 [80](../80-security/80-llm-agent-security-framework.md) 合读：安全控制同样需要可复现测试，不能只贴 OWASP 链接。
+本文定义五级证据状态、核验最小流程、标准引用写法，并注明 OpenTelemetry GenAI 语义约定的仓库迁移注意事项。与 [80](../engineering/security/llm-agent-security.md) 合读：安全控制同样需要可复现测试，不能只贴 OWASP 链接。
 
 **关键词：** 证据分级；核验；标准引用；OTel GenAI；评测
 
@@ -45,7 +57,7 @@
 | **教学比喻** | 帮助直觉，不可当物理/经济定律 | 「可类比为…（比喻）」 |
 | **个人预测** | 作者判断，未经检验 | 「作者预期…（预测）」 |
 
-同一段落可混用，但**判断句**旁必须能标出最高强度来源。禁止把教学比喻写成「必然」「绝对」「骗过物理定律」而不加标记——见 [52](../50-strategy/52-token-economics-treatise.md) 试点。
+同一段落可混用，但**判断句**旁必须能标出最高强度来源。禁止把教学比喻写成「必然」「绝对」「骗过物理定律」而不加标记——见 [52](../economy-society/token-economics.md) 试点。
 
 ---
 
@@ -62,7 +74,7 @@
 技术文发布前门禁建议：
 
 - 文首表「证据状态 / 最后核验 / 适用版本」已填  
-- 若声称可操作，有验证步骤或指向 [91](./91-kb-qa-eval-playbook.md) / [80](../80-security/80-llm-agent-security-framework.md) 回归集  
+- 若声称可操作，有验证步骤或指向 [91](kb-qa-eval.md) / [80](../engineering/security/llm-agent-security.md) 回归集  
 
 ---
 
@@ -109,4 +121,4 @@ GenAI 相关语义约定历史上可能出现在不同仓库或路径（如 expe
 |----|------|
 | **体裁** | framework |
 | **不做** | 不替代同行评审、渗透测试、法务合规意见 |
-| **合读** | [91](./91-kb-qa-eval-playbook.md) · [80](../80-security/README.md) · [conventions](../conventions.md) |
+| **合读** | [91](kb-qa-eval.md) · [80](../engineering/security/README.md) · [conventions](../conventions.md) |

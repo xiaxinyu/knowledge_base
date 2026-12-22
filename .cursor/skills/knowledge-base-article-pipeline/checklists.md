@@ -6,7 +6,7 @@
 
 - [ ] 输入覆盖范围已确认：正文、摘录、截断页和登录页未混淆。
 - [ ] 作者/日期/URL 据实写入文末「材料」；未编造；未堆字数/多行标题变体/头像。
-- [ ] 新建或并入理由明确；文件名冻结、空号与保留号已检查；落点理由写在交付说明，不进正文。
+- [ ] 新建或并入理由明确；主题目录、稳定文件名与本地保留稿已检查；落点理由写在交付说明，不进正文。
 - [ ] 论述/例句、宣传/收束和待核断言分开处理。
 - [ ] 成稿无默认全文第二份、无原推一级题对照、无体裁/路径/配图清单；归档附录仅在用户点名时。
 
@@ -46,7 +46,7 @@
 ## 只读检查器
 
 ```bash
-python3 .cursor/skills/knowledge-base-article-pipeline/scripts/check_article.py --root . 60-languages/63-english-sentence-elements-treatise.md
+python3 .cursor/skills/knowledge-base-article-pipeline/scripts/check_article.py --root . languages/grammar/english-sentence-elements.md
 ```
 
 可传多个文件；`--json` 输出结构化问题。退出码：`0` 无 error，`1` 有 error，`2` 输入/执行失败；warning 仍须人工判断。

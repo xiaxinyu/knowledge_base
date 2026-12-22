@@ -1,6 +1,23 @@
+---
+title: "Identity and Access · SSO / OAuth / OIDC / IAM"
+aliases:
+  - "28b"
+  - "身份与访问"
+  - "单点登录"
+  - "SSO"
+  - "OAuth"
+  - "OIDC"
+topics:
+  - "身份与访问"
+  - "单点登录"
+  - "OAuth"
+  - "OIDC"
+kind: treatise
+former_path: "70-protocols/28b-identity-access-treatise.md"
+---
 # Identity and Access · SSO / OAuth / OIDC / IAM
 
-> 身份与访问专论：目录、联邦登录、开放授权到可运营 IAM。合读 [28](./28-http-rpc-microservice-communication-treatise.md)、[28a](../20-architecture/edge/28a-haproxy-nginx-envoy-treatise.md)、[21](../20-architecture/enterprise/21-service-architecture-evolution.md)。协议域见 [README](./README.md)。
+> 身份与访问专论：目录、联邦登录、开放授权到可运营 IAM。合读 [28](../networking/microservice-communication.md)、[28a](../networking/haproxy-nginx-envoy.md)、[21](../architecture/service-architecture-evolution.md)。网络主题见 [网络](../networking/README.md)；证书见 [PKI](pki-trust-chain-digicert-g5.md)。
 
 **结论：** SSO 是目标；OAuth / OIDC / SAML / CAS 是合同；JWT 是令牌编码；LDAP / SCIM 管目录与供给；RBAC 管细权限；IAM / IDaaS 是产品拼装。新系统默认 **OIDC（授权码 + PKCE）**；存量企业常要 **SAML**；勿新做 Implicit / Password。
 
@@ -235,9 +252,9 @@ flowchart TB
 
 还有由运营商提供的 SIM / 网关类登录（取号、本机校验等）。下面两张是运营商侧确认交互的界面示例（非协议时序图）：
 
-![移动云盘登录确认口令示意](./assets/28b-identity-auth/00.png)
+![移动云盘登录确认口令示意](assets/28b-identity-auth/00.png)
 
-![SIM 卡发短信系统确认示意](./assets/28b-identity-auth/01.png)
+![SIM 卡发短信系统确认示意](assets/28b-identity-auth/01.png)
 
 这类能力常用来减少图形验证码；具体是「短信确认 / STK / 网关取号」因厂商而异，和后文 OAuth/OIDC **不是同一层协议**。
 
@@ -328,11 +345,11 @@ SpringBoot集成ldap：
 
 单点的架构中前端和后端代码都在一个项目中，对开发人员的开发、业务部署都带来了阻力，于是就出现了前后端分离模式，如下的前后端分离模式图：
 
-![前后端分离部署与请求路径（Nginx + 应用服务）](./assets/28b-identity-auth/02.png)
+![前后端分离部署与请求路径（Nginx + 应用服务）](assets/28b-identity-auth/02.png)
 
 前后端分离模式中出现了跨域问题，跨域使得浏览器和服务器数据交互受到阻碍，并且也无法获取Cookie中的sessionId了。如果想要通过Cookie和Session方式来实现登录认证，那么就要解决跨域问题，此时就有了跨域资源共享（CORS）。CORS的流程如下：
 
-![CORS 预检（OPTIONS）后再发真实请求](./assets/28b-identity-auth/03.png)
+![CORS 预检（OPTIONS）后再发真实请求](assets/28b-identity-auth/03.png)
 
 通过CORS解决了跨域问题之后，登录认证的方式继续使用Cookie和Session方式来完成。
 
@@ -355,11 +372,11 @@ SpringBoot集成ldap：
 
 CAS是开源的SSO方案中最有影响力的，在github上的热度非常高。
 
-![CAS 项目 GitHub 热度示意](./assets/28b-identity-auth/08.png)
+![CAS 项目 GitHub 热度示意](assets/28b-identity-auth/08.png)
 
 [CAS | Apereo](https://www.apereo.org/projects/cas)
 
-![Apereo CAS 项目页示意](./assets/28b-identity-auth/09.png)
+![Apereo CAS 项目页示意](assets/28b-identity-auth/09.png)
 
 ### 概念
 
@@ -369,7 +386,7 @@ CAS是开源的SSO方案中最有影响力的，在github上的热度非常高�
 
 ### 架构
 
-![CAS 产品架构：多协议前端 + 多种认证后端](./assets/28b-identity-auth/10.png)
+![CAS 产品架构：多协议前端 + 多种认证后端](assets/28b-identity-auth/10.png)
 
 > 配图画的是 **Apereo CAS 产品**：对上可讲 CAS / SAML / OAuth 等，对下接 LDAP、库、AD。这与「CAS **协议**＝票根 ST/TGT」要分开：协议是一种合同，产品常是多协议 IdP。
 
@@ -381,7 +398,7 @@ CAS客户端是一个软件包，可以与各种软件平台和应用程序集�
 
 ### 协议过程
 
-![CAS 浏览器 SSO：首次登录、同应用再访、第二应用免登（TGT/ST）](./assets/28b-identity-auth/11.png)
+![CAS 浏览器 SSO：首次登录、同应用再访、第二应用免登（TGT/ST）](assets/28b-identity-auth/11.png)
 
 ### 补注：CAS 解决什么问题
 
@@ -477,7 +494,7 @@ MUST perform the same validation tasks as `/p3/serviceValidate` and additionally
 
 > **读原文时注意：** 「两次重定向」是教学简化；产业默认常见组合是 **Redirect（去 IdP）+ POST（回 SP）**，详见本节补注。
 
-![SAML 2.0 SP 发起浏览器联邦示意](./assets/28b-identity-auth/15.png)
+![SAML 2.0 SP 发起浏览器联邦示意](assets/28b-identity-auth/15.png)
 
 > 配图为 SP 发起、浏览器中转的抽象步骤；回传断言在工程上多为 **HTTP-POST 到 ACS**（见补注），不限于两次 302。
 
@@ -579,7 +596,7 @@ OAuth2.0很可能是下一代的“用户验证和授权”标准。现在百度
 
 [微信开放平台 · 网站应用微信登录](https://developers.weixin.qq.com/doc/oplatform/Website_App/WeChat_Login/Wechat_Login.html)
 
-![微信开放平台：授权码 OAuth（code → access_token）](./assets/28b-identity-auth/05.png)
+![微信开放平台：授权码 OAuth（code → access_token）](assets/28b-identity-auth/05.png)
 
 1. 第三方发起微信授权登录请求，微信用户允许授权第三方应用后，微信会拉起应用或重定向到第三方网站（redirect_uri），并且带上授权临时票据 code 参数；
 
@@ -593,7 +610,7 @@ OAuth2.0很可能是下一代的“用户验证和授权”标准。现在百度
 
 [支付宝开放平台 · 授权登录相关文档](https://opendocs.alipay.com/open/01emu5)
 
-![支付宝：授权码换 token（alipay.system.oauth.token）](./assets/28b-identity-auth/06.png)
+![支付宝：授权码换 token（alipay.system.oauth.token）](assets/28b-identity-auth/06.png)
 
 #### 对照：GitHub OAuth（国际教材常用）
 
@@ -696,13 +713,13 @@ OpenID（认证）+ OAuth 2.0（授权）= OpenID Connect（认证+授权）。
 
 完整的协议包含以下部分，其中Core是最小核心：
 
-![OpenID Connect 规范族：Core 建在 OAuth / JWT 之上](./assets/28b-identity-auth/12.png)
+![OpenID Connect 规范族：Core 建在 OAuth / JWT 之上](assets/28b-identity-auth/12.png)
 
 > 官方结构图（2014）：Minimal=Core；下垫 OAuth 2.0 与 JWT/JWS/JWE——直接对应「OIDC ⊃ OAuth，JWT 是编码」。
 
 OpenID Connect Core 1.0规范定义了核心OpenID Connect功能：基于OAuth 2.0构建的身份验证，以及使用声明来传递有关最终用户的信息。它还描述了使用OpenID Connect时的安全和隐私注意事项。 核心步骤：
 
-![OIDC 抽象流程：RP ↔ 用户 ↔ OP（含 UserInfo）](./assets/28b-identity-auth/13.png)
+![OIDC 抽象流程：RP ↔ 用户 ↔ OP（含 UserInfo）](assets/28b-identity-auth/13.png)
 
 1、RP（接入的客户端 Relying Party）向OP（认证服务提供端 OpenID Provider）发送请求。
 
@@ -737,7 +754,7 @@ OpenID Connect 对 OAuth 2.0 进行的主要扩展是 ID 令牌数据结构（JW
 
 终端产品里常见的「用 Google / Apple / Facebook 继续」即联邦登录入口（底层多为 OAuth，Google/Apple 等常同时给 OIDC）：
 
-![TikTok 登录页的社交登录入口示例](./assets/28b-identity-auth/14.png)
+![TikTok 登录页的社交登录入口示例](assets/28b-identity-auth/14.png)
 
 > 这是 **RP 侧 UI**，不是 OIDC 报文图。Facebook/Twitter 按钮常见为 OAuth；Google/Apple 更接近标准 OIDC。标准协议步骤见上图 13 与下文补注时序。
 
@@ -833,7 +850,7 @@ base64 解码后：
 
 Cookie 和 Session、Cookie 和 Redis 都要服务端记「谁已登录」。有没有办法主要靠请求里的令牌认出用户？常见答案是 JWT。下图是原文配图：
 
-![JWT + Redis 跨服务校验示意](./assets/28b-identity-auth/07.png)
+![JWT + Redis 跨服务校验示意](assets/28b-identity-auth/07.png)
 
 > **配图说明：** 图题若叫「纯无状态」并不准确。图里 Server A 发 JWT 后写入 **Redis**，Server B 还要问 Redis「票还在不在」——这是 **JWT + 集中存储**（便于注销/黑名单），不是「只靠本地验签、服务端零存储」的纯无状态。纯无状态：只验签 + 查 `exp`；要立刻作废，才需要 Redis/黑名单/短寿命+刷新，如图所示。
 
@@ -872,7 +889,7 @@ SCIM 是一种用户和组管理的新兴标准，通常用于替代传统 LDAP 
 
 SCIM 2.0建立在一个对象模型上，所有SCIM对象都继承Resource，它有id、externalId和meta属性，RFC7643定义了扩展公共属性的User、Group 和 EnterpriseUser。
 
-![SCIM 资源模型：Resource → User / Group，User → EnterpriseUser](./assets/28b-identity-auth/16.png)
+![SCIM 资源模型：Resource → User / Group，User → EnterpriseUser](assets/28b-identity-auth/16.png)
 
 对资源的操作，SCIM提供了一套REST API，包含丰富但简单的操作集，支持从修改特定用户的特定属性到进行批量更新的所有内容。
 
@@ -925,9 +942,9 @@ RBAC是Role-Based Access Control的缩写，含义为基于角色的访问控制
 
 这三条规则之间，构成了一个用户→角色→权限的关系链，这个链上的任何一个环节出了问题，均无法完成正确的授权访问，这是 RBAC 模型的核心授权思路。用户、角色、权限是多对多；先看简图，再看带「分配 / 授权」关系的 E-R：
 
-![RBAC 用户—角色—权限（多对多）](./assets/28b-identity-auth/18.png)
+![RBAC 用户—角色—权限（多对多）](assets/28b-identity-auth/18.png)
 
-![RBAC 角色分配与角色授权（E-R）](./assets/28b-identity-auth/19.png)
+![RBAC 角色分配与角色授权（E-R）](assets/28b-identity-auth/19.png)
 
 **为了满足业务发展的需求，RBAC模型在上述核心授权思路上做了相应的拓展，被称为RBAC1、RBAC2、RBAC3。**
 
@@ -958,7 +975,7 @@ Web 应用程序通过以上元素的不同组合，融合不同的业务流程�
 
 工程上常在 RBAC 之上把「权限」拆成 **功能权限**（菜单 / 按钮 / 链接）和 **数据权限**（维度 + 范围）。下图即该拆分（此前若有配图写成「RBAC3 概念模型」但未画出数据维，以本图为准）：
 
-![功能权限与数据权限拆分](./assets/28b-identity-auth/20.png)
+![功能权限与数据权限拆分](assets/28b-identity-auth/20.png)
 
 功能权限主要对应于功能菜单，通过分配功能菜单，再由菜单去关联其中的按钮和链接；而数据权限是通过数据维度去控制，先分配数据维度，再关联数据维度所分配的数据范围。在实际业务中，经常会遇到这样的场景，比如某个银行柜员角色只能看到它所在地区的、部分渠道的信息，假设地区是北京，渠道是电话客服和在线客服，那么此处的数据权限包含两个维度，一个是地区，一个是渠道；地区的数据范围是北京市所有网点，渠道的范围是电话客服和在线客服接入的业务。这就是数据维度和数据范围对于访问控制的作用。对于非用户参与的API接口的访问也是如此，通过功能级权限可以限制API的调用和访问，通过数据级权限控制可以防止过度的接口数据响应。
 
@@ -995,7 +1012,7 @@ IAM（Identity and Access Management 的缩写），身份识别与访问管理�
 
 > **勘误：** 上一句里的「记账」容易和 AAA 里的 Accounting 搅在一起。国内 **4A 的第三个 A 是 Account（账号 / 生命周期）**，不是计费记账。后文与 §0.1 一律按「账号」理解。
 
-![IAM 能力拼图示意（认证 / 授权 / 用户与存储）](./assets/28b-identity-auth/17.png)
+![IAM 能力拼图示意（认证 / 授权 / 用户与存储）](assets/28b-identity-auth/17.png)
 
 > 英文资料里的 IAM 切分（Authentication / Authorization / User Management / Storage），与国内 **4A** 用语不完全一一对应；图中把 SSO 放在 Authorization 一侧，教学上更宜把 SSO 看作**认证入口与会话**问题。4A 口径见 §0.1。
 

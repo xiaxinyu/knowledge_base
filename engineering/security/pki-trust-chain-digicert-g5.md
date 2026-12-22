@@ -1,3 +1,17 @@
+---
+title: "PKI 证书链与 DigiCert G5 根迁移"
+aliases:
+  - "70"
+  - "PKI"
+  - "证书链"
+  - "DigiCert G5"
+topics:
+  - "PKI"
+  - "证书链"
+  - "TLS"
+kind: treatise
+former_path: "70-protocols/70-pki-trust-chain-digicert-g5-treatise.md"
+---
 # PKI 证书链与 DigiCert G5 根迁移
 
 > 你打开一个 `https://` 网站时，浏览器并不是「事先认识这家公司」，而是沿着一条 **证书链** 问：这张站点证书，能否追溯到我电脑里已经信任的某一张 **根证书**？  
@@ -318,7 +332,7 @@ DigiCert 公共 TLS 的 **默认签发路径**大致是 G1 → G2/G3 → G5。�
 
 下图为一张真实站点证的界面截图（域名、组织名、指纹已打码；**Issued By 保留**，因为那才是代际判断依据）：
 
-![证书查看器示例：Issued By 为 DigiCert Global G2 TLS RSA SHA256 2020 CA1](./assets/pki-g5/cert-viewer-g2-ica-redacted.png)
+![证书查看器示例：Issued By 为 DigiCert Global G2 TLS RSA SHA256 2020 CA1](assets/pki-g5/cert-viewer-g2-ica-redacted.png)
 
 **怎么读：**
 

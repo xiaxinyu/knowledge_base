@@ -1,15 +1,29 @@
+---
+title: "英语非谓语与分词：一句一谓语 · 三大形式"
+aliases:
+  - "65"
+  - "英语非谓语"
+  - "分词"
+  - "不定式"
+topics:
+  - "英语"
+  - "非谓语"
+  - "语法"
+kind: treatise
+former_path: "60-languages/65-english-nonfinite-participle-treatise.md"
+---
 # 英语非谓语与分词：一句一谓语 · 三大形式
 
 > 一个简单句，有且只能有一个谓语动词（定式动词）；其余动词必须非谓语化。  
 > 「分词」之名既含 **分有**（兼动词与形容词之性），也含 **分出**（从主动词身边分出去）——把名字弄懂，难点就拆掉一半；再配上 to do / doing / done 的时间感，做题就有底。
 
-![封面 · 一句一谓语](./assets/65-nonfinite-participle/00-one-finite-verb-cover.jpg)
+![封面 · 一句一谓语](../assets/65-nonfinite-participle/00-one-finite-verb-cover.jpg)
 
 **直接答案：**
 
 > **先认出句中唯一的主动词（定式谓语），再看其余动词与主语的主动/被动、以及将要 / 正在 / 已完成** → 主动+将来用 *to do*，主动+同时进行用 *doing*，被动+完成用 *done*。动名词 *doing* 是把动作当成「这件事」（名词），与现在分词不要混成一种。
 
-**术语提示：** 「主动词」均指 **定式谓语动词（finite verb）**，不是语态里的「主动语态动词（active voice）」。教学上也称「坐动」；与之相对的是「分动词 / 散动 / 非谓语」。合读 [67](./67-english-native-verb-force-hierarchy-treatise.md)（主发动机 + 挂车）。出处见文末「来源与边界」。
+**术语提示：** 「主动词」均指 **定式谓语动词（finite verb）**，不是语态里的「主动语态动词（active voice）」。教学上也称「坐动」；与之相对的是「分动词 / 散动 / 非谓语」。合读 [67](english-native-verb-thinking.md)（主发动机 + 挂车）。出处见文末「来源与边界」。
 
 ## 学习目标
 
@@ -77,7 +91,7 @@
 
 一个词，如何一脚踩在动词里、一脚踩在形容词里。
 
-![词源路径 · 分有](./assets/65-nonfinite-participle/04-participle-etymology-path.jpg)
+![词源路径 · 分有](../assets/65-nonfinite-participle/04-participle-etymology-path.jpg)
 
 ## 3. 没有「总词」，但有「坐动」和「散动」
 
@@ -110,7 +124,7 @@
 
 > **核对（与上文 §3 一致）：** *The baby is sleeping.* 里的 *sleeping* **不是**作表语的分词形容词，而是现在进行时谓语的一部分（*is sleeping* = 定式进行体）。对照：*a sleeping baby*（定语分词）vs *The baby is sleeping.*（进行时）。British Council：[*–ing* forms](https://learnenglish.britishcouncil.org/grammar/english-grammar-reference/ing-forms)。
 
-**第三步，认「主动词」。** 一个简单句通常有且仅有一个定式谓语（主动词）；并列谓语（*came and sat*）与从句各自的定式谓语另计，见 [§13](#13-边界补充一句一谓语的精确说法) 与 [67](./67-english-native-verb-force-hierarchy-treatise.md)。其余动词必须非谓语化——常见是分词（*-ing / -ed*）或不定式（*to do*）。*He sat there, reading a book.*——主动词是 *sat*，*reading* 就是从它身边「分」出去的分词。
+**第三步，认「主动词」。** 一个简单句通常有且仅有一个定式谓语（主动词）；并列谓语（*came and sat*）与从句各自的定式谓语另计，见 [§13](#13-边界补充) 与 [67](english-native-verb-thinking.md)。其余动词必须非谓语化——常见是分词（*-ing / -ed*）或不定式（*to do*）。*He sat there, reading a book.*——主动词是 *sat*，*reading* 就是从它身边「分」出去的分词。
 
 **第四步，辨「向」。** 现在分词 -ing 表「主动、进行」，过去分词 -ed 表「被动、完成」：the sleeping baby（孩子自己睡，主动），the broken window（窗子被打破，被动）。只问一句「动作是谁发出的」，主动被动一眼可辨。
 
@@ -128,7 +142,7 @@ Having finished his homework, he went out to play.（完成式分词作状语）
 
 中国学生觉得分词难，往往不是因为规则多，而是因为语法书把它讲成了一堆规则。其实它最大的秘密，早在名字里。术语一明，语法自通。
 
-> 整理注：上文「大半难点迎刃而解」为明字堂教学口号；定式时态、介词、冠词、主谓一致等仍须分章训练（见 [61](./61-english-prepositions-relational-logic-treatise.md)、[63](./63-english-sentence-elements-treatise.md)、[66](./66-english-sixteen-tenses-treatise.md)）。
+> 整理注：上文「大半难点迎刃而解」为明字堂教学口号；定式时态、介词、冠词、主谓一致等仍须分章训练（见 [61](english-prepositions.md)、[63](english-sentence-elements.md)、[66](english-sixteen-tenses.md)）。
 
 ---
 
@@ -152,7 +166,7 @@ Having finished his homework, he went out to play.（完成式分词作状语）
 
 **本节学什么：** 三种形式各管什么时间感；*doing* 要拆成「动名词」与「现在分词」。
 
-![三大非谓语对照](./assets/65-nonfinite-participle/03-three-nonfinite-forms.jpg)
+![三大非谓语对照](../assets/65-nonfinite-participle/03-three-nonfinite-forms.jpg)
 
 **图 · 三形式：** *to do* 将要 / 目的；*doing* 正在或「这件事」；*done* 被动 / 已完成。  
 先记住各自本质身份：
@@ -191,7 +205,7 @@ Having finished his homework, he went out to play.（完成式分词作状语）
 
 **本节学什么：** 拿到两个动词，按固定三步选出 *to do* / *doing* / *done*。
 
-![非谓语三步判断](./assets/65-nonfinite-participle/05-nonfinite-decision-flow.jpg)
+![非谓语三步判断](../assets/65-nonfinite-participle/05-nonfinite-decision-flow.jpg)
 
 **图 · 三步选型：** 找定式谓语 → 判主动/被动 → 判将要 / 正在 / 已完成 → 对上 *to do* / *doing* / *done*。  
 拿到两个动词，先做 3 步：
@@ -310,7 +324,7 @@ having done 主动完成；to have done 不定式的完成
 | 合订 | 明字堂《弄懂了分词，就弄懂了英语》+ 海狸英语《三大非谓语动词的底层逻辑》；正文论述与例句保留，仅做层级标题、列表与表格整理 |
 | 配图 | 原推文封面图微信侧 403 无法稳定拉取；文内示意图为据原文逻辑补绘（一句一谓语、词源路径、三大形式、三步判断） |
 | 术语 | 「主动词」= 定式谓语；与 active voice 无关 |
-| 相关 | 句子成分见 [63](./63-english-sentence-elements-treatise.md)；时态（定式）见 [66](./66-english-sixteen-tenses-treatise.md)；主发动机 + 挂车见 [67](./67-english-native-verb-force-hierarchy-treatise.md) |
+| 相关 | 句子成分见 [63](english-sentence-elements.md)；时态（定式）见 [66](english-sixteen-tenses.md)；主发动机 + 挂车见 [67](english-native-verb-thinking.md) |
 | 口径 | 「to do ≈ 将来」为考试启发式；不定式还可表目的、结果、评注（*to be honest*）等，见下表 |
 | 校对 | 原推「是【将要发生 / 正在发生 / 已经完成」缺闭合括号，合订补为「……已经完成】」；§5 第二步已与 §3 对齐（进行时 ≠ 分词作表语）；其余文字不删 |
 

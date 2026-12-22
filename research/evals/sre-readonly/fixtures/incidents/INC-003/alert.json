@@ -1,0 +1,9 @@
+{
+  "alert_id": "ALT-1003",
+  "incident_id": "INC-003",
+  "severity": "payments-gateway elevated 5xx",
+  "service_id": "svc-pay",
+  "started_at": "2026-12-18T04:00:00Z",
+  "severity": "p1",
+  "fault_injection": "contradictory_signals"
+}

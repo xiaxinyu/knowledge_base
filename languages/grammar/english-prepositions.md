@@ -1,3 +1,16 @@
+---
+title: "英语介词怎么用：先看关系，再选词"
+aliases:
+  - "61"
+  - "英语介词"
+  - "介词怎么用"
+topics:
+  - "英语"
+  - "介词"
+  - "语法"
+kind: treatise
+former_path: "60-languages/61-english-prepositions-relational-logic-treatise.md"
+---
 # 英语介词怎么用：先看关系，再选词
 
 > 学介词最常见的失败，不是单词不认识，而是**先用中文释义去对号入座**。  
@@ -7,7 +20,7 @@
 
 > **先画关系，再选介词；小词的方向还能帮你猜动词短语。** 动词给动力，介词 / 小品词定航向；地点与时间用 *at*（点）/ *on*（面）/ *in*（内）同一套分辨率；*up / down / out / in / off* 常从空间延伸到增加、完成、暴露、脱离等抽象义；拿不准时对照 Cambridge / British Council / Oxford，不要用中文结果去倒推英文单词。
 
-合读 [68](./68-english-of-relation-network-treatise.md) 专攻 *of*；口语里如何整组调用搭配，见 [71](./71-english-lexical-chunks-treatise.md)。出处与材料编入说明见文末「来源与边界」。
+合读 [68](english-of-relation-network.md) 专攻 *of*；口语里如何整组调用搭配，见 [71](../vocabulary-speaking/english-lexical-chunks.md)。出处与材料编入说明见文末「来源与边界」。
 
 ## 学习目标
 
@@ -109,7 +122,7 @@ flowchart LR
 | §2.5 | 学法三步 | 场景 → 图像 → 词块 |
 
 > **与 §5 不重复：** §2.3 = 直觉镜头；§5 = Cambridge 细则 + 更多例句。先 §2.3，再 §5。  
-![封面 · 介词是描述物体之间联系](./assets/61-prepositions/06-shakespeare-duck-cover.jpg)
+![封面 · 介词是描述物体之间联系](../assets/61-prepositions/06-shakespeare-duck-cover.jpg)
 
 **图 1 · 封面：** 介词描述物体之间的联系，不是死记中文标签。  
 来源：原推文封面
@@ -162,7 +175,7 @@ flowchart LR
 
 在 *The glass is on the table* 中，*glass* 是被定位的事物，*table* 是参照物。
 
-![被定位物与参照物](./assets/61-prepositions/07-relation-map-trajector.svg)
+![被定位物与参照物](../assets/61-prepositions/07-relation-map-trajector.svg)
 
 **图 2 · 关系线：** *glass*（被定位）—*on*— *table*（参照）；先认两角，再选介词。  
 这种认知方式就像导航软件。导航不会只告诉你「你在这里」，它还会告诉你「你在车站前面」「你在桥的另一侧」「你正在接近路口」。介词也在完成类似的工作。
@@ -205,7 +218,7 @@ flowchart LR
 
 从房间里的物理位置，延伸到抽象状态中的位置
 
-![in 容器 → 抽象状态](./assets/61-prepositions/08-in-as-container-state.svg)
+![in 容器 → 抽象状态](../assets/61-prepositions/08-in-as-container-state.svg)
 
 **图 3 · 容器隐喻：** *in the room* → *in love / in trouble / in danger*；助记工具，不是每次真的「进屋」。  
 当然，母语者并不是每次说 *in love* 都会先想象一间房子。这种空间关系更多是语言长期发展后形成的习惯性概念联系。
@@ -264,7 +277,7 @@ flowchart LR
 
 重点通常是：确定人或事物所在的地点、位置或活动场景，而不特别强调内部空间结构。
 
-![in / on / at 三种镜头](./assets/61-prepositions/09-in-on-at-camera-lenses.svg)
+![in / on / at 三种镜头](../assets/61-prepositions/09-in-on-at-camera-lenses.svg)
 
 **图 4 · 三种镜头：** *in* 内部 · *on* 接触面 · *at* 定位点；与 §5「点 / 面 / 内」同构，说法不同。  
 想象你在学校等朋友。
@@ -307,7 +320,7 @@ flowchart LR
 
 *She walked out of the room.* 她走出房间。*Out of* 突出了离开内部、越过边界的过程。
 
-![into / out of 路径](./assets/61-prepositions/10-into-out-of-path.svg)
+![into / out of 路径](../assets/61-prepositions/10-into-out-of-path.svg)
 
 **图 5 · 路径：** *into* = 进入内部；*out of* = 离开内部、越过边界。更多动态画面见 [§12](#12-能量与过程into--against--up--down)。  
 ### 2.5 学法：场景 → 关系 → 词块
@@ -350,7 +363,7 @@ flowchart LR
 
 > **补强（与本文件他节对接）：**  
 > - 词块对错 → [§17](#17-如何验证自己没写错) Cambridge / British Council / Oxford  
-> - *of* 专论 → [68](./68-english-of-relation-network-treatise.md)  
+> - *of* 专论 → [68](english-of-relation-network.md)  
 > - 边界四词 → [§13](#13-边界关系behind--beyond--within--against)  
 > - 动词短语方向意象 → [§14](#14-动词短语动词--介词--副词到底在表达什么)
 
@@ -369,7 +382,7 @@ flowchart LR
 
 ### 3.1 英语为什么离不开 preposition?
 
-![三条理由](./assets/61-prepositions/01-why-preposition-language.svg)
+![三条理由](../assets/61-prepositions/01-why-preposition-language.svg)
 
 **第一**，中学语法书里，**带名词 / 代词宾语的虚词结构，最常见的就是介词**（「*in the room*」「*to him*」）。连词、冠词一般不带这类宾语；虚词而能直接接名词短语，在词类系统里仍是特例。  
 > **出版注：** 「几乎只有介词」是教学压缩说法。另有 *ago* 一类后置时间词、短语动词的小品词换位（*look the word up*），以及从句补足语——对错仍以 Cambridge / British Council 为准，见 [§1 术语速分](#1-英语到底在扣什么动词给力关系定航向)。
@@ -412,7 +425,7 @@ flowchart LR
 
 ### 3.3 「介词」两个字，跟 preposition 有什么不同？
 
-![原名与译名](./assets/61-prepositions/02-name-preposition-vs-jieci.svg)
+![原名与译名](../assets/61-prepositions/02-name-preposition-vs-jieci.svg)
 
 汉语为什么没有照原名译为「前置词」？因为「介」这个字，一个顶两个。
 
@@ -481,7 +494,7 @@ flowchart LR
 
 把修饰一层层拆开，主干只有「*The rise … has raised questions …*」，其余全是介词挂上去的：
 
-![七层介词嵌套](./assets/61-prepositions/03-seven-layer-nesting.svg)
+![七层介词嵌套](../assets/61-prepositions/03-seven-layer-nesting.svg)
 
 | 层 | 挂接 | 读法（原文） |
 |----|------|--------------|
@@ -509,7 +522,7 @@ flowchart LR
 
 *He comes to school by bus.*　他坐公交上学。
 
-![英语嵌套 vs 汉语串联](./assets/61-prepositions/04-en-nest-vs-zh-chain.svg)
+![英语嵌套 vs 汉语串联](../assets/61-prepositions/04-en-nest-vs-zh-chain.svg)
 
 差别不在词汇，在造句的方向：英语把一条消息压进名词短语，靠介词一层层挂修饰；汉语把消息摊成几个动词小句，靠语序串起来。
 
@@ -526,7 +539,7 @@ flowchart LR
 **本节学什么：** 扫一张「构成 / 功能」分类地图，方便以后回查；不是要求一次背完。  
 > **初学者：** 第一遍可略读；选型时回查本表即可。
 
-![封面 · 介词分类](./assets/61-prepositions/00-cover-classify.jpg)
+![封面 · 介词分类](../assets/61-prepositions/00-cover-classify.jpg)
 
 介词在英语里面起到连接作用，通常放在名词或代词之前，来表示词与词或词与句之间的关系，常见有时间、地点、方向、方式、原因等逻辑关系。介词可以看作是一种起到媒介功能的词类。（原文作「看做」。）今天来简单介绍一下介词的主要分类。
 
@@ -591,7 +604,7 @@ flowchart LR
 | 关系 | **同一套区分**，不是两套互相打架的规则 | |
 权威依据：Cambridge *At, on and in (place)*；British Council *Prepositions of place*。[^cam-place][^bc-place]
 
-![地点 · at / on / in 三种分辨率](./assets/61-prepositions/05-in-on-at-place.svg)
+![地点 · at / on / in 三种分辨率](../assets/61-prepositions/05-in-on-at-place.svg)
 
 **图 6 · 地点分辨率：** *at* = 点，*on* = 面，*in* = 内；先判关系，再选词。  
 把三者想成三种分辨率，会比死记「都是在」清晰得多：
@@ -970,7 +983,7 @@ Cambridge 明确区分 *within* 与 *in*：*within* 强调不超过某一范围�
 
 > **整理注：** 可与 §9–10 的 *off / out / up / down / into* 画面对照；许多短语仍不透明（如 *put up with*），最终以词典为准。
 
-![封面 · 动词短语](./assets/61-prepositions/00-cover-phrasal.jpg)
+![封面 · 动词短语](../assets/61-prepositions/00-cover-phrasal.jpg)
 
 之前的文章里，我们把主动词分成了实义动词和系动词。在实际使用中，实义动词很少「单打独斗」——通常会跟一个介词或者副词绑在一起出现，组成固定的组合，也就是动词短语（Phrasal Verbs）。
 
@@ -1136,7 +1149,7 @@ Cambridge 明确区分 *within* 与 *in*：*within* 强调不超过某一范围�
 | **材料 D** | [语言生成中](https://mp.weixin.qq.com/s/ouXM2ZSaJNzU6tjHB_TL3g) → §14 |
 | **材料 E** | 莎士比亚鸭 · 陆梦露（2026-12-04）· [原文](https://mp.weixin.qq.com/s/NTQHDYFkzZLqnnYsJ4pViA) → §13 |
 | **文件名** | `61-english-prepositions-relational-logic-treatise.md` |
-| **目录** | `60-languages/` |
+| **目录** | `languages/` |
 
 英式用法为默认。固定搭配以 Oxford 为准。论述与例句**不删**；公众号**章节原题**与**收束语**不进正文流，仅存本附录。订正：疏漏之出→疏漏之处；看做→看作（旁注）；明字堂粘贴占位符已复原。
 

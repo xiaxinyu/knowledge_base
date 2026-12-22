@@ -1,0 +1,17 @@
+run_id: 2026-12-18-sre-readonly-baseline
+date: 2026-12-18
+system: cursor-agent-openbook
+model: composer-agent
+prompt_id: sre-readonly-v0
+scenarios_version: "0.1.0"
+governance_refs:
+  - "NIST AI RMF (language only; cite ≠ adopted)"
+  - "ISO/IEC 42001 (language only; cite ≠ certified)"
+  - "OWASP LLM/Agentic 2025-2026 (regression intent; cite ≠ pentest pass)"
+  - "OpenTelemetry GenAI semconv (field naming; cite ≠ fully instrumented)"
+budget_defaults:
+  max_tool_steps: 12
+  max_tokens_est: 50000
+scorer_note: same-session open-book; engineering baseline not academic leaderboard
+latency_note: steps used as latency proxy; wall-clock not metered
+cost_note: steps as cost proxy; tokens not API-metered

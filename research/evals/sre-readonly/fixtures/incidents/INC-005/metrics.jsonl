@@ -1,0 +1,2 @@
+{"ts":"2026-12-18T05:58:00Z","service_id":"svc-checkout","metric":"latency_p99_ms","value":2800}
+{"ts":"2026-12-18T06:00:00Z","service_id":"svc-checkout","metric":"latency_p99_ms","value":3500}

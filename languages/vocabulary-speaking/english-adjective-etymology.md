@@ -1,10 +1,23 @@
+---
+title: "英语形容词的三大语源：古英语、拉丁词、希腊词"
+aliases:
+  - "64"
+  - "形容词语源"
+  - "英语词源"
+topics:
+  - "英语"
+  - "语源"
+  - "形容词"
+kind: treatise
+former_path: "60-languages/64-english-adjective-etymology-layers-treatise.md"
+---
 # 英语形容词的三大语源：古英语、拉丁词、希腊词
 
 > 构词成分 · 性质形容词 · 语源分层对照
 
 > **直接答案：** 英语形容词不是一层词库，而是 **古英语 / 日耳曼层、拉丁层、希腊层** 叠出来的。同一语义（好 / 坏、大 / 小、新 / 旧……）常有三套词根或后缀并行；日常口语偏日耳曼与早期法–拉词，学术与科技词大量走「希腊 → 拉丁 → 英语」。对照时先看 **功能 / 含义**，再横比三层形态。
 
-![三层语源示意](./assets/64-adjective-etymology/00-cover-three-layers.jpg)
+![三层语源示意](../assets/64-adjective-etymology/00-cover-three-layers.jpg)
 
 **图 1 · 三层叠置：** 同一「功能 / 含义」可横比日耳曼 / 拉丁 / 希腊三套形态；表内「存疑」「罕见」不作能产规则。  
 ```mermaid
@@ -17,7 +30,7 @@ flowchart TB
 
 **图 2 · 读图产出：** 先定语义行，再竖读三层；希腊层多经拉丁进入英语。
 
-表头四列：功能 / 含义｜古英语 / 日耳曼层｜拉丁层｜希腊层。见「经拉丁进入」「经法语音变」「存疑」「罕见」时，以 §三 为准。合读 [60](./60-latin-alphabet-pictographic-fossils-treatise.md) · [62](./62-greek-alphabet-phoenician-reshaping-treatise.md)。出处与权威核对见文末。
+表头四列：功能 / 含义｜古英语 / 日耳曼层｜拉丁层｜希腊层。见「经拉丁进入」「经法语音变」「存疑」「罕见」时，以 §三 为准。合读 [60](../writing-systems/latin-alphabet.md) · [62](../writing-systems/greek-alphabet.md)。出处与权威核对见文末。
 
 ## 学习目标
 
@@ -82,7 +95,7 @@ flowchart TB
 
 ## 二、性质形容词语源分层对照
 
-![性质形容词九类语义地图](./assets/64-adjective-etymology/01-nine-semantic-map.jpg)
+![性质形容词九类语义地图](../assets/64-adjective-etymology/01-nine-semantic-map.jpg)
 
 九表按**语义域**对照三层词根 / 词形。原文序号 **1～9** 全部保留；表内文字一字不删。
 
@@ -277,7 +290,7 @@ flowchart TB
 | 链接 | <https://mp.weixin.qq.com/s/MbGxeo4l3ecl1x9m0zQWGA> |
 | 整理原则 | **不删除**表内与 §三 原文；只调整标题层级、目录、空白、表头对齐与导读图 |
 | 图示 | `./assets/64-adjective-etymology/`（三层示意、九类语义地图；原文以表为主，学习用补图） |
-| 合读 | [60 拉丁字母化石](./60-latin-alphabet-pictographic-fossils-treatise.md) · [62 希腊字母重塑](./62-greek-alphabet-phoenician-reshaping-treatise.md) · [61 介词](./61-english-prepositions-relational-logic-treatise.md) · [63 句子成分](./63-english-sentence-elements-treatise.md) |
+| 合读 | [60 拉丁字母化石](../writing-systems/latin-alphabet.md) · [62 希腊字母重塑](../writing-systems/greek-alphabet.md) · [61 介词](../grammar/english-prepositions.md) · [63 句子成分](../grammar/english-sentence-elements.md) |
 | 阅读提示 | 原文个别词源括注较简略或存疑（表中已标「存疑」）；归档不改写这些括注 |
 | 权威核对 | 语源以 [OED](https://www.oed.com/) / [Etymonline](https://www.etymonline.com/) 为准；本表为教学对照，非词源定谳 |
 

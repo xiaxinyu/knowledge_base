@@ -1,8 +1,21 @@
+---
+title: "英语十六种时态：四时间 × 四体态"
+aliases:
+  - "66"
+  - "英语时态"
+  - "十六种时态"
+topics:
+  - "英语"
+  - "时态"
+  - "语法"
+kind: treatise
+former_path: "60-languages/66-english-sixteen-tenses-treatise.md"
+---
 # 英语十六种时态：四时间 × 四体态
 
 > 英语 16 种时态，本质就是 **4 个时间轴**（现在 / 过去 / 将来 / 过去将来）× **4 种体态**（一般 / 进行 / 完成 / 完成进行）：用时间锚定事件落在哪个参照点，用体态交代这件事是常态、正在发生、已经收尾，还是持续了很久的动作。
 
-![十六种时态矩阵](./assets/66-sixteen-tenses/00-sixteen-tenses-matrix.jpg)
+![十六种时态矩阵](../assets/66-sixteen-tenses/00-sixteen-tenses-matrix.jpg)
 
 **图 1 · 十六格矩阵：** 横轴四时间参照 × 纵轴四体态；选型口诀见文首，用法核对见 [§8](#8-来源与边界)（经历 / 状态动词 / *will* vs *be going to*）。  
 **直接答案：**
@@ -10,7 +23,7 @@
 > **先定参照点（现在 / 过去 / 将来 / 过去将来），再定体态（一般 / 进行 / 完成 / 完成进行）。**  
 > 一般 = 事实/习惯；进行 = 过程、那一刻正在做；完成 = 终点、已经做完；完成进行 = 持续时长、不间断。
 
-**口径（先读）：** 「十六种时态」是**国内教材常用的 4×4 教学网格**。Cambridge / British Council 更常分开讲 **tense（时）** 与 **aspect（体）**，核心常用约 **12 种有限形式**（现在 / 过去 / 将来 × 四体）；「过去将来」四格多出现在转述、条件与叙事视角，不一定都叫「时态」。本文保留教材网格便于选型；核对见 §8。合读 [65](./65-english-nonfinite-participle-treatise.md)（先立一句一谓语，再选时态）。出处见文末。
+**口径（先读）：** 「十六种时态」是**国内教材常用的 4×4 教学网格**。Cambridge / British Council 更常分开讲 **tense（时）** 与 **aspect（体）**，核心常用约 **12 种有限形式**（现在 / 过去 / 将来 × 四体）；「过去将来」四格多出现在转述、条件与叙事视角，不一定都叫「时态」。本文保留教材网格便于选型；核对见 §8。合读 [65](english-nonfinite-participle.md)（先立一句一谓语，再选时态）。出处见文末。
 
 ## 学习目标
 
@@ -44,7 +57,7 @@
 
 英语 16 种时态，本质就是 4 个时间轴（现在 / 过去 / 将来 / 过去将来）× 4 种体态（一般 / 进行 / 完成 / 完成进行）：用时间锚定事件落在哪个参照点，用体态交代这件事是常态、正在发生、已经收尾，还是持续了很久的动作。
 
-![四个时间轴](./assets/66-sixteen-tenses/01-four-time-axes.jpg)
+![四个时间轴](../assets/66-sixteen-tenses/01-four-time-axes.jpg)
 
 | 维 | 取值 | 作用 |
 |----|------|------|
@@ -183,7 +196,7 @@ I promised I would have been reading the travel journal for two hours by the nex
 
 ## 6. 一句话总结：四种体态
 
-![四种体态](./assets/66-sixteen-tenses/02-four-aspects.jpg)
+![四种体态](../assets/66-sixteen-tenses/02-four-aspects.jpg)
 
 **一句话总结：**
 
@@ -223,7 +236,7 @@ I promised I would have been reading the travel journal for two hours by the nex
 |----|------|
 | **标题** | 英语十六种时态：四时间 × 四体态 |
 | **文件名** | `66-english-sixteen-tenses-treatise.md` |
-| **目录** | `60-languages/`；配图 `assets/66-sixteen-tenses/` |
+| **目录** | `languages/`；配图 `assets/66-sixteen-tenses/` |
 | **来源** | 海狸英语教室 ·《一句话讲透英语十六种时态》· https://mp.weixin.qq.com/s/nj2WAaK-jKBXZ8AZCO5VQw |
 | **是否并入 63/65** | **否**。63 = 成分与句型；65 = 非谓语与分词；本文 = 时态专章 |
 | **配图** | 微信封面 403 无法稳定拉取；矩阵 / 时间轴 / 体态图据原文公式补绘 |

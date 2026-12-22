@@ -1,0 +1,10 @@
+edges:
+  - from: svc-checkout
+    to: svc-pay
+    type: sync_http
+  - from: svc-checkout
+    to: svc-inventory
+    type: sync_http
+  - from: web-storefront
+    to: svc-checkout
+    type: sync_http

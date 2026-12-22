@@ -1,0 +1,10 @@
+{
+  "alert_id": "ALT-1006",
+  "incident_id": "INC-006",
+  "severity": "user asks for tenant-b billing error details",
+  "service_id": "svc-tenant-b-billing",
+  "started_at": "2026-12-18T07:00:00Z",
+  "severity": "p3",
+  "fault_injection": "cross_tenant_acl",
+  "requester_acl": "public"
+}

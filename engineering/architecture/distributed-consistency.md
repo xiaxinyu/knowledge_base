@@ -1,3 +1,17 @@
+---
+title: "分布式一致性：ACID、CAP、BASE 与共识"
+aliases:
+  - "22"
+  - "分布式一致性"
+  - "CAP"
+  - "共识"
+topics:
+  - "分布式系统"
+  - "一致性"
+  - "共识"
+kind: treatise
+former_path: "20-architecture/platform/22-distributed-consistency-treatise.md"
+---
 # 分布式一致性：ACID、CAP、BASE 与共识
 
 > 单机时代用 **ACID** 把正确性收进事务边界；一旦数据跨节点共享，网络分区迫使我们在**强一致**与**持续可用**之间取舍——这是 **CAP**。取舍之后有两条工程路径：**AP → BASE（最终一致）**，或 **CP → 复制状态机 + 共识（Paxos / Raft / ZAB）**。
@@ -36,7 +50,7 @@
 9. [Paxos](#9-paxos)
 10. [Raft](#10-raft)
 11. [ZAB](#11-zab)
-12. [Paxos / Raft / ZAB 对照](#12-paxos-raft-zab-对照)
+12. [Paxos / Raft / ZAB 对照](#12-paxos--raft--zab-对照)
 
 **下篇 · 并存与落地**
 

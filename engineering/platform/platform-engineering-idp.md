@@ -1,6 +1,19 @@
+---
+title: "平台工程与 IDP：把复杂度产品化"
+aliases:
+  - "21a"
+  - "平台工程"
+  - "IDP"
+  - "黄金路径"
+topics:
+  - "平台工程"
+  - "IDP"
+kind: treatise
+former_path: "20-architecture/enterprise/21a-platform-engineering-idp-treatise.md"
+---
 # 平台工程与 IDP：把复杂度产品化
 
-> [21](./21-service-architecture-evolution.md) §8.1 指出：后微服务把治理交给平台之后，若仍是「文档 + 工单 + 裸集群」，负担只是换科室。  
+> [21](../architecture/service-architecture-evolution.md) §8.1 指出：后微服务把治理交给平台之后，若仍是「文档 + 工单 + 裸集群」，负担只是换科室。  
 > **本文是该展望的专论：** 平台工程如何把云原生工具链沉淀为**内部开发者平台（IDP）**，用自助、黄金路径与护栏，把外在认知负荷从业务团队移走。
 
 **结论：**
@@ -16,7 +29,7 @@
 > **补强于本文** — 成熟度五维独立演进、TVP 持续变薄、强制控制而非强制采用、交互模式演进。  
 > **不作** — 不把某一厂商工具栈写成唯一标准；不把「智能体 IDP」写成已统一生产范式。
 
-**20-architecture 位置：** 本文是 [21](./21-service-architecture-evolution.md) §8.1 的专论（编号 21a）；[23](../platform/23-kubernetes-control-plane-doctrine.md) 写编排控制面；本文写**平台产品层**。规划交付与架构重构见姊妹篇 [21b](./21b-platform-engineering-planning-rearchitecture-treatise.md)。代理 / VIP 入口见 [28a](../edge/28a-haproxy-nginx-envoy-treatise.md)，与服务通信 [28](../../70-protocols/28-http-rpc-microservice-communication-treatise.md) 同族，不挂在 21 下。
+**相关阅读：** 本文是 [21](../architecture/service-architecture-evolution.md) §8.1 的专论（编号 21a）；[23](kubernetes/control-plane.md) 写编排控制面；本文写**平台产品层**。规划交付与架构重构见姊妹篇 [21b](platform-engineering-planning.md)。代理 / VIP 入口见 [28a](../networking/haproxy-nginx-envoy.md)，与服务通信 [28](../networking/microservice-communication.md) 同族，不挂在 21 下。
 
 ## 摘要
 
@@ -63,7 +76,7 @@ DevOps 解决协作与自动化；多团队云原生之后，外在认知负荷�
 | -------- | ---------- |
 | 概念因果、架构骨架、选型与落地顺序 | 某一云厂商的产品选型手册 |
 | 工具**能力族**对照 | 逐工具安装教程 |
-| 与 [21](./21-service-architecture-evolution.md) 复杂度转移的衔接 | 替代微服务数据模式（仍见 21 §4.4） |
+| 与 [21](../architecture/service-architecture-evolution.md) 复杂度转移的衔接 | 替代微服务数据模式（仍见 21 §4.4） |
 
 ---
 
@@ -79,7 +92,7 @@ DevOps 拉近开发与运维，强调协作、共享责任与自动化。在小�
 
 平台工程的回答：**不是退回集中式运维包办一切**，而是把专长集中，经自助接口规模化复制——让安全的路径成为最轻松的路径。[^alauda-pe]
 
-> **与 [21](./21-service-architecture-evolution.md) 对齐：** 后微服务把横切下沉到 K8s / Mesh 之后，残余痛点正是「每个业务队消化全套云原生工具链」。平台工程是把这批复杂度再转移给**平台产品**。
+> **与 [21](../architecture/service-architecture-evolution.md) 对齐：** 后微服务把横切下沉到 K8s / Mesh 之后，残余痛点正是「每个业务队消化全套云原生工具链」。平台工程是把这批复杂度再转移给**平台产品**。
 
 ---
 
@@ -324,7 +337,7 @@ CNCF Platforms WG 成熟度模型按五方面、各四档评估，**不必齐步
 
 ## 12. 与全文暗线：复杂度去了哪里
 
-对照 [21](./21-service-architecture-evolution.md) 的中心论点：
+对照 [21](../architecture/service-architecture-evolution.md) 的中心论点：
 
 | | 内容 |
 | - | ---- |
@@ -343,7 +356,7 @@ Gartner 已将平台工程纳入技术成熟度曲线类研究，说明主题仍
 
 「智能体增强 IDP」方向（文档问答、可观测查询、受控脚手架 → 带闸门动作）值得试点，但须**信任阶梯**：只读 → 非生产低危 → 生产高危确认与审计；并治理「影子代理」绕过平台直连模型、硬编码密钥。[^cndevops-idp]
 
-与 [21](./21-service-architecture-evolution.md) §8.4 一致：AI 参与运维搬运，复杂度转到模型可靠性与人机交接——**不取消**数据边界、护栏与 TVP 纪律。
+与 [21](../architecture/service-architecture-evolution.md) §8.4 一致：AI 参与运维搬运，复杂度转到模型可靠性与人机交接——**不取消**数据边界、护栏与 TVP 纪律。
 
 ---
 
@@ -364,13 +377,13 @@ Gartner 已将平台工程纳入技术成熟度曲线类研究，说明主题仍
 [^gartner-dx]: Gartner 公开摘要：平台即产品、易用自助、改名不改制 / build-it-they-will-come 等坑；参见其 Platform Engineering 相关领导力材料。  
 [^gartner-hype]: Gartner, “Hype Cycle for Platform Engineering, 2025”（主题进入成熟度曲线研究，说明仍有泡沫与分化）。  
 [^team-topologies-21]: Matthew Skelton, Manuel Pais, *Team Topologies*, IT Revolution, 2019；Fowler 摘要：<https://martinfowler.com/bliki/TeamTopologies.html>  
-[^pe-ratio]: 平台编制占比的行业二次汇总常见约 2%–6%；落地须按流对齐团队数与认知负荷校准。参见本库 [31](../../30-governance/31-platform-service-quality-case-study.md) 相关脚注与 CNCF 平台工程讨论。
+[^pe-ratio]: 平台编制占比的行业二次汇总常见约 2%–6%；落地须按流对齐团队数与认知负荷校准。参见本库 [31](../../management/platform-service-quality.md) 相关脚注与 CNCF 平台工程讨论。
 
 ### 延伸阅读
 
-- [21](./21-service-architecture-evolution.md) §5–§8：后微服务 → 平台产品化 → 下一波  
-- [23](../platform/23-kubernetes-control-plane-doctrine.md)：K8s 作为地基  
-- [41](../../40-paradigm/41-ai-engineering-paradigm.md) / [42](../../40-paradigm/42-agentic-sre-operations-playbook.md)：智能辅助运维  
+- [21](../architecture/service-architecture-evolution.md) §5–§8：后微服务 → 平台产品化 → 下一波  
+- [23](kubernetes/control-plane.md)：K8s 作为地基  
+- [41](../../ai/software-engineering/ai-engineering-paradigm.md) / [42](../../ai/operations/agentic-sre.md)：智能辅助运维  
 - CNCF Platforms Glossary / Maturity Model PDF（以官网最新版为准）
 
 **声明：** 本文对齐 CNCF / Team Topologies / Gartner 公开原则，并综合厂商材料；非某一产品实施手册。五平面与工具示例可替换；冲突时以你方约束与一手文档为准。展望不作时间表承诺。

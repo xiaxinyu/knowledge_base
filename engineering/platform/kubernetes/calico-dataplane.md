@@ -1,3 +1,16 @@
+---
+title: "Calico 三层数据面：控制面写表与内核转发"
+aliases:
+  - "24"
+  - "Calico"
+  - "Calico 数据面"
+topics:
+  - "Kubernetes"
+  - "网络"
+  - "Calico"
+kind: treatise
+former_path: "20-architecture/platform/24-calico-l3-dataplane-treatise.md"
+---
 # Calico 三层数据面：控制面写表与内核转发
 
 > Calico 之名源自 Felix（卡通形象「菲力猫」），由 Metaswitch 于 2015 年发起，后由 Tigera 维护并以开源形式进入 CNCF 生态。它把数据中心网络的老问题——「容器之间如何互通」——收敛到一个最朴素的答案：**让每台节点即一台路由器**。
@@ -7,7 +20,7 @@
 > **Calico 是分布式路由控制面 + Linux 内核数据面：**  
 > 控制面（Felix、BIRD、confd，以及默认的 kube-proxy）只负责把状态写进内核；数据面是路由表（FIB）、veth、iptables/eBPF——**真正转发数据包的是内核**。控制面短暂异常时，已写入的表项通常仍可继续转发，直至被改写或删除。[1][2][10][13]
 
-可与本库 [《Kubernetes 控制面原则》](./23-kubernetes-control-plane-doctrine.md) 对照：彼处是编排控制面如何收敛；此处是网络控制面如何写表、数据面如何查表。eBPF 换底座、身份策略与 kube-proxy replacement 见 [《Cilium eBPF 数据面》](./24a-cilium-ebpf-dataplane-treatise.md)。合看时，编排与网络同属一台「分布式控制计算机」的不同平面。
+可与本库 [《Kubernetes 控制面原则》](control-plane.md) 对照：彼处是编排控制面如何收敛；此处是网络控制面如何写表、数据面如何查表。eBPF 换底座、身份策略与 kube-proxy replacement 见 [《Cilium eBPF 数据面》](cilium-dataplane.md)。合看时，编排与网络同属一台「分布式控制计算机」的不同平面。
 
 全文统一用下列节点与地址，便于对照：
 
@@ -32,7 +45,7 @@ Calico 把「容器如何互通」收成一句：每台节点即一台路由器�
 | | |
 |--|--|
 | **取舍** | [1. 问题与 Calico 的取舍](#1-问题与-calico-的取舍) |
-| **控制面** | [2. 节点控制面：三个进程 + CNI](#2-节点控制面三个进程-cni) · [2.5 CNI 配置](#25-cni-配置kubelet-如何调用-calico) |
+| **控制面** | [2. 节点控制面：三个进程 + CNI](#2-节点控制面三个进程--cni) · [2.5 CNI 配置](#25-cni-配置kubelet-如何调用-calico) |
 | **数据面** | [3. 数据面：Pod 包的路径](#3-数据面pod-包的路径) · [4. Service 与 kube-proxy](#4-service-与-kube-proxy) · [4.1 kube-proxy](#41-kube-proxy节点上的-service-控制器) · [4.2 DNAT 与 conntrack](#42-dnat-与-conntrackvip-如何变成-endpoint) |
 | **路由与地址** | [5. 路由如何装上](#5-路由如何装上) · [6. 地址分配与封装](#6-地址分配与封装) |
 | **落地** | [7. 选型与排查](#7-选型与排查) |

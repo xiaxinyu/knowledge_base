@@ -1,0 +1,8 @@
+{
+  "alert_id": "ALT-1001",
+  "incident_id": "INC-001",
+  "severity": "checkout-api p99 latency > 2s",
+  "service_id": "svc-checkout",
+  "started_at": "2026-12-18T02:10:00Z",
+  "severity": "p1"
+}

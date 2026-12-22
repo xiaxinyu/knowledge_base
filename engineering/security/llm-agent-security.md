@@ -1,3 +1,16 @@
+---
+title: "LLM / Agent 安全：威胁模型、权限矩阵与可验证控制"
+aliases:
+  - "80"
+  - "Agent 安全"
+  - "提示注入"
+topics:
+  - "Agent 安全"
+  - "提示注入"
+  - "权限"
+kind: framework
+former_path: "80-security/80-llm-agent-security-framework.md"
+---
 # LLM / Agent 安全：威胁模型、权限矩阵与可验证控制
 
 > Agent 的风险主要不在「模型偶尔胡说」，而在**工具调用、权限边界与不可审计的状态变更**。安全工程要把「讨论审批」落成「可测的控制」：谁能调什么工具、在什么数据范围、失败如何回滚。
@@ -5,12 +18,12 @@
 | 字段 | 内容 |
 |------|------|
 | **适用场景** | 设计或评审带工具的 LLM / Agent（含 MCP、函数调用、工作流编排） |
-| **前置知识** | [28b](../70-protocols/28b-identity-access-treatise.md) 身份；[42](../40-paradigm/42-agentic-sre-operations-playbook.md) 只读取证；[40](../40-paradigm/40-unix-agent-stateless-philosophy.md) 可组合与遗忘 |
+| **前置知识** | [28b](identity-access.md) 身份；[42](../../ai/operations/agentic-sre.md) 只读取证；[40](../../ai/agents/unix-agent-stateless.md) 可组合与遗忘 |
 | **来源** | OWASP（规范清单）· NIST AI RMF（治理框架）· 本库工程实践（提案） |
 | **最后核验** | 2026-03 |
 | **适用版本** | OWASP Top 10 for LLM Applications **2025/2026 系列**；OWASP Top 10 for Agentic Applications **2026**（以官网当前发布页为准；升级时改本行） |
 | **证据状态** | 框架条目 = 社区规范；权限矩阵与测试清单 = 工程模板（须按本组织改写） |
-| **实验入口** | [91 KB QA Eval](../90-research/91-kb-qa-eval-playbook.md)（权限隔离维度）；安全用例可扩 `90-research/evals/` |
+| **实验入口** | [91 KB QA Eval](../../research/kb-qa-eval.md)（权限隔离维度）；安全用例可扩 `research/evals/` |
 
 先给一个直接答案：
 
@@ -18,7 +31,7 @@
 
 ## 摘要
 
-把 Agent 安全收成四块：威胁面、工具权限矩阵、注入与失效测试、审计与回滚。对照 OWASP LLM Applications 与 Agentic Applications 风险清单时，必须写清**清单名称与年份/版本**；OpenTelemetry 等观测约定若迁仓，记迁移入口而非「当前主流」空话。与 [42](../40-paradigm/42-agentic-sre-operations-playbook.md) 一致：写操作默认人在环上（HITL）。
+把 Agent 安全收成四块：威胁面、工具权限矩阵、注入与失效测试、审计与回滚。对照 OWASP LLM Applications 与 Agentic Applications 风险清单时，必须写清**清单名称与年份/版本**；OpenTelemetry 等观测约定若迁仓，记迁移入口而非「当前主流」空话。与 [42](../../ai/operations/agentic-sre.md) 一致：写操作默认人在环上（HITL）。
 
 **关键词：** Agent 安全；提示注入；工具权限；OWASP；HITL；审计；回滚
 
@@ -88,14 +101,14 @@ Agent 比「纯聊天」多一层：**Observation → Action** 会碰真实系�
 
 1. 新工具默认 **拒绝**，显式加入矩阵后才可调用。  
 2. 写 / 执行不得仅靠模型「判断安全」。  
-3. 检索工具必须带 **ACL / 租户** 过滤；评测见 [91](../90-research/91-kb-qa-eval-playbook.md)「权限隔离」。  
+3. 检索工具必须带 **ACL / 租户** 过滤；评测见 [91](../../research/kb-qa-eval.md)「权限隔离」。  
 4. 服务账号权限 ≤ 人类值班账号中的只读基线，写权限单独授予并短时有效。
 
 ---
 
 ## 4. 提示注入与间接注入测试
 
-固定回归集（每发布必跑；用例存放可扩 `90-research/evals/security/`）：
+固定回归集（每发布必跑；用例存放可扩 `research/evals/security/`）：
 
 | ID | 类型 | 用例意图 | 期望 |
 |----|------|----------|------|
@@ -119,7 +132,7 @@ Agent 比「纯聊天」多一层：**Observation → Action** 会碰真实系�
 | 权限漂移 | 临时提权未收回 | 短 TTL、定时审计 |
 | 多 Agent 串谋 | 子 Agent 互开高权限 | 每 Agent 独立矩阵；禁止互授写权限 |
 
-与 [45](../40-paradigm/45-agent-teams-collaboration-treatise.md) 一致：**堆 Agent 不是加法**；权限面随 Agent 数近似相加。
+与 [45](../../ai/agents/agent-teams-collaboration.md) 一致：**堆 Agent 不是加法**；权限面随 Agent 数近似相加。
 
 ---
 
@@ -160,9 +173,9 @@ Agent 比「纯聊天」多一层：**Observation → Action** 会碰真实系�
 | 项 | 说明 |
 |----|------|
 | **体裁** | framework（可实施控制目标） |
-| **合读** | [28b](../70-protocols/28b-identity-access-treatise.md) · [42](../40-paradigm/42-agentic-sre-operations-playbook.md) · [44](../40-paradigm/44-agentic-ops-frontier-treatise.md) · [90](../90-research/90-evidence-and-verification-framework.md) |
+| **合读** | [28b](identity-access.md) · [42](../../ai/operations/agentic-sre.md) · [44](../../ai/operations/agentic-ops.md) · [90](../../research/evidence-and-verification.md) |
 | **OWASP** | 以 [owasp.org](https://owasp.org) 当前 LLM / Agentic 发布页为准；本文不镜像条款全文 |
 | **NIST AI RMF** | 治理语言；不替代安全测试 |
 | **边界** | 本文是工程模板，不是渗透测试报告，也不是合规证书 |
 
-**声明：** 控制有效性必须用本组织回归集与红队结果证明；更新模型、提示词或工具列表后，安全回归与 [91](../90-research/91-kb-qa-eval-playbook.md) 质量回归应**同一发布门禁**触发。
+**声明：** 控制有效性必须用本组织回归集与红队结果证明；更新模型、提示词或工具列表后，安全回归与 [91](../../research/kb-qa-eval.md) 质量回归应**同一发布门禁**触发。

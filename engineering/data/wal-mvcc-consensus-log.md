@@ -1,3 +1,17 @@
+---
+title: "存储合同：WAL · MVCC · 共识日志"
+aliases:
+  - "29a"
+  - "存储合同"
+  - "WAL"
+  - "MVCC"
+topics:
+  - "存储"
+  - "WAL"
+  - "MVCC"
+kind: treatise
+former_path: "20-architecture/data/29a-data-store-wal-mvcc-treatise.md"
+---
 # 存储合同：WAL · MVCC · 共识日志
 
 > RDBMS、Redis、etcd、Elasticsearch 的差异，不在功能清单，而在三条保证如何取舍：  
@@ -5,11 +19,11 @@
 > **② 可见**——读写如何隔离、旧版本如何回收（MVCC / segment）；  
 > **③ 集群**——「写成功」绑在复制层还是多数派（共识日志或分片复制）。
 >
-> 对照：[22](../platform/22-distributed-consistency-treatise.md)（CAP / 共识）、[23](../platform/23-kubernetes-control-plane-doctrine.md)（控制面与 etcd）、[29](./29-kafka-event-streaming-treatise.md)（日志即产品）。
+> 对照：[22](../architecture/distributed-consistency.md)（CAP / 共识）、[23](../platform/kubernetes/control-plane.md)（控制面与 etcd）、[29](kafka-event-streaming.md)（日志即产品）。
 
 > **WAL** 是 STEAL / NO-FORCE 下的恢复纪律；[^haerder83][^aries] **MVCC / segment** 解决可见性；[^pg-mvcc] **Raft** 将提交提升为多数派日志。[^raft] **RDBMS** 业务真相，**Redis** 低延迟，**etcd** 控制面强顺序，**Elasticsearch** 检索。关键分叉：etcd 对每次写入做 Raft；Elasticsearch 以 translog 管分片耐久、以 refresh 管可搜索，多数派只约束 cluster state。[^es-translog][^es-nrt][^es-cluster]
 
-[22](../platform/22-distributed-consistency-treatise.md) 论跨节点一致性；本文论引擎如何落实耐久与可见性，以及共识落在数据路径还是元数据路径。
+[22](../architecture/distributed-consistency.md) 论跨节点一致性；本文论引擎如何落实耐久与可见性，以及共识落在数据路径还是元数据路径。
 
 ## 摘要
 
@@ -210,7 +224,7 @@ etcd 数据模型：[^etcd-dm]
 
 据此支撑 API 保证：KV 操作 **严格可串行化（strict serializability）**，总序由 revision 给出；默认可线性一致（经 Raft）；watch 按 revision 有序、不丢窗内事件。[^etcd-api]
 
-> etcd 的 MVCC 以 **revision 充当集群逻辑时钟**，使 list/watch、Txn/CAS、历史读落在同一序上——这是 Kubernetes 控制面「声明式 + 持续收敛」的存储前提（见 [23](../platform/23-kubernetes-control-plane-doctrine.md)）。
+> etcd 的 MVCC 以 **revision 充当集群逻辑时钟**，使 list/watch、Txn/CAS、历史读落在同一序上——这是 Kubernetes 控制面「声明式 + 持续收敛」的存储前提（见 [23](../platform/kubernetes/control-plane.md)）。
 
 ---
 
@@ -449,7 +463,7 @@ RDBMS / Redis 同构：权威仍是日志。Elasticsearch 额外引入「搜索�
 | 热路径、可丢可重建 | 耐久可弱 | 直连 / 槽位 | Redis |
 | 控制面、锁、配置、Kubernetes | 逐写强 + watch | 写经 Leader / 多数派 | etcd |
 | 全文检索、日志分析 | 分片耐久 + 近实时 + 倒排 | 写 primary；搜索可经协调节点 | Elasticsearch |
-| 海量事件多订阅 | 日志即产品 | 拉取分区 | Kafka（[29](./29-kafka-event-streaming-treatise.md)） |
+| 海量事件多订阅 | 日志即产品 | 拉取分区 | Kafka（[29](kafka-event-streaming.md)） |
 
 反模式：
 
@@ -506,4 +520,4 @@ RDBMS / Redis 同构：权威仍是日志。Elasticsearch 额外引入「搜索�
 
 [^es-cluster]: Elastic, *Cluster state*（master 发布、多数派提交后再 apply；高吞吐 API 不经 master）. https://www.elastic.co/docs/deploy-manage/distributed-architecture/discovery-cluster-formation/cluster-state-overview ；*A new era for cluster coordination in Elasticsearch*. https://www.elastic.co/blog/a-new-era-for-cluster-coordination-in-elasticsearch 。
 
-**声明：** 本文论证存储与共识的保证与因果，非调参手册。具体版本行为以当期官方文档为准。CAP 与协议全景见 [22](../platform/22-distributed-consistency-treatise.md)；控制面用法见 [23](../platform/23-kubernetes-control-plane-doctrine.md)。
+**声明：** 本文论证存储与共识的保证与因果，非调参手册。具体版本行为以当期官方文档为准。CAP 与协议全景见 [22](../architecture/distributed-consistency.md)；控制面用法见 [23](../platform/kubernetes/control-plane.md)。

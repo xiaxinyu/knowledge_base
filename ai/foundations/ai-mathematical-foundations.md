@@ -1,14 +1,27 @@
+---
+title: "人工智能中的数学之美：表示、计算与度量"
+aliases:
+  - "48"
+  - "AI 数学基础"
+  - "表示与优化"
+topics:
+  - "人工智能"
+  - "数学基础"
+  - "机器学习"
+kind: treatise
+former_path: "40-paradigm/48-ai-mathematical-foundations-treatise.md"
+---
 # 人工智能中的数学之美：表示、计算与度量
 
 > 看似智能、复杂、自主的系统，落地时多半是**可写清的数学对象**在算：向量与矩阵承载世界，损失与梯度驱动学习，概率刻画不确定，优化在约束下做取舍。
 >
-> 本文是对 Anil Ananthaswamy《人工智能中的数学之美》（英文原著 *Why Machines Learn*，2024）的阅读整理与核验补强——保留书中「用数学故事讲清学习何以可能」的主线，同时用标准文献校正过强表述，并与本库 [12](../10-chronicle/12-artificial-intelligence-chronicle.md)、[17](../10-chronicle/17-large-language-model-chronicle.md)、[47](./47-no-silver-bullet-ai-essential-difficulty-philosophy.md) 对齐。勿与吴军《数学之美》混淆：后者以信息检索与自然语言处理为主轴，书名相近、谱系不同。
+> 本文是对 Anil Ananthaswamy《人工智能中的数学之美》（英文原著 *Why Machines Learn*，2024）的阅读整理与核验补强——保留书中「用数学故事讲清学习何以可能」的主线，同时用标准文献校正过强表述，并与本库 [12](artificial-intelligence.md)、[17](large-language-models.md)、[47](../../systems-thinking/no-silver-bullet-ai.md) 对齐。勿与吴军《数学之美》混淆：后者以信息检索与自然语言处理为主轴，书名相近、谱系不同。
 
 先给一个直接答案：
 
 > **机器学习没有脱离数学的「黑箱天赋」。** 感知、分类、生成与决策，都可以拆成三类操作：**表示**（世界如何成为可计算对象）、**计算 / 优化**（参数如何沿误差下降）、**度量**（好坏、不确定与泛化如何被定义）。线性代数、微积分、概率统计与优化理论是四根支柱，不是装饰。所谓「美」，不是公式好看，而是**以统一对象包容多元模态、以迭代收敛替代穷尽规则、以概率语言承认噪声与未知**。掌握这套骨架，才能从「会调参」走到「会诊断失效」。
 
-**40-paradigm 位置：** [41](./41-ai-engineering-paradigm.md) 写组织如何承接吞吐；[47](./47-no-silver-bullet-ai-essential-difficulty-philosophy.md) 写偶然 / 本质之难；本文写智能系统的**数学认识论前置**——先分清表示、损失与度量，再谈模型与产品。符号如何从实物脱水为音符，见 [60](../60-languages/60-latin-alphabet-pictographic-fossils-treatise.md)。编年侧见 [12](../10-chronicle/12-artificial-intelligence-chronicle.md)。
+**相关阅读：** [41](../software-engineering/ai-engineering-paradigm.md) 写组织如何承接吞吐；[47](../../systems-thinking/no-silver-bullet-ai.md) 写偶然 / 本质之难；本文写智能系统的**数学认识论前置**——先分清表示、损失与度量，再谈模型与产品。符号如何从实物脱水为音符，见 [60](../../languages/writing-systems/latin-alphabet.md)。编年侧见 [12](artificial-intelligence.md)。
 
 ## 摘要
 
@@ -214,7 +227,7 @@ flowchart LR
 
 ### 5.4 与「银弹」叙事的衔接
 
-算力与数据推动的是**可优化对象的规模**；数学规定的是**可说清的对象与目标**。长期突破往往需要表示、目标或优化景观上的新思想，但短期工程改进大量来自数据、系统与评估协议——两者不要互相取消。见 [47](./47-no-silver-bullet-ai-essential-difficulty-philosophy.md)。
+算力与数据推动的是**可优化对象的规模**；数学规定的是**可说清的对象与目标**。长期突破往往需要表示、目标或优化景观上的新思想，但短期工程改进大量来自数据、系统与评估协议——两者不要互相取消。见 [47](../../systems-thinking/no-silver-bullet-ai.md)。
 
 ---
 
@@ -248,11 +261,11 @@ flowchart LR
 
 | 篇 | 合读关系 |
 |----|----------|
-| [12](../10-chronicle/12-artificial-intelligence-chronicle.md) | 思潮与阶段史；本文补「每一阶段在算什么数学」 |
-| [17](../10-chronicle/17-large-language-model-chronicle.md) | 语言模型细谱；注意力与缩放是表示 + 优化的当代高峰 |
-| [41](./41-ai-engineering-paradigm.md) | 个人算得快 ≠ 组织交得出；数学懂了仍要流程承接 |
-| [47](./47-no-silver-bullet-ai-essential-difficulty-philosophy.md) | 清掉调参偶然之后，需求与概念构造仍是本质之难 |
-| [50](../50-strategy/50-ai-industry-disruption-strategy.md) | 预测变便宜 ≠ 好决策；度量必须接到业务问责 |
+| [12](artificial-intelligence.md) | 思潮与阶段史；本文补「每一阶段在算什么数学」 |
+| [17](large-language-models.md) | 语言模型细谱；注意力与缩放是表示 + 优化的当代高峰 |
+| [41](../software-engineering/ai-engineering-paradigm.md) | 个人算得快 ≠ 组织交得出；数学懂了仍要流程承接 |
+| [47](../../systems-thinking/no-silver-bullet-ai.md) | 清掉调参偶然之后，需求与概念构造仍是本质之难 |
+| [50](../../management/ai-industry-disruption.md) | 预测变便宜 ≠ 好决策；度量必须接到业务问责 |
 
 ---
 

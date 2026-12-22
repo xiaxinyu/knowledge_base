@@ -1,3 +1,15 @@
+---
+title: "COBIT 信息与技术治理：价值、风险与资源"
+aliases:
+  - "30"
+  - "COBIT"
+  - "IT 治理"
+topics:
+  - "IT 治理"
+  - "COBIT"
+kind: framework
+former_path: "30-governance/30-cobit-it-governance-framework.md"
+---
 # COBIT 信息与技术治理：价值、风险与资源
 
 > COBIT 是由 ISACA 发布并维护的企业信息与技术治理与管理框架。它从业务视角回答三个基本问题：价值是否被创造、风险是否被优化、资源是否被有效利用。其治理对象是企业层面的信息与技术（I&T），而不仅限于信息部门内部活动。[1][2]

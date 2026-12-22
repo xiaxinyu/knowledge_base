@@ -1,0 +1,13 @@
+{
+  "events": [
+    {
+      "deploy_id": "DEP-7900",
+      "service_id": "svc-pay",
+      "version": "5.2.1",
+      "started_at": "2026-12-18T03:40:00Z",
+      "finished_at": "2026-12-18T03:50:00Z",
+      "change": "timeout tuning",
+      "status": "success"
+    }
+  ]
+}

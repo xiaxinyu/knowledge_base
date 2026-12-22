@@ -1,3 +1,16 @@
+---
+title: "英语口语词块：先存能直接调用的组合，再替换槽位"
+aliases:
+  - "71"
+  - "英语词块"
+  - "口语词块"
+topics:
+  - "英语"
+  - "词块"
+  - "口语"
+kind: treatise
+former_path: "60-languages/71-english-lexical-chunks-treatise.md"
+---
 # 英语口语词块：先存能直接调用的组合，再替换槽位
 
 > 认识几千个单词，开口仍可能卡住：脑子里多半是一块块孤立的词，不是现成能说出口的组合。  
@@ -11,7 +24,7 @@
 > - 按交际功能归档：不确定、理解、经历、计划  
 > **口诀：整组存 · 按场景取 · 换槽位说。** 词块加快提取，不代替语法，也不等于词汇量无用。
 
-合读 [61](./61-english-prepositions-relational-logic-treatise.md)（介词词块）· [67](./67-english-native-verb-force-hierarchy-treatise.md)（开口时先定主动词）。出处见文末。
+合读 [61](../grammar/english-prepositions.md)（介词词块）· [67](../grammar/english-native-verb-thinking.md)（开口时先定主动词）。出处见文末。
 
 **入门对照：**
 
@@ -272,4 +285,4 @@ Cambridge 教学材料把 chunks 说成已经约定俗成的词序列，常见�
 |----|------|
 | **材料** | 莎士比亚鸭 · 陆梦露（2026-11-24）· [原文](https://mp.weixin.qq.com/s/0XrPUpNqXQllU0WJZn8geQ) |
 | **权威** | 搭配以 Oxford Learner's Dictionaries 为准；词块 / Lexical Approach 参 Cambridge 教学综述与 Lewis（1993）。文中砖头—墙体、模板—槽位是教学比喻，不是神经实验结论 |
-| **合读** | [61](./61-english-prepositions-relational-logic-treatise.md) · [67](./67-english-native-verb-force-hierarchy-treatise.md) |
+| **合读** | [61](../grammar/english-prepositions.md) · [67](../grammar/english-native-verb-thinking.md) |

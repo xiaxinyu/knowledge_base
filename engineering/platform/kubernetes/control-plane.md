@@ -1,3 +1,15 @@
+---
+title: "Kubernetes 控制面原则：声明式协调、分组契约与控制循环"
+aliases:
+  - "23"
+  - "Kubernetes 控制面"
+  - "声明式协调"
+topics:
+  - "Kubernetes"
+  - "控制面"
+kind: doctrine
+former_path: "20-architecture/platform/23-kubernetes-control-plane-doctrine.md"
+---
 # Kubernetes 控制面原则：声明式协调、分组契约与控制循环
 
 > Kubernetes 之名源于希腊语，意为「舵手 / 飞行员」。Google 于 2014 年开源该项目，将十余年 Borg / Omega 生产经验凝练为可对外使用的容器编排平台。社区简称 **K8s**；七边形 logo 致敬内部代号 Project Seven of Nine。[1][6][27]
@@ -8,7 +20,7 @@
 > 以 etcd 为真相源，以声明式 API 为协调语言，以 Label / Selector 做查询式分组，以可失败的控制循环持续逼近期望态；控制面短暂失联时，数据面尽量按上次指令继续服务。  
 > 调度、自愈、服务发现、滚动发布，并不是四套魔法——**驱动这一切的，是同一个调谐循环。**[1][11][12][18][46]
 
-全文可与本库 [《服务架构演进》](../enterprise/21-service-architecture-evolution.md)（复杂度如何转移）、[《分布式一致性》](./22-distributed-consistency-treatise.md)（CAP / Raft）、[《数据存储：WAL · MVCC》](../data/29a-data-store-wal-mvcc-treatise.md)（etcd 引擎与 RDBMS/Redis 对照）、[《Calico 三层数据面》](./24-calico-l3-dataplane-treatise.md) / [《Cilium》](./24a-cilium-ebpf-dataplane-treatise.md)（CNI 如何兑现网络合同）、[《TCP/IP 协议栈》](../../70-protocols/16a-tcp-ip-illustrated-treatise.md)（跨网转发与地址空间）对照阅读。更长的容器与云原生时间线见 [《计算与云编年》](../../10-chronicle/10-computing-cloud-chronicle.md) §8。关键史实与论断尽量对齐一手文献，文末附参考文献。
+全文可与本库 [《服务架构演进》](../../architecture/service-architecture-evolution.md)（复杂度如何转移）、[《分布式一致性》](../../architecture/distributed-consistency.md)（CAP / Raft）、[《数据存储：WAL · MVCC》](../../data/wal-mvcc-consensus-log.md)（etcd 引擎与 RDBMS/Redis 对照）、[《Calico 三层数据面》](calico-dataplane.md) / [《Cilium》](cilium-dataplane.md)（CNI 如何兑现网络合同）、[《TCP/IP 协议栈》](../../networking/tcp-ip.md)（跨网转发与地址空间）对照阅读。更长的容器与云原生时间线见 [《计算与云编年》](../computing-cloud.md) §8。关键史实与论断尽量对齐一手文献，文末附参考文献。
 
 ## 摘要
 
@@ -25,7 +37,7 @@ Kubernetes 应被理解为持续收敛的分布式控制计算机，而不是一
 **上篇 · 问题域与谱系**
 
 1. [为何需要编排平面](#1-为何需要编排平面)
-2. [谱系：Borg → Omega → Kubernetes](#2-谱系borg-omega-kubernetes)
+2. [谱系：Borg → Omega → Kubernetes](#2-谱系borg--omega--kubernetes)
     - [2.1 三代系统](#21-三代系统) · [2.2 开源到默认底座](#22-开源到默认底座) · [2.3 年表](#23-年表) · [2.4 何以成为默认底座](#24-何以成为默认底座)
 3. [定位：是什么、不是什么](#3-定位是什么不是什么)
 
@@ -228,7 +240,7 @@ CRD 由 ThirdPartyResource 重设计而来，1.7 入 beta，1.16（2019）以 `a
 
 | 类别 | 典型组件 | 边界 |
 |------|----------|------|
-| 网络 / DNS | Calico、Cilium、CoreDNS | 核心定网络合同与 CIDR 账本（§7.4）；插件兑现。见 [24](./24-calico-l3-dataplane-treatise.md) / [24a](./24a-cilium-ebpf-dataplane-treatise.md) |
+| 网络 / DNS | Calico、Cilium、CoreDNS | 核心定网络合同与 CIDR 账本（§7.4）；插件兑现。见 [24](calico-dataplane.md) / [24a](cilium-dataplane.md) |
 | 工作负载入口 | Ingress、**Gateway API**、云 LB、MetalLB | 业务流量，**非**控制面入口（§9）。Gateway API 见 §2.2 |
 | 可观测 / 网格 | Prometheus、Istio | 周边生态，非控制面内核 |
 
@@ -498,7 +510,7 @@ flowchart LR
 | **kube-controller-manager** | 内置控制器 | 同上[22] |
 | **cloud-controller-manager** | 云厂商对接（本地集群可无） | 多实例 + **Lease 选主**[18][22] |
 
-节点侧：kubelet、可选 kube-proxy、容器运行时。[18] kubelet 创建/删除 Pod 时读取节点 `/etc/cni/net.d/` 下的 CNI 配置并调用插件——网络不在核心控制面内，正是 §3.3 / §4.2「平台的平台」的边界；Calico 侧合同见 [数据面 §2.5](./24-calico-l3-dataplane-treatise.md#25-cni-配置kubelet-如何调用-calico)。kube-proxy 把 Service 虚地址 DNAT 成 Endpoint，见 [数据面 §4.2](./24-calico-l3-dataplane-treatise.md#42-dnat-与-conntrackvip-如何变成-endpoint)。
+节点侧：kubelet、可选 kube-proxy、容器运行时。[18] kubelet 创建/删除 Pod 时读取节点 `/etc/cni/net.d/` 下的 CNI 配置并调用插件——网络不在核心控制面内，正是 §3.3 / §4.2「平台的平台」的边界；Calico 侧合同见 [数据面 §2.5](calico-dataplane.md#25-cni-配置kubelet-如何调用-calico)。kube-proxy 把 Service 虚地址 DNAT 成 Endpoint，见 [数据面 §4.2](calico-dataplane.md#42-dnat-与-conntrackvip-如何变成-endpoint)。
 
 各组件并不互相打电话，只通过 API 读写对象——这是 §5.2 松耦合的落地。分工刻意不对称：
 
@@ -584,7 +596,7 @@ ClusterIP 是虚拟地址：iptables / nftables 模式下不必对应一块业�
 
 ### 7.4 网络模型与地址空间划分
 
-调度解决「谁跑在哪台机器」；网络必须再回答「跑起来之后，别人如何按 IP 找到它」。核心控制面**不实现**完整网络栈，但规定一套必须兑现的合同，并把实现交给 CNI 插件——这与 CRI / CSI 同属「平台的平台」（§3.3 / §4.2）。[29][57][58] 数据面如何写表，见本库 [24](./24-calico-l3-dataplane-treatise.md) / [24a](./24a-cilium-ebpf-dataplane-treatise.md)；IP 跨网转发一般原理见 [16a](../../70-protocols/16a-tcp-ip-illustrated-treatise.md)。
+调度解决「谁跑在哪台机器」；网络必须再回答「跑起来之后，别人如何按 IP 找到它」。核心控制面**不实现**完整网络栈，但规定一套必须兑现的合同，并把实现交给 CNI 插件——这与 CRI / CSI 同属「平台的平台」（§3.3 / §4.2）。[29][57][58] 数据面如何写表，见本库 [24](calico-dataplane.md) / [24a](cilium-dataplane.md)；IP 跨网转发一般原理见 [16a](../../networking/tcp-ip.md)。
 
 #### 7.4.1 网络模型合同
 

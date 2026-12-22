@@ -1,3 +1,15 @@
+---
+title: "零售私有云的平台质量：从期望差距到经营结果"
+aliases:
+  - "31"
+  - "平台服务质量"
+  - "SERVQUAL"
+topics:
+  - "平台质量"
+  - "服务质量"
+kind: case-study
+former_path: "30-governance/31-platform-service-quality-case-study.md"
+---
 # 零售私有云的平台质量：从期望差距到经营结果
 
 > **核心命题：** **平台服务质量**能否被感知、度量与治理，并持续改进为经营价值。

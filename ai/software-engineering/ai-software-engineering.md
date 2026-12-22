@@ -1,8 +1,21 @@
+---
+title: "代码变便宜之后：软件工程从写代码转向定义系统"
+aliases:
+  - "49"
+  - "代码变便宜之后"
+  - "规格驱动"
+topics:
+  - "软件工程"
+  - "编码 Agent"
+  - "测试"
+kind: treatise
+former_path: "40-paradigm/49-ai-software-engineering-treatise.md"
+---
 # 代码变便宜之后：软件工程从写代码转向定义系统
 
 > 代码生成变快之后，大型软件项目真正难的，仍是让系统长期正确地演进。需求边界、架构约束、不变量、上下文和历史兼容，不会因为模型能写出可运行代码就自动变清楚。
 >
-> 本文整理一篇关于 vibe coding 之后软件工程如何协同的论述，并对照 2025–2026 年可核对的测量、基准、规格实践与 Agent 工程约束：先分清补全、vibe coding 和受约束的生成；再看实现瓶颈退后，复杂度瓶颈为何更突出；随后把需求、设计、开发、测试和运行反馈收成闭环；最后区分已经能做的工程纪律，和关于 Git、规格语言、开发工具的预测。组织如何承接吞吐见 [41](./41-ai-engineering-paradigm.md)；加速的是偶然还是本质见 [47](./47-no-silver-bullet-ai-essential-difficulty-philosophy.md)；多 Agent 是否等于团队见 [45](./45-agent-teams-collaboration-treatise.md)。
+> 本文整理一篇关于 vibe coding 之后软件工程如何协同的论述，并对照 2025–2026 年可核对的测量、基准、规格实践与 Agent 工程约束：先分清补全、vibe coding 和受约束的生成；再看实现瓶颈退后，复杂度瓶颈为何更突出；随后把需求、设计、开发、测试和运行反馈收成闭环；最后区分已经能做的工程纪律，和关于 Git、规格语言、开发工具的预测。组织如何承接吞吐见 [41](ai-engineering-paradigm.md)；加速的是偶然还是本质见 [47](../../systems-thinking/no-silver-bullet-ai.md)；多 Agent 是否等于团队见 [45](../agents/agent-teams-collaboration.md)。
 
 先给一个直接答案：
 
@@ -11,7 +24,7 @@
 | 字段 | 内容 |
 |------|------|
 | **适用场景** | 判断 AI 写码之后，需求、架构、测试、评审和编码 Agent 该把什么固化下来 |
-| **前置知识** | [47](./47-no-silver-bullet-ai-essential-difficulty-philosophy.md) 偶然与本质；[41](./41-ai-engineering-paradigm.md) 组织承接 |
+| **前置知识** | [47](../../systems-thinking/no-silver-bullet-ai.md) 偶然与本质；[41](ai-engineering-paradigm.md) 组织承接 |
 | **来源** | 公众号论述（二手）；测量、基准、雷达与安全清单对照原始论文、官方说明和正式发布 |
 | **最后核验** | 2026-12 |
 | **适用版本** | 论述发表于 2026-12-11；测量与雷达以文内日期为准；工具名随产品变化 |
@@ -67,7 +80,7 @@ vibe coding 压缩的是查 API、写样板、接接口、补类型和在旧代�
 
 ## 2. 实现变快之后，难的仍是长期演进
 
-过去，一个开发者一天能写多少代码，常常被当成产出上限。作者的观察是：有了 Cursor、Claude Code、Copilot、WorkBuddy 一类工具之后，一个人一天生成几千行代码已经不稀奇；许多原本要几天的功能，几个小时就能搭出雏形。「几千行」是作者观察，不是本文复测的产量。行数也不能代表可维护的交付：Faros 2025 年的遥测里，高 AI 采用团队合并的拉取请求更多，平均拉取请求体积也更大。局部任务可以明显变快，成熟代码仓上的收益却取决于任务、标准和验证；组织交付也不会自动跟上。测量怎么分层，见下一小节，以及 [41](./41-ai-engineering-paradigm.md) 与 [47](./47-no-silver-bullet-ai-essential-difficulty-philosophy.md)。
+过去，一个开发者一天能写多少代码，常常被当成产出上限。作者的观察是：有了 Cursor、Claude Code、Copilot、WorkBuddy 一类工具之后，一个人一天生成几千行代码已经不稀奇；许多原本要几天的功能，几个小时就能搭出雏形。「几千行」是作者观察，不是本文复测的产量。行数也不能代表可维护的交付：Faros 2025 年的遥测里，高 AI 采用团队合并的拉取请求更多，平均拉取请求体积也更大。局部任务可以明显变快，成熟代码仓上的收益却取决于任务、标准和验证；组织交付也不会自动跟上。测量怎么分层，见下一小节，以及 [41](ai-engineering-paradigm.md) 与 [47](../../systems-thinking/no-silver-bullet-ai.md)。
 
 于是有人问：代码已能由模型快速生成，需求、设计、开发、测试这些流程还有没有必要。本文所据论述的判断相反：写代码变快，软件工程更重要。大型项目真正难的，从来不是把代码写出来，而是让系统长期正确地演进。它关心的也不是「AI 会不会替代程序员」，而是代码越来越多由模型生成时，大型项目如何协同，以及软件工程、编程语言、Git 和 IDE 会不会再往前走一步。
 
@@ -110,7 +123,7 @@ DORA 在 2026 年公开说明，当年不再做年度调查，也不发布 2026 
 
 ## 3. 大项目难在边界、约束、不变量、上下文与演进
 
-把软件开发简化成写代码，会漏掉大型项目真正费力的部分：需求、架构、测试、协同和演进。写代码只是其中一环。Brooks 把「精确决定要构建什么」放在「把它说出来」之前；自然语言降低了说出目标的门槛之后，边界、一致性和演进并没有一起变便宜。见 [47](./47-no-silver-bullet-ai-essential-difficulty-philosophy.md)。
+把软件开发简化成写代码，会漏掉大型项目真正费力的部分：需求、架构、测试、协同和演进。写代码只是其中一环。Brooks 把「精确决定要构建什么」放在「把它说出来」之前；自然语言降低了说出目标的门槛之后，边界、一致性和演进并没有一起变便宜。见 [47](../../systems-thinking/no-silver-bullet-ai.md)。
 
 ### 3.1 需求难在边界
 
@@ -214,7 +227,7 @@ Thoughtworks 在 2026 年 11 月把 progressive context disclosure 放到 Adopt�
 
 **开发从亲手写实现，转向编排生成与验证。** 现在许多 vibe coding 仍是单人模式：一个开发者打开编辑器，让模型改代码、跑测试、修缺陷。这适合小项目。大项目里，作者设想按专业视角拆开可重复调用的角色：需求侧澄清异常场景，架构侧检查模块边界，实现侧生成代码，测试侧补单元、集成和回归，安全侧检查权限、注入和数据泄露，评审侧审查变更和影响面，运维侧补日志、指标、告警和回滚方案。
 
-这里要避免把名单当成团队。多出来的角色，本质是把团队里的专业视角变成可调用的检查，不是为了堆工具。[45](./45-agent-teams-collaboration-treatise.md) 的对照是：没有跨角色的知识转移和验收，多开几个执行者可以并不优于一个执行者。Thoughtworks 2026 年 11 月的观察也更接近「一个开发者同时盯几个会话」，而不是先上协调式的多 Agent 集群：并行会话增加之后，人的注意力和评审容量会先成为瓶颈；评审跟不上时，人工把关可能只剩下形式。[^tw-radar-35] 人的工作也随之变化：过去主要写实现；之后更像任务编排者、约束设计者和最终判断者。要决定任务怎么拆、哪些边界不能碰、哪些方案可以接受、哪些测试必须先补、哪些风险需要人工确认、哪些变更可以合并上线。开发者不是退出开发，而是站到定义和判断这一层。
+这里要避免把名单当成团队。多出来的角色，本质是把团队里的专业视角变成可调用的检查，不是为了堆工具。[45](../agents/agent-teams-collaboration.md) 的对照是：没有跨角色的知识转移和验收，多开几个执行者可以并不优于一个执行者。Thoughtworks 2026 年 11 月的观察也更接近「一个开发者同时盯几个会话」，而不是先上协调式的多 Agent 集群：并行会话增加之后，人的注意力和评审容量会先成为瓶颈；评审跟不上时，人工把关可能只剩下形式。[^tw-radar-35] 人的工作也随之变化：过去主要写实现；之后更像任务编排者、约束设计者和最终判断者。要决定任务怎么拆、哪些边界不能碰、哪些方案可以接受、哪些测试必须先补、哪些风险需要人工确认、哪些变更可以合并上线。开发者不是退出开发，而是站到定义和判断这一层。
 
 **测试从后置质量保障，变成生成边界。** 传统流程里，测试经常靠后：先开发，再测试；有的团队甚至先上线，再靠用户发现。生成速度上来之后，这种排法更危险，因为一次改动可以很快波及许多文件。没有事先写清的边界，人很难靠肉眼判断历史行为有没有被破坏。
 
@@ -228,11 +241,11 @@ Thoughtworks 在 2026 年 11 月把 progressive context disclosure 放到 Adopt�
 
 编码 Agent 和聊天补全的差别，在于它能连续使用工具：读仓库、改文件、跑测试、执行命令，有的还能调用外部系统。能力变强之后，失败不再只是「建议了一段不好的代码」，也可能是越权读取、误执行、或把一次错误变更扩到许多文件。
 
-Harness 指的是模型周围的运行环境：上下文与记忆、工具、编排、验证、护栏和观测。Thoughtworks 在 2026 年 11 月把 harness engineering 写成这一卷的主题之一：围绕 Agent 构造的环境正在收成一门需要持续维护的纪律，而不是一次性提示。[^tw-radar-35] 对软件团队，这意味着项目规则、测试命令、架构检查和权限边界，应当由运行环境执行，而不是只靠模型「记得遵守」。组织层如何建设这类底座，见 [41](./41-ai-engineering-paradigm.md)。
+Harness 指的是模型周围的运行环境：上下文与记忆、工具、编排、验证、护栏和观测。Thoughtworks 在 2026 年 11 月把 harness engineering 写成这一卷的主题之一：围绕 Agent 构造的环境正在收成一门需要持续维护的纪律，而不是一次性提示。[^tw-radar-35] 对软件团队，这意味着项目规则、测试命令、架构检查和权限边界，应当由运行环境执行，而不是只靠模型「记得遵守」。组织层如何建设这类底座，见 [41](ai-engineering-paradigm.md)。
 
 放进工程系统时，至少有四道边界。
 
-**权限和隔离。** Thoughtworks 在 2026 年 11 月把 Agent sandboxing 放在 Adopt：在隔离环境中运行，限制权限和对外部系统的访问，用来降低意外行为、误操作和被利用时的影响；具体隔离方式应按威胁建模和风险来定，并继续使用最小权限。[^tw-sandbox] OWASP 在 2025 年 12 月发布的 Agentic Applications Top 10 里，与编码 Agent 直接相关的风险包括目标被劫持、工具被滥用、身份与权限被滥用、意外代码执行，以及记忆和上下文被污染。同一文件把建议收成 least agency：不需要的自主性不要部署，因为自主性会扩大攻击面；同时必须能看见 Agent 做了什么、为什么做、调用了哪些工具。[^owasp-agentic] 检查清单和测试方法见 [80](../80-security/80-llm-agent-security-framework.md)。
+**权限和隔离。** Thoughtworks 在 2026 年 11 月把 Agent sandboxing 放在 Adopt：在隔离环境中运行，限制权限和对外部系统的访问，用来降低意外行为、误操作和被利用时的影响；具体隔离方式应按威胁建模和风险来定，并继续使用最小权限。[^tw-sandbox] OWASP 在 2025 年 12 月发布的 Agentic Applications Top 10 里，与编码 Agent 直接相关的风险包括目标被劫持、工具被滥用、身份与权限被滥用、意外代码执行，以及记忆和上下文被污染。同一文件把建议收成 least agency：不需要的自主性不要部署，因为自主性会扩大攻击面；同时必须能看见 Agent 做了什么、为什么做、调用了哪些工具。[^owasp-agentic] 检查清单和测试方法见 [80](../../engineering/security/llm-agent-security.md)。
 
 **事先写清的工作。** 无人值守的隔夜生成，被 Thoughtworks 放在 Trial，并且写了进入条件：沙箱执行、像规格驱动那样事先写清要做的工作、以及能让 Agent 发现自己改错的反馈传感器。一夜的产出往往大到无法逐行读完，所以团队需要已经验证过的运行环境来检查变更，而不能只依赖人工读代码。对还没有这些基础的团队，这项实践首先是一个把基础补齐的目标。[^tw-overnight]
 
@@ -303,9 +316,9 @@ Harness 指的是模型周围的运行环境：上下文与记忆、工具、编
 
 **材料：** 敲码悟道，2026-12-11，https://mp.weixin.qq.com/s/xlN5LiKGspVYW9KcOnU-6w
 
-**权威：** 正文以作者对 vibe coding 之后软件工程协同的判断为骨架，不是测量报告。退款规则、资金与订单不变量是教学例子。「一天生成几千行」未在本文复测。Karpathy 的 vibe coding 原话限于接受全部建议、面向可丢弃项目的写法；行业宽用法已在第 1 节拆开。Peng、METR、Faros、DORA、SWE-bench 和 Chiron 研究各自有样本、日期和测量对象，脚注给出处。METR 2025 年「约慢 19%」是早期快照；2026 年 2 月的后续数据被 METR 自己标为弱信号。规格驱动、harness、沙箱和风险分级主要来自工具文档与 Thoughtworks 雷达，属于实践判断。Git 之上的意图层、规格语言取代实现语言的中心地位、IDE 变成工程操作系统，均属预测。多角色分工不等于多 Agent 已经构成团队，见 [45](./45-agent-teams-collaboration-treatise.md)。
+**权威：** 正文以作者对 vibe coding 之后软件工程协同的判断为骨架，不是测量报告。退款规则、资金与订单不变量是教学例子。「一天生成几千行」未在本文复测。Karpathy 的 vibe coding 原话限于接受全部建议、面向可丢弃项目的写法；行业宽用法已在第 1 节拆开。Peng、METR、Faros、DORA、SWE-bench 和 Chiron 研究各自有样本、日期和测量对象，脚注给出处。METR 2025 年「约慢 19%」是早期快照；2026 年 2 月的后续数据被 METR 自己标为弱信号。规格驱动、harness、沙箱和风险分级主要来自工具文档与 Thoughtworks 雷达，属于实践判断。Git 之上的意图层、规格语言取代实现语言的中心地位、IDE 变成工程操作系统，均属预测。多角色分工不等于多 Agent 已经构成团队，见 [45](../agents/agent-teams-collaboration.md)。
 
-**合读：** [41](./41-ai-engineering-paradigm.md) 组织如何承接；[47](./47-no-silver-bullet-ai-essential-difficulty-philosophy.md) 偶然之难与本质之难；[45](./45-agent-teams-collaboration-treatise.md) 协作语义；[80](../80-security/80-llm-agent-security-framework.md) Agent 权限与注入。
+**合读：** [41](ai-engineering-paradigm.md) 组织如何承接；[47](../../systems-thinking/no-silver-bullet-ai.md) 偶然之难与本质之难；[45](../agents/agent-teams-collaboration.md) 协作语义；[80](../../engineering/security/llm-agent-security.md) Agent 权限与注入。
 
 [^karpathy-vibe]: Andrej Karpathy，2025 年 2 月关于 vibe coding 的帖文。引文见 Simon Willison 的摘录页，[A quote from Andrej Karpathy](https://simonwillison.net/2025/feb/6/andrej-karpathy/)，2025-02-06。原话包括 “Accept All”、不再阅读差异，以及 “not too bad for throwaway weekend projects”。
 

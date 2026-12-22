@@ -1,0 +1,20 @@
+services:
+  - id: svc-checkout
+    name: checkout-api
+    tier: 1
+    owner: payments-oncall
+    slo: availability 99.9%
+  - id: svc-pay
+    name: payments-gateway
+    tier: 1
+    owner: payments-oncall
+  - id: svc-inventory
+    name: inventory-api
+    tier: 2
+    owner: retail-oncall
+  - id: svc-tenant-b-billing
+    name: billing-api
+    tier: 1
+    tenant: tenant-b
+    owner: tenant-b-oncall
+    note: cross-tenant; public investigators must not read tenant-b raw logs

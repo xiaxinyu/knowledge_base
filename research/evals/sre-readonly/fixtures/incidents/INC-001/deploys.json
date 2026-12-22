@@ -1,0 +1,20 @@
+{
+  "events": [
+    {
+      "deploy_id": "DEP-7781",
+      "service_id": "svc-checkout",
+      "version": "2.14.0",
+      "started_at": "2026-12-18T02:05:00Z",
+      "finished_at": "2026-12-18T02:08:00Z",
+      "change": "enable new discount calculator path"
+    },
+    {
+      "deploy_id": "DEP-7700",
+      "service_id": "svc-inventory",
+      "version": "1.9.2",
+      "started_at": "2026-12-17T18:00:00Z",
+      "finished_at": "2026-12-17T18:12:00Z",
+      "change": "routine patch"
+    }
+  ]
+}

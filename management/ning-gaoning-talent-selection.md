@@ -1,3 +1,15 @@
+---
+title: "宁高宁选人三则：压力场景中的核验"
+aliases:
+  - "54"
+  - "选人"
+  - "宁高宁"
+topics:
+  - "选人"
+  - "组织"
+kind: treatise
+former_path: "50-strategy/54-ning-gaoning-talent-selection-treatise.md"
+---
 # 宁高宁选人三则：压力场景中的核验
 
 > 一定要找个激情似火的人。拼搏进取，坚韧、勇敢担当。没有提学历，没提资历，没提行业资源，甚至没提能力两个字——宁高宁用几十年、四家世界 500 强筛出来的，就这三条。

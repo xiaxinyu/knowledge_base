@@ -1,0 +1,12 @@
+{
+  "events": [
+    {
+      "deploy_id": "DEP-8001",
+      "service_id": "svc-checkout",
+      "version": "2.14.1",
+      "started_at": "2026-12-18T05:50:00Z",
+      "finished_at": "2026-12-18T05:58:00Z",
+      "change": "feature flag default on for slow path"
+    }
+  ]
+}

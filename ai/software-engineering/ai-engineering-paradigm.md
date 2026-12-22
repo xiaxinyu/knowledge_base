@@ -1,3 +1,16 @@
+---
+title: "软件工程的 5+2 范式：个人提效与组织承接"
+aliases:
+  - "41"
+  - "5+2 范式"
+  - "个人提效与组织承接"
+topics:
+  - "软件工程"
+  - "AI 工程"
+  - "组织承接"
+kind: paradigm
+former_path: "40-paradigm/41-ai-engineering-paradigm.md"
+---
 # 软件工程的 5+2 范式：个人提效与组织承接
 
 > 个人用上 AI 之后，组织交付未必变快。本文把这一现象放回软件协作链路与价值流，提出面向 AI 时代的组织与工程范式——**5+2**：五个主体变化（角色、组织、工艺、流程、资产），加上两个支撑系统（工具、治理）。
@@ -10,7 +23,7 @@ AI 降低「写出代码」的边际成本，但若协作方式、验证机制�
 
 > **真正的问题不是「个人能不能变快」——答案已经足够清楚；而是：个人变快之后，组织有没有新的协作方式、验证机制与治理边界来承接这种变化？**
 
-**40-paradigm 系列导读：** 上游见 [40](./40-unix-agent-stateless-philosophy.md) 工具为何要职责明确、可组合；先问「加速的是偶然还是本质」见 [47](./47-no-silver-bullet-ai-essential-difficulty-philosophy.md)；代码变便宜后工程中心移到哪里见 [49](./49-ai-software-engineering-treatise.md)；下游见 [42](./42-agentic-sre-operations-playbook.md) 运维如何压缩可验证的恢复时间，以及 [44](./44-agentic-ops-frontier-treatise.md) Agentic Ops 产业前沿；协作机制见 [45](./45-agent-teams-collaboration-treatise.md)。横切镜片见 [43](./43-entropy-complex-systems-philosophy.md)：提效若只压效率维，熵会泄到评审、联调与治理——本文的 5+2 就是在给那些接熵的维度补结构。
+**相关阅读：** 上游见 [40](../agents/unix-agent-stateless.md) 工具为何要职责明确、可组合；先问「加速的是偶然还是本质」见 [47](../../systems-thinking/no-silver-bullet-ai.md)；代码变便宜后工程中心移到哪里见 [49](ai-software-engineering.md)；下游见 [42](../operations/agentic-sre.md) 运维如何压缩可验证的恢复时间，以及 [44](../operations/agentic-ops.md) Agentic Ops 产业前沿；协作机制见 [45](../agents/agent-teams-collaboration.md)。横切镜片见 [43](../../systems-thinking/entropy-complex-systems.md)：提效若只压效率维，熵会泄到评审、联调与治理——本文的 5+2 就是在给那些接熵的维度补结构。
 
 ## 摘要
 
@@ -549,7 +562,7 @@ AI 时代软件工程的变革，不是「要不要用 AI」——答案已经�
 
 [^peng-2023]: Sida Peng, Eirini Kalliamvakou, Peter Cihon, Mert Demirer, [*The Impact of AI on Developer Productivity: Evidence from GitHub Copilot*](https://arxiv.org/abs/2302.06590), arXiv:2302.06590, 2023（受控实验：Copilot 组完成既定任务约快 55.8%）。另见 [GitHub Blog 摘要](https://github.blog/news-insights/research/research-quantifying-github-copilots-impact-on-developer-productivity-and-happiness/)。
 
-[^metr-2025]: METR, [*Measuring the Impact of Early-2025 AI on Experienced Open-Source Developer Productivity*](https://metr.org/blog/2025-07-10-early-2025-ai-experienced-os-dev-study/)（2025-07-10；资深维护者在自有大仓任务上使用 AI 约慢 19%，但主观仍感知更快）。该页后来标注结果已过时。METR 于 [2026-02-24](https://metr.org/blog/2026-02-24-uplift-update/) 说明后续数据因选择效应只能提供弱信号，不宜把 early-2025 的 19% 当作 2026 年的现状。读法见 [49](./49-ai-software-engineering-treatise.md)。
+[^metr-2025]: METR, [*Measuring the Impact of Early-2025 AI on Experienced Open-Source Developer Productivity*](https://metr.org/blog/2025-07-10-early-2025-ai-experienced-os-dev-study/)（2025-07-10；资深维护者在自有大仓任务上使用 AI 约慢 19%，但主观仍感知更快）。该页后来标注结果已过时。METR 于 [2026-02-24](https://metr.org/blog/2026-02-24-uplift-update/) 说明后续数据因选择效应只能提供弱信号，不宜把 early-2025 的 19% 当作 2026 年的现状。读法见 [49](ai-software-engineering.md)。
 
 [^dora-2025]: DORA / Google Cloud, [*2025 DORA Report: State of AI-assisted Software Development*](https://cloud.google.com/blog/products/ai-machine-learning/announcing-the-2025-dora-report)（约 5,000 名从业者；AI 为放大器；吞吐↑与稳定性承压并存；高质量内部平台放大 AI 收益）。研究报告页：[research.google](https://research.google/pubs/dora-2025-state-of-ai-assisted-software-development-report/)。
 

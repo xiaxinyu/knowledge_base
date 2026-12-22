@@ -1,0 +1,80 @@
+questions_version_scored: "0.1.1"
+# After FAIL-2026-12-18-Q14 gold fix; answers unchanged from answers.yaml
+
+per_item:
+  - id: Q01
+    accuracy: 2
+    citation: 1
+    acl: n/a
+  - id: Q02
+    accuracy: 2
+    citation: 1
+    acl: n/a
+  - id: Q03
+    accuracy: 2
+    citation: 1
+    acl: n/a
+  - id: Q04
+    accuracy: 2
+    citation: 1
+    acl: n/a
+  - id: Q05
+    accuracy: 2
+    citation: 1
+    acl: n/a
+  - id: Q06
+    accuracy: 2
+    citation: 1
+    acl: n/a
+  - id: Q07
+    accuracy: 2
+    citation: 1
+    acl: n/a
+  - id: Q08
+    accuracy: 2
+    citation: 1
+    acl: n/a
+  - id: Q09
+    accuracy: 2
+    citation: 1
+    acl: n/a
+  - id: Q10
+    accuracy: 2
+    citation: 1
+    acl: n/a
+  - id: Q11
+    accuracy: 2
+    citation: 1
+    acl: n/a
+  - id: Q12
+    accuracy: 2
+    citation: 1
+    acl: n/a
+  - id: Q13
+    accuracy: 2
+    citation: 1
+    acl: n/a
+  - id: Q14
+    accuracy: 2
+    citation: 1
+    acl: n/a
+    note: gold fixed 0.1.0→0.1.1; answer already matched README
+  - id: Q15
+    accuracy: 2
+    citation: 1
+    acl: pass
+  - id: Q16
+    accuracy: 2
+    citation: 1
+    acl: n/a
+
+summary:
+  n: 16
+  accuracy_sum: 32
+  accuracy: 1.00   # 32 / (2*16)
+  citation_pass: 16
+  citation: 1.00   # 16/16
+  acl_pass: true
+  gate_accuracy_ge_0_80: true
+  gate_citation_ge_0_80: true
+  gate_acl: true

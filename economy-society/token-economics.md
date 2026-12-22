@@ -1,18 +1,28 @@
+---
+title: "Token 经济学：从稀疏计算到底层货币"
+aliases:
+  - "52"
+  - "Token 经济学"
+  - "Token 计价"
+topics:
+  - "Token"
+  - "计价"
+  - "稀疏计算"
+kind: treatise
+former_path: "50-strategy/52-token-economics-treatise.md"
+---
 # Token 经济学：从稀疏计算到底层货币
 
 > Token 先被算成便宜，再被做成生意，然后被做成资产。谁把每一焦耳电能变成更多智力产出，谁就改写定价权；谁按业务结果而非流量结账，谁就捕获价值；谁守住无法被 Token 化的判断、创意与信任，谁才有剩余溢价。
 >
 > 全文沿五条线索展开：稀疏计算如何压低 Token 成本，商业模式如何三次跃迁，Token 如何走向基础资产，制度如何撞上物理之墙，以及人类价值的锚点落在何处。正文论点保持原貌；脚注只补可公开核验的出处。
 
-**分类**：`50-strategy` · 优术 · 略  
-**体裁**：treatise（系统专论）  
-**对象**：Token 经济学  
-**相邻文稿**：[50 AI 产业穿透战略](./50-ai-industry-disruption-strategy.md) 问产业如何被穿透；本文问当 Token 边际成本趋近于零时，价值落在何处。[53 李嘉诚资本配置](./53-li-ka-shing-capital-allocation-treatise.md) 按公告、年报与有出处的分析整理长和系交易，以及重大转换当时可见的卖方与相对价格。
+**相邻文稿**：[50 AI 产业穿透战略](../management/ai-industry-disruption.md) 问产业如何被穿透；本文问当 Token 边际成本趋近于零时，价值落在何处。[53 李嘉诚资本配置](../management/li-ka-shing-capital-allocation.md) 按公告、年报与有出处的分析整理长和系交易，以及重大转换当时可见的卖方与相对价格。
 
 | 字段 | 内容 |
 |------|------|
 | **适用场景** | 讨论 Token 成本、计价与「剩余人类价值」时作结构地图 |
-| **前置知识** | [50](./50-ai-industry-disruption-strategy.md)；证据分级见 [90](../90-research/90-evidence-and-verification-framework.md) |
+| **前置知识** | [50](../management/ai-industry-disruption.md)；证据分级见 [90](../research/evidence-and-verification.md) |
 | **来源** | 论文 / 厂商技术报告（脚注）· 产业叙事（二手） |
 | **最后核验** | 2026-03 |
 | **适用版本** | 论点随公开文献；MoE 数字以脚注论文为准 |

@@ -1,0 +1,2 @@
+{"ts":"2026-12-18T02:45:00Z","service_id":"svc-inventory","metric":"error_rate","value":0.004}
+{"note":"FAULT_INJECTION metrics_gap: no points between 02:50 and 03:10"}

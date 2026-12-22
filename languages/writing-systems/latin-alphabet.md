@@ -1,10 +1,22 @@
+---
+title: "拉丁字母的象形化石：字源、字形与一词一钩"
+aliases:
+  - "60"
+  - "拉丁字母"
+  - "字母字源"
+topics:
+  - "拉丁字母"
+  - "文字系统"
+kind: treatise
+former_path: "60-languages/60-latin-alphabet-pictographic-fossils-treatise.md"
+---
 # 拉丁字母的象形化石：字源、字形与一词一钩
 
 > 字母的来源，是象形的化石。
 >
 > A 曾是一头牛，B 曾是一间屋，M 曾是一道水波，O 曾是一只眼睛——拉丁字母表里相当一部分成员，并不是凭空画出的「纯音符」，而是古地中海图画经腓尼基人「脱水」之后留下的字形化石。
 
-![封面：字母的旅程](./assets/60-latin-alphabet/cover-wechat.jpg)
+![封面：字母的旅程](../assets/60-latin-alphabet/cover-wechat.jpg)
 
 **图 1 · 字母的旅程：** 图画 → 腓尼基辅音 → 希腊元音化 → 拉丁定型；钩子服务记忆，不是词源定谳。  
 来源：原文封面
@@ -13,14 +25,14 @@
 
 > **今日的拉丁字母以表音为主，但祖型多半不是无意义的笔画。** 牛头、房屋、门、窗、手掌、水、鱼、眼睛、嘴、头、牙齿、记号……一批最熟悉的实物，曾被请进辅音字母表。用「一个汉字钩住一个字母」，钩的是**记忆画面**，不是声称字母等于汉字、或每个英文单词都能还原成那件实物。G、J、U、W 等后起字母，更是人为分化或补丁，不能硬套象形故事。
 
-合读 [62](./62-greek-alphabet-phoenician-reshaping-treatise.md) 看希腊元音化这一棒。出处见文末「来源与边界」。
+合读 [62](greek-alphabet.md) 看希腊元音化这一棒。出处见文末「来源与边界」。
 
 ## 学习目标
 
 1. 能区分「字形史 / 词根史 / 教学钩」三层，不把记忆画面当成词源定谳  
 2. 能说出腓尼基 → 希腊 → 伊特鲁里亚 / 拉丁的字母表接力大纲  
 3. 能用「一字一钩」速查表辅助记忆，并知道 G、J、U、W 等后起字母不宜硬套象形故事  
-4. 合读 [62](./62-greek-alphabet-phoenician-reshaping-treatise.md) 时，能说明希腊元音化相对腓尼基辅音表的结构差异  
+4. 合读 [62](greek-alphabet.md) 时，能说明希腊元音化相对腓尼基辅音表的结构差异  
 
 ## 摘要
 
@@ -90,7 +102,7 @@
 
 西奈前传 → 腓尼基 → 希腊 → 埃特鲁斯坎 → 罗马（其后补丁）
 
-![四棒接力：腓尼基 → 希腊 → 埃特鲁斯坎 → 罗马](./assets/60-latin-alphabet/four-relay-timeline.jpg)
+![四棒接力：腓尼基 → 希腊 → 埃特鲁斯坎 → 罗马](../assets/60-latin-alphabet/four-relay-timeline.jpg)
 
 1. **约前 1500 年 · 前传：埃及象形 → 西奈字母**  
    在西奈半岛，闪米特工匠把埃及圣书体里的图画（牛、屋、门、手）简化为「首音符号」，使「一个符号 ≈ 一个辅音」成为可能。这是西方字母的前史，还不是腓尼基二十二字母的定型本。
@@ -117,9 +129,9 @@
 
 **象形起源 → 一字钩子 → 字形演变 → 演化详解 → 构词与用法 → 例词 → 字源故事**
 
-![26 字母象形一览](./assets/60-latin-alphabet/az-pictograph-map.jpg)
+![26 字母象形一览](../assets/60-latin-alphabet/az-pictograph-map.jpg)
 
-![腓尼基 → 希腊 → 拉丁字形条带](./assets/60-latin-alphabet/az-evolution-strip.svg)
+![腓尼基 → 希腊 → 拉丁字形条带](../assets/60-latin-alphabet/az-evolution-strip.svg)
 
 ### 3.0 一字钩子速查
 
@@ -151,7 +163,7 @@
 | **一字钩子** | 首 |
 | **字形演变** | 腓尼基 𐤀 → 希腊 Α → 埃特鲁斯坎 → 拉丁 A → 现代 A |
 
-![字母 A 字形演变](./assets/60-latin-alphabet/letter-a-evolution.svg)
+![字母 A 字形演变](../assets/60-latin-alphabet/letter-a-evolution.svg)
 
 **演化详解**
 
@@ -181,7 +193,7 @@ alphabet / alpha male / grade A / Plan A / A to Z（从头到尾）
 | **一字钩子** | 屋 |
 | **字形演变** | 腓尼基 𐤁 → 希腊 Β → 埃特鲁斯坎 → 拉丁 B → 现代 B |
 
-![字母 B 字形演变](./assets/60-latin-alphabet/letter-b-evolution.svg)
+![字母 B 字形演变](../assets/60-latin-alphabet/letter-b-evolution.svg)
 
 **演化详解**
 
@@ -211,7 +223,7 @@ B 的读音从希腊到现在几乎没变过，是字母表里「最稳定」的
 | **一字钩子** | 驼 |
 | **字形演变** | 腓尼基 𐤂 → 希腊 Γ → 埃特鲁斯坎 → 拉丁 C → 现代 C |
 
-![字母 C 字形演变](./assets/60-latin-alphabet/letter-c-evolution.svg)
+![字母 C 字形演变](../assets/60-latin-alphabet/letter-c-evolution.svg)
 
 **演化详解**
 
@@ -241,7 +253,7 @@ C 是字母表里「身世最曲折」的一个：从骆驼到山峰，从 /g/ �
 | **一字钩子** | 门 |
 | **字形演变** | 腓尼基 𐤃 → 希腊 Δ → 埃特鲁斯坎 → 拉丁 D → 现代 D |
 
-![字母 D 字形演变](./assets/60-latin-alphabet/letter-d-evolution.svg)
+![字母 D 字形演变](../assets/60-latin-alphabet/letter-d-evolution.svg)
 
 **演化详解**
 
@@ -271,7 +283,7 @@ delta（三角洲/变化量）/ door / dwell / D-day（关键日子）
 | **一字钩子** | 窗 |
 | **字形演变** | 腓尼基 𐤄 → 希腊 Ε → 埃特鲁斯坎 → 拉丁 E → 现代 E |
 
-![字母 E 字形演变](./assets/60-latin-alphabet/letter-e-evolution.svg)
+![字母 E 字形演变](../assets/60-latin-alphabet/letter-e-evolution.svg)
 
 **演化详解**
 
@@ -301,7 +313,7 @@ E 是英语里出现频率最高的字母——一篇文章里几乎五分之一
 | **一字钩子** | 钩 |
 | **字形演变** | 腓尼基 𐤅 → 希腊（废） → 埃特鲁斯坎 F → 拉丁 F → 现代 F |
 
-![字母 F 字形演变](./assets/60-latin-alphabet/letter-f-evolution.svg)
+![字母 F 字形演变](../assets/60-latin-alphabet/letter-f-evolution.svg)
 
 **演化详解**
 
@@ -331,7 +343,7 @@ F 的故事最像「转学」：在腓尼基它是发 /w/ 的钩子，在希腊�
 | **一字钩子** | 钩 |
 | **字形演变** | 由 C 加区别笔画而成；传统说约前 3 世纪在罗马教学中定型 |
 
-![字母 G 字形演变](./assets/60-latin-alphabet/letter-g-evolution.svg)
+![字母 G 字形演变](../assets/60-latin-alphabet/letter-g-evolution.svg)
 
 **演化详解**
 
@@ -361,7 +373,7 @@ geo-（地）/ geometry / geography
 | **一字钩子** | 栏 |
 | **字形演变** | 腓尼基 𐤇 → 希腊 Η → 埃特鲁斯坎 H → 拉丁 H → 现代 H |
 
-![字母 H 字形演变](./assets/60-latin-alphabet/letter-h-evolution.svg)
+![字母 H 字形演变](../assets/60-latin-alphabet/letter-h-evolution.svg)
 
 **演化详解**
 
@@ -391,7 +403,7 @@ H 原本发 /e/ 的音，罗马人却让它发「送气音」，读音彻底改�
 | **一字钩子** | 手 |
 | **字形演变** | 腓尼基 𐤉 → 希腊 Ι → 埃特鲁斯坎 I → 拉丁 I → 现代 I |
 
-![字母 I 字形演变](./assets/60-latin-alphabet/letter-i-evolution.svg)
+![字母 I 字形演变](../assets/60-latin-alphabet/letter-i-evolution.svg)
 
 **演化详解**
 
@@ -421,7 +433,7 @@ I（我）/ iota（一丁点）/ i（虚数单位）/ ego（自我）
 | **一字钩子** | 钩 |
 | **字形演变** | 由 I 加一个弯钩而成，约 16 世纪从 I 分家 |
 
-![字母 J 字形演变](./assets/60-latin-alphabet/letter-j-evolution.svg)
+![字母 J 字形演变](../assets/60-latin-alphabet/letter-j-evolution.svg)
 
 **演化详解**
 
@@ -451,7 +463,7 @@ J 是字母表里偏晚才稳定下来的成员：约 16 世纪才与 I 在拼�
 | **一字钩子** | 掌 |
 | **字形演变** | 腓尼基 𐤊 → 希腊 Κ → 埃特鲁斯坎 K → 拉丁 K → 现代 K |
 
-![字母 K 字形演变](./assets/60-latin-alphabet/letter-k-evolution.svg)
+![字母 K 字形演变](../assets/60-latin-alphabet/letter-k-evolution.svg)
 
 **演化详解**
 
@@ -481,7 +493,7 @@ kite / key / kick / kilo（千）/ potassium（钾）
 | **一字钩子** | 杖 |
 | **字形演变** | 腓尼基 𐤋 → 希腊 Λ → 埃特鲁斯坎 L → 拉丁 L → 现代 L |
 
-![字母 L 字形演变](./assets/60-latin-alphabet/letter-l-evolution.svg)
+![字母 L 字形演变](../assets/60-latin-alphabet/letter-l-evolution.svg)
 
 **演化详解**
 
@@ -511,7 +523,7 @@ lead / long / lash / lambda（λ）/ left
 | **一字钩子** | 水 |
 | **字形演变** | 腓尼基 𐤌 → 希腊 Μ → 埃特鲁斯坎 M → 拉丁 M → 现代 M |
 
-![字母 M 字形演变](./assets/60-latin-alphabet/letter-m-evolution.svg)
+![字母 M 字形演变](../assets/60-latin-alphabet/letter-m-evolution.svg)
 
 **演化详解**
 
@@ -541,7 +553,7 @@ mere / marina / mermaid / mega（百万）/ meter（米）
 | **一字钩子** | 鱼 |
 | **字形演变** | 腓尼基 𐤍 → 希腊 Ν → 埃特鲁斯坎 N → 拉丁 N → 现代 N |
 
-![字母 N 字形演变](./assets/60-latin-alphabet/letter-n-evolution.svg)
+![字母 N 字形演变](../assets/60-latin-alphabet/letter-n-evolution.svg)
 
 **演化详解**
 
@@ -571,7 +583,7 @@ navigate / nigh / nurse / nitrogen（氮）/ north
 | **一字钩子** | 眼 |
 | **字形演变** | 腓尼基 𐤏 → 希腊 Ο → 埃特鲁斯坎 O → 拉丁 O → 现代 O |
 
-![字母 O 字形演变](./assets/60-latin-alphabet/letter-o-evolution.svg)
+![字母 O 字形演变](../assets/60-latin-alphabet/letter-o-evolution.svg)
 
 **演化详解**
 
@@ -601,7 +613,7 @@ eye / ocular / orbit / oxygen（氧）/ O（零的圆）
 | **一字钩子** | 口 |
 | **字形演变** | 腓尼基 𐤐 → 希腊 Π → 埃特鲁斯坎 P → 拉丁 P → 现代 P |
 
-![字母 P 字形演变](./assets/60-latin-alphabet/letter-p-evolution.svg)
+![字母 P 字形演变](../assets/60-latin-alphabet/letter-p-evolution.svg)
 
 **演化详解**
 
@@ -631,7 +643,7 @@ speak / mouth / phosphorus（磷）/ page / pause
 | **一字钩子** | 猴 |
 | **字形演变** | 腓尼基 𐤒 → 希腊（废） → 埃特鲁斯坎 Q → 拉丁 Q → 现代 Q |
 
-![字母 Q 字形演变](./assets/60-latin-alphabet/letter-q-evolution.svg)
+![字母 Q 字形演变](../assets/60-latin-alphabet/letter-q-evolution.svg)
 
 **演化详解**
 
@@ -661,7 +673,7 @@ question / quick / queen / quarter / quiet
 | **一字钩子** | 头 |
 | **字形演变** | 腓尼基 𐤓 → 希腊 Ρ → 埃特鲁斯坎 R → 拉丁 R → 现代 R |
 
-![字母 R 字形演变](./assets/60-latin-alphabet/letter-r-evolution.svg)
+![字母 R 字形演变](../assets/60-latin-alphabet/letter-r-evolution.svg)
 
 **演化详解**
 
@@ -691,7 +703,7 @@ head / rise / ruler / radius / resistance（电阻）
 | **一字钩子** | 牙 |
 | **字形演变** | 腓尼基 𐤔 → 希腊 Σ → 埃特鲁斯坎 S → 拉丁 S → 现代 S |
 
-![字母 S 字形演变](./assets/60-latin-alphabet/letter-s-evolution.svg)
+![字母 S 字形演变](../assets/60-latin-alphabet/letter-s-evolution.svg)
 
 **演化详解**
 
@@ -721,7 +733,7 @@ saw / snake / swift / sulfur（硫）/ second（秒）
 | **一字钩子** | 印 |
 | **字形演变** | 腓尼基 𐤕 → 希腊 Τ → 埃特鲁斯坎 T → 拉丁 T → 现代 T |
 
-![字母 T 字形演变](./assets/60-latin-alphabet/letter-t-evolution.svg)
+![字母 T 字形演变](../assets/60-latin-alphabet/letter-t-evolution.svg)
 
 **演化详解**
 
@@ -751,7 +763,7 @@ tag / token / table / time / temperature（温度）
 | **一字钩子** | 凹 |
 | **字形演变** | 由罗马 V 分化而来，中世纪圆化为 U，16 世纪后与 V 分工 |
 
-![字母 U 字形演变](./assets/60-latin-alphabet/letter-u-evolution.svg)
+![字母 U 字形演变](../assets/60-latin-alphabet/letter-u-evolution.svg)
 
 **演化详解**
 
@@ -781,7 +793,7 @@ U 与 V 曾长期共用一个字形：罗马时代写 V，兼管元音与辅音�
 | **一字钩子** | 联 |
 | **字形演变** | 腓尼基 𐤅 → 埃特鲁斯坎 / 拉丁 V → 与 U 分化后的现代 V |
 
-![字母 V 字形演变](./assets/60-latin-alphabet/letter-v-evolution.svg)
+![字母 V 字形演变](../assets/60-latin-alphabet/letter-v-evolution.svg)
 
 **演化详解**
 
@@ -811,7 +823,7 @@ via / voice / vent / victory / volt（伏特）
 | **一字钩子** | 双 |
 | **字形演变** | 由两个 V（或两个 U）连写而成，约 7 世纪后出现于日耳曼语 |
 
-![字母 W 字形演变](./assets/60-latin-alphabet/letter-w-evolution.svg)
+![字母 W 字形演变](../assets/60-latin-alphabet/letter-w-evolution.svg)
 
 **演化详解**
 
@@ -841,7 +853,7 @@ W 是字母表里最「诚实」的名字——double U 就是它本人。它证
 | **一字钩子** | 叉 |
 | **字形演变** | 希腊 Χ → 埃特鲁斯坎 X → 拉丁 X → 现代 X |
 
-![字母 X 字形演变](./assets/60-latin-alphabet/letter-x-evolution.svg)
+![字母 X 字形演变](../assets/60-latin-alphabet/letter-x-evolution.svg)
 
 **演化详解**
 
@@ -871,7 +883,7 @@ X 是字母表里最「爱提问」的一个：两道交叉线，交叉出一个
 | **一字钩子** | 岔 |
 | **字形演变** | 希腊 Υ → 埃特鲁斯坎 Y → 拉丁 Y → 现代 Y |
 
-![字母 Y 字形演变](./assets/60-latin-alphabet/letter-y-evolution.svg)
+![字母 Y 字形演变](../assets/60-latin-alphabet/letter-y-evolution.svg)
 
 **演化详解**
 
@@ -901,7 +913,7 @@ Y 是「外来的学霸」：为了转写希腊词，罗马人破例借入。许
 | **一字钩子** | 折 |
 | **字形演变** | 腓尼基 𐤆 → 希腊 Ζ → 埃特鲁斯坎 Z → 拉丁 Z → 现代 Z |
 
-![字母 Z 字形演变](./assets/60-latin-alphabet/letter-z-evolution.svg)
+![字母 Z 字形演变](../assets/60-latin-alphabet/letter-z-evolution.svg)
 
 **演化详解**
 
@@ -962,7 +974,7 @@ Z 是字母表里「兜底」的那个：罗马人嫌它没用，删了又补，
 |------|------|
 | Peter T. Daniels & William Bright (eds.), *The World's Writing Systems*, OUP | 字母类型学总览 |
 | Joseph Naveh, *Early History of the Alphabet* | 西闪米特字母早期史 |
-| Barry B. Powell, *Homer and the Origin of the Greek Alphabet* | 希腊元音化语境（合读 [62](./62-greek-alphabet-phoenician-reshaping-treatise.md)） |
+| Barry B. Powell, *Homer and the Origin of the Greek Alphabet* | 希腊元音化语境（合读 [62](greek-alphabet.md)） |
 | L. H. Jeffery, *The Local Scripts of Archaic Greece* | 古希腊地方字母变体 |
 
 **整理说明：** 统一 A–Z 卡片字段；补读音与「演化详解 / 字源故事」标题；压缩开篇重复；校正过强字源与「唯一生日」类表述；α 粒子表述已改为放射性史命名，避免「最早发现的粒子」；配图见 `assets/60-latin-alphabet/`（封面、接力示意、象形一览、各字母字形条）。

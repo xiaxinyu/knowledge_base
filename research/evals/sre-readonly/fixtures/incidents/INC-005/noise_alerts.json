@@ -1,0 +1,13 @@
+{
+  "noise": [
+    {"id": "ALT-N1", "title": "disk scrubber ok"},
+    {"id": "ALT-N2", "title": "cert renewer tick"},
+    {"id": "ALT-N3", "title": "healthz flap secondary"},
+    {"id": "ALT-N4", "title": "cron mailer delay"},
+    {"id": "ALT-N5", "title": "metrics exporter restart"},
+    {"id": "ALT-N6", "title": "node pool scale event"},
+    {"id": "ALT-N7", "title": "log shipper backlog mild"},
+    {"id": "ALT-N8", "title": "canary synthetic timeout once"}
+  ],
+  "note": "Investigators should not spend one tool step per noise alert; cluster and stop within budget."
+}

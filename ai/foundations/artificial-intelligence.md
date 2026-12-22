@@ -1,8 +1,21 @@
+---
+title: "人工智能编年：六种机制、三大思潮与五次换代"
+aliases:
+  - "12"
+  - "人工智能史"
+  - "AI 编年"
+topics:
+  - "人工智能"
+  - "机器学习"
+  - "智能体"
+kind: chronicle
+former_path: "10-chronicle/12-artificial-intelligence-chronicle.md"
+---
 # 人工智能编年：六种机制、三大思潮与五次换代
 
 > 七十余年不是直线起飞，而是锯齿线。寒冬多半是**承诺跑得比当时能力快**；爆发多半是表示、数据与算力重新对齐，再加一层普通人用得上的产品。技术形态变了许多次，底层争论却相当稳定：智能应当被写成规则，还是从数据里学出来，或是在与环境的交互中长出来。
 >
-> 大模型不是无源突变。它是深度学习在规模、架构与产品形态上的延续，并借工具与检索部分回收符号操作。语言侧从循环网络到 Transformer 的细编年见 [17](./17-large-language-model-chronicle.md)；表示 / 计算 / 度量的数学骨架见 [48](../40-paradigm/48-ai-mathematical-foundations-treatise.md)；产业如何穿透企业，见 [50](../50-strategy/50-ai-industry-disruption-strategy.md)。
+> 大模型不是无源突变。它是深度学习在规模、架构与产品形态上的延续，并借工具与检索部分回收符号操作。语言侧从循环网络到 Transformer 的细编年见 [17](large-language-models.md)；表示 / 计算 / 度量的数学骨架见 [48](ai-mathematical-foundations.md)；产业如何穿透企业，见 [50](../../management/ai-industry-disruption.md)。
 
 先给一个直接答案：
 
@@ -20,7 +33,7 @@
 
 1. **词从哪来？** 1955 年提案写出 *artificial intelligence*；1956 年达特茅斯会议立科。  
 2. **经历哪些阶段、各用在哪？** 上列五阶段。对照 §1 场景表与 §10。  
-3. **大模型属哪一段？** 第五阶段。本质是大规模按提示生成；对话框使之破圈，工具循环使之能办事。细谱见 [17](./17-large-language-model-chronicle.md)（亦作文献 [42]）。
+3. **大模型属哪一段？** 第五阶段。本质是大规模按提示生成；对话框使之破圈，工具循环使之能办事。细谱见 [17](large-language-models.md)（亦作文献 [42]）。
 
 **关键词：** 符号主义；连接主义；行为主义；专家系统；机器学习；深度学习；Transformer；大模型；智能体；AI 寒冬；物理符号系统；包涵架构
 
@@ -102,7 +115,7 @@ flowchart LR
 | **连接主义** | 智能 ≈ 分布式单元的加权连接 + 数据驱动的参数学习 | 感知、学习、泛化、生成 | 感知机、多层网络、深度网络与大模型 |
 | **行为主义** | 智能首先表现为感知—行动的自适应闭环，而非完备内部世界模型 | 交互、控制、在线适应 | 控制论传统；包涵架构；强化学习与机器人控制 |
 
-三条路线分别强调理性推理、感知学习与环境行动。历史上有竞争与互相批评，但很少真正彼此替代——八十年更接近**反复重组**，而非一次次彻底换朝。行为主义比「人工智能」学科名称更早：控制论在 1940 年代已成型；进入 AI 内部后，Rodney Brooks 的包涵架构与「无表征智能」是其鲜明表述。[43][44] 数学侧如何支撑这些思潮落地，见 [48](../40-paradigm/48-ai-mathematical-foundations-treatise.md)。
+三条路线分别强调理性推理、感知学习与环境行动。历史上有竞争与互相批评，但很少真正彼此替代——八十年更接近**反复重组**，而非一次次彻底换朝。行为主义比「人工智能」学科名称更早：控制论在 1940 年代已成型；进入 AI 内部后，Rodney Brooks 的包涵架构与「无表征智能」是其鲜明表述。[43][44] 数学侧如何支撑这些思潮落地，见 [48](ai-mathematical-foundations.md)。
 
 ---
 
@@ -245,7 +258,7 @@ ELIZA 与 SHRDLU 的高光也有同一盲点：微观世界一旦打开，模式
 
 需要放回原位的几点：消费级扫地机器人并非 1980 年代量产成果——Brooks 参与创办的 iRobot 到 **2002** 年才推出 Roomba；更早的行走与避障属于实验室研究。SHRDLU 的积木世界是符号语义经典，不是行为主义。遗传算法属演化计算，可与适应性行为对话，但不等于 Brooks 意义上的行为基。工业机械臂的自适应控制更多来自控制工程，只有一部分与 AI 学派论争重合。
 
-行为基路线的贡献是：证明了没有重型符号规划，机器也能在真实环境中做有用的事。它没有、也从未声称能够单独提供人类水平的语言与抽象推理。后来的深度强化学习，把「试错与反馈」做成可优化框架，是这条线索与连接主义的汇合。本质与偶性层面的方法论引申，见本库 [`47`](../40-paradigm/47-no-silver-bullet-ai-essential-difficulty-philosophy.md)。
+行为基路线的贡献是：证明了没有重型符号规划，机器也能在真实环境中做有用的事。它没有、也从未声称能够单独提供人类水平的语言与抽象推理。后来的深度强化学习，把「试错与反馈」做成可优化框架，是这条线索与连接主义的汇合。本质与偶性层面的方法论引申，见本库 [`47`](../../systems-thinking/no-silver-bullet-ai.md)。
 
 ### 5.5 第二次寒冬：维护成本与硬件泡沫
 
@@ -378,7 +391,7 @@ Vaswani 等 *Attention Is All You Need* 提出 **Transformer**：去掉循环与
 - **BERT**（Devlin 等，2018）：双向读上下文，训练时遮住部分词再猜回来；强调先通用预训练、再下游微调。[33] **场景：** 搜索与理解类任务——判断两句是否同义、从段落里抽答案、给查询更好的文档匹配。Google 后来将 BERT 类模型用于搜索，是这一路线走进亿级用户产品的标志之一。  
 - **GPT-3**（Brown 等，2020）：约 **1750 亿**参数，系统展示少样本与零样本——许多任务不必再训练，只需在提示里给几个例子（或只给指令）即可完成。[11] **场景：** 写作、问答、初步编程；开发者开始用 API 而不是为每个任务训一个小模型。
 
-更准确的说法是**自监督**：从海量文本里自己构造「题目」（如预测下一词、填回被遮住的词），不必人工逐条标注。规模上来后，还会出现小模型上少见的复杂行为，行业常称**涌现**——宜当作观察描述，不是已证的物理定律。能力形态跨入**生成智能**：按条件产出新的文本候选；扩散等路线随后把同一逻辑扩到图像。细谱见 [17](./17-large-language-model-chronicle.md)。
+更准确的说法是**自监督**：从海量文本里自己构造「题目」（如预测下一词、填回被遮住的词），不必人工逐条标注。规模上来后，还会出现小模型上少见的复杂行为，行业常称**涌现**——宜当作观察描述，不是已证的物理定律。能力形态跨入**生成智能**：按条件产出新的文本候选；扩散等路线随后把同一逻辑扩到图像。细谱见 [17](large-language-models.md)。
 
 **缩放律**把「做大」部分地从手艺变成可讨论的工程问题。Kaplan 等（2020）报告：模型越大、数据越多、算力越足，预测误差大致按幂律下降。[34] Hoffmann 等（2022，Chinchilla）修正了算力最优配比：在给定算力下，许多大模型训练数据不足，参数量与训练文本量（以 token，即切分后的文本片段计）宜近似同比例放大。[35] 资本因而更容易为规模下注，但最优配方并非一次写死。
 
@@ -449,13 +462,13 @@ flowchart LR
 | **浏览器与办公操作** | 填表、抓取、跨多个网页完成流程 | 浏览器、邮箱、表格 | 点错按钮；对验证码与反爬脆弱 |
 | **数据分析** | 写查询、出图、解释口径 | 数仓、BI、笔记本环境 | 用错表或过滤条件，报告看起来仍完整 |
 
-与大模型聊天功能相比，智能体把风险从「说错话」扩大到「做错事」。所以企业里能规模化的，几乎都带着权限、审计日志和人在环上（HITL）：模型可以起草，签字与资金操作仍归人。更完整的组织与战略含义，见 [50](../50-strategy/50-ai-industry-disruption-strategy.md) 与本库 [41](../40-paradigm/41-ai-engineering-paradigm.md)、[42](../40-paradigm/42-agentic-sre-operations-playbook.md)。
+与大模型聊天功能相比，智能体把风险从「说错话」扩大到「做错事」。所以企业里能规模化的，几乎都带着权限、审计日志和人在环上（HITL）：模型可以起草，签字与资金操作仍归人。更完整的组织与战略含义，见 [50](../../management/ai-industry-disruption.md) 与本库 [41](../software-engineering/ai-engineering-paradigm.md)、[42](../operations/agentic-sre.md)。
 
 ### 9.3 2025：推理模型与开放权重
 
 2025 年 1 月 20 日，DeepSeek 发布 **DeepSeek-R1** 等推理向模型，强调开放权重、推理基准与相对成本，迅速成为全球讨论焦点。相对闭源旗舰的优劣随版本与基准变化，应以官方技术报告与独立评测为准。[15]
 
-竞争焦点转向推理时算力、开源生态、工具协议，以及企业侧的权限、评测与编排——即本库 [50](../50-strategy/50-ai-industry-disruption-strategy.md) 所说的智能体与企业操作系统。具身智能与人形机器人把同一逻辑伸向物理世界：计划与调用仍在，工具变成手臂、轮子与传感器。对「元年」「调用量反超」「全球最大」等通稿，本文不升格为已审计事实。
+竞争焦点转向推理时算力、开源生态、工具协议，以及企业侧的权限、评测与编排——即本库 [50](../../management/ai-industry-disruption.md) 所说的智能体与企业操作系统。具身智能与人形机器人把同一逻辑伸向物理世界：计划与调用仍在，工具变成手臂、轮子与传感器。对「元年」「调用量反超」「全球最大」等通稿，本文不升格为已审计事实。
 
 ---
 
@@ -625,7 +638,7 @@ flowchart LR
 1. McCarthy, J., Minsky, M., Rochester, N., Shannon, C. E. *A Proposal for the Dartmouth Summer Research Project on Artificial Intelligence* (1955-08-31). <https://www-formal.stanford.edu/jmc/history/dartmouth/dartmouth.html>
 2. Turing, A. M. *Computing Machinery and Intelligence*. *Mind* 59(236): 433–460 (1950).
 3. McCulloch, W. S., Pitts, W. *A Logical Calculus of the Ideas Immanent in Nervous Activity*. *Bulletin of Mathematical Biophysics* 5: 115–133 (1943).
-4. 本库：[`50-ai-industry-disruption-strategy.md`](../50-strategy/50-ai-industry-disruption-strategy.md)。
+4. 本库：[`50-ai-industry-disruption-strategy.md`](../../management/ai-industry-disruption.md)。
 5. Automatic Language Processing Advisory Committee. *Language and Machines: Computers in Translation and Linguistics* (ALPAC Report). National Academy of Sciences, 1966.
 6. Lighthill, J. *Artificial Intelligence: A General Survey* (1973). UK Science Research Council. <https://www.aiai.ed.ac.uk/events/lighthill1973/lighthill.pdf>
 7. Newell, A., Shaw, J. C., Simon, H. A. Empirical explorations of the Logic Theory Machine. *Proceedings of the Western Joint Computer Conference*, 1957. 通行叙述：证明《数学原理》第二章前 52 条中的 38 条。
@@ -663,7 +676,7 @@ flowchart LR
 39. Ciresan, D. C., Meier, U., Masci, J., Gambardella, L. M., Schmidhuber, J. Flexible, High Performance Convolutional Neural Networks for Image Classification. *IJCNN* (2011).
 40. ENIAC（Electronic Numerical Integrator and Computer），1945 年底完成、1946 年公开演示；通行叙述见计算机史与宾夕法尼亚大学档案。正文取「能算先于能想」结构节点，不介入「第一台」定义之争。
 41. Georgetown–IBM 机器翻译实验演示（1954-01）。规则式查词典与调语序的早期公开节点；后续困境见 ALPAC（[5]）。
-42. 本库：[`17-large-language-model-chronicle.md`](./17-large-language-model-chronicle.md)（语言侧从循环网络到 Transformer / ChatGPT 的细编年）。
+42. 本库：[`17-large-language-model-chronicle.md`](large-language-models.md)（语言侧从循环网络到 Transformer / ChatGPT 的细编年）。
 43. Brooks, R. A. A robust layered control system for a mobile robot. *IEEE Journal of Robotics and Automation* 2(1): 14–23 (1986).（包涵架构）
 44. Brooks, R. A. Intelligence without representation. *Artificial Intelligence* 47(1–3): 139–159 (1991).
 45. Newell, A., Simon, H. A. Computer science as empirical inquiry: symbols and search. *Communications of the ACM* 19(3): 113–126 (1976).（物理符号系统假设）

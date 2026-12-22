@@ -1,3 +1,16 @@
+---
+title: "从 ReAct 到 Agent Teams：协议通道与协作语义"
+aliases:
+  - "45"
+  - "Agent Teams"
+  - "多智能体协作"
+topics:
+  - "Agent"
+  - "多智能体"
+  - "协作"
+kind: treatise
+former_path: "40-paradigm/45-agent-teams-collaboration-treatise.md"
+---
 # 从 ReAct 到 Agent Teams：协议通道与协作语义
 
 > 做了两个月的 Agent 开发，我越来越确信：当前 Agent 能真正完成任务，很大程度取决于 **ReAct（Reasoning + Acting）** 模式的出现。ReAct 来自 Yao 等人 2022 年的论文（ICLR 2023），核心循环是「Thought → Action → Observation」——思考下一步该做什么，执行动作，观察环境返回的信息，再进入下一轮思考。
@@ -10,7 +23,7 @@
 
 > **Agent ≈ ReAct 循环 + 工具 + 上下文。多 Agent 的增益主要来自协作与知识转移机制，而不是「人头数」——EvoChamber 的受控消融显示：关掉跨 Agent 知识转移后，20 Agent 池与单 Agent 持平。要做成真正的 Team，需要：有兜底能力的 Leader、讨论→共识→执行协议、Worker 横向通信、协商式 OKR、Mission/岗位锚定，以及集体复盘驱动的团队演化；MCP（工具）与 A2A/ANP（Agent 间）解决通道，不自动解决语义。**
 
-**40-paradigm 系列导读：** 上游见 [40](./40-unix-agent-stateless-philosophy.md)（无状态与可组合工具）、[41](./41-ai-engineering-paradigm.md)（组织如何承接提效）。运维侧落地见 [42](./42-agentic-sre-operations-playbook.md)、产业前沿见 [44](./44-agentic-ops-frontier-treatise.md)。横切镜片见 [43](./43-entropy-complex-systems-philosophy.md)。本文回答：**单 Agent 的 ReAct 循环之上，协作机制应如何设计。**
+**相关阅读：** 上游见 [40](unix-agent-stateless.md)（无状态与可组合工具）、[41](../software-engineering/ai-engineering-paradigm.md)（组织如何承接提效）。运维侧落地见 [42](../operations/agentic-sre.md)、产业前沿见 [44](../operations/agentic-ops.md)。横切镜片见 [43](../../systems-thinking/entropy-complex-systems.md)。本文回答：**单 Agent 的 ReAct 循环之上，协作机制应如何设计。**
 
 ## 摘要
 
@@ -28,7 +41,7 @@
 3. [无状态本质与上下文管理](#3-无状态本质与上下文管理)
 4. [从单 Agent 到 Agent Teams：必然的进化方向](#4-从单-agent-到-agent-teams必然的进化方向)
 5. [当前 Leader–Worker 架构的不足](#5-当前-leaderworker-架构的不足)
-6. [协议层与产业底座：能说话 ≠ 会协作](#6-协议层与产业底座能说话-会协作)
+6. [协议层与产业底座：能说话 ≠ 会协作](#6-协议层与产业底座能说话--会协作)
 7. [业界已有的探索：五阶段生命周期链](#7-业界已有的探索五阶段生命周期链)
 8. [设计提案：真正的 Agent Team 机制](#8-设计提案真正的-agent-team-机制)
 9. [与现有框架的差异](#9-与现有框架的差异)
@@ -81,13 +94,13 @@ Agent 本质上就是这个循环的实现，而且可以非常简单。pi-agent
 
 我们无法单独解决模型的「思考」问题，那是算法与预训练团队的主场。但工程可以积极解决「行动」与「观察」——提供更好的工具、返回更结构化的执行结果、把关键写操作留在人在环上。这能极大减少幻觉和弯路，不是因为模型变聪明了，而是因为它做决策的依据更充分了。
 
-与本库 [42](./42-agentic-sre-operations-playbook.md) / [44](./44-agentic-ops-frontier-treatise.md) 一致：运维场景尤应先把只读取证与证据包做扎实，再谈有界自治。
+与本库 [42](../operations/agentic-sre.md) / [44](../operations/agentic-ops.md) 一致：运维场景尤应先把只读取证与证据包做扎实，再谈有界自治。
 
 ---
 
 ## 3. 无状态本质与上下文管理
 
-无状态哲学主线（Unix → Agent、遗忘何以强于失控记忆、状态应落在外部可组合介质）见 [40](./40-unix-agent-stateless-philosophy.md)。本节只补 **Agent Team 所需的工程增量**：为何「上下文即记忆」仍是生产默认，以及多 Agent 时外部记忆为何变成协作前提。
+无状态哲学主线（Unix → Agent、遗忘何以强于失控记忆、状态应落在外部可组合介质）见 [40](unix-agent-stateless.md)。本节只补 **Agent Team 所需的工程增量**：为何「上下文即记忆」仍是生产默认，以及多 Agent 时外部记忆为何变成协作前提。
 
 大模型每次调用都是独立前向计算；「记得上次」只是把历史再塞进 context。人学习会改写突触，模型不会——经验若不落盘、下次不回灌，等于没发生。因此 Agent 不会「自动变强」，只在你建了外部记忆的那部分变强：RAG、记忆压缩、Skill、知识库、轨迹仓库，以及团队级组织记忆（工程对照如 Organizational Memory 一类产品能力）[^agno-memory]，都是在替模型做它做不到的持久化。
 
@@ -414,7 +427,7 @@ EvoChamber 的受控结果再次提醒：没有跨 Agent 转移与协作结构�
 | **企业（中期）** | Mission + OKR，复盘，人才梯度 | Worker 横向沟通，岗位 JD |
 | **生态（远期）** | 多 Team 网络 | 契约、竞合、跨组织 A2A/ANP 知识交换 |
 
-多数生产系统仍在「部落→城邦」；第 8 节提案对应「企业」层最低完备集。生态层依赖协议与治理成熟度，见第 6 节与本库 [44](./44-agentic-ops-frontier-treatise.md)。
+多数生产系统仍在「部落→城邦」；第 8 节提案对应「企业」层最低完备集。生态层依赖协议与治理成熟度，见第 6 节与本库 [44](../operations/agentic-ops.md)。
 
 ---
 
@@ -430,7 +443,7 @@ EvoChamber 的受控结果再次提醒：没有跨 Agent 转移与协作结构�
 
 当前整体处于 **L3 → L4**。Meta-Team / EvoChamber 标志 **L4 → L5** 的研究过渡开始——证明演化机制有增益，不等于生产上可无人值守组建组织。
 
-与本库 [44](./44-agentic-ops-frontier-treatise.md) 的比例制自治（Observe / Advise / Act with approval / Act autonomously）正交：
+与本库 [44](../operations/agentic-ops.md) 的比例制自治（Observe / Advise / Act with approval / Act autonomously）正交：
 
 - 本表描述**协作形态成熟度**；
 - 比例制描述**对生产写操作的风险授权**。

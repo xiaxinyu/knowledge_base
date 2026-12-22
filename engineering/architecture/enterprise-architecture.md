@@ -1,3 +1,15 @@
+---
+title: "企业架构：战略如何译成可执行安排"
+aliases:
+  - "20"
+  - "企业架构"
+  - "TOGAF"
+topics:
+  - "企业架构"
+  - "业务与 IT 对齐"
+kind: treatise
+former_path: "20-architecture/enterprise/20-enterprise-architecture-treatise.md"
+---
 # 企业架构：战略如何译成可执行安排
 
 > 数字化建设过程中常见一种错位。业务关注流程，信息技术关注系统，数据团队关注口径，研发关注代码，各方都在讨论架构，所指对象却并不相同。

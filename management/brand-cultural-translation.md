@@ -1,10 +1,22 @@
+---
+title: "品牌文化译介：文化折扣、文化溢价与符号—叙事—价值"
+aliases:
+  - "51"
+  - "品牌译介"
+  - "文化折扣"
+topics:
+  - "品牌"
+  - "文化译介"
+kind: translation
+former_path: "50-strategy/51-brand-cultural-translation.md"
+---
 # 品牌文化译介：文化折扣、文化溢价与符号—叙事—价值
 
 > 品牌走出国门，可能因意义衰减遭遇**文化折扣**，也可能因异域魅力获得**文化溢价**。品牌文化译介的目标，就是：**少打折扣，多造溢价。**
 >
 > 全文按品牌三层结构、折扣与溢价、符号—叙事—价值三层译介、中国品牌的认同与路径展开。
 
-**50-strategy 导读：** 产业穿透见 [50](./50-ai-industry-disruption-strategy.md)；Token 计价见 [52](./52-token-economics-treatise.md)。字母作为跨文化符号的象形前史，见 [60](../60-languages/60-latin-alphabet-pictographic-fossils-treatise.md)。
+**相关阅读：** 产业穿透见 [50](ai-industry-disruption.md)；Token 计价见 [52](../economy-society/token-economics.md)。字母作为跨文化符号的象形前史，见 [60](../languages/writing-systems/latin-alphabet.md)。
 
 ## 摘要
 

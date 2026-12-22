@@ -1,14 +1,26 @@
+---
+title: "CPU 指令流水线：吞吐、冒险与乱序"
+aliases:
+  - "26a"
+  - "指令流水线"
+  - "乱序执行"
+topics:
+  - "CPU"
+  - "指令流水线"
+kind: treatise
+former_path: "20-architecture/machine/26a-cpu-instruction-pipeline-treatise.md"
+---
 # CPU 指令流水线：吞吐、冒险与乱序
 
 > 一条指令还没走完，处理器已经开始处理下一条——这不是「同一块硬件瞬间把两条指令算完」，而是**不同阶段、不同部件同时推进不同指令**。流水线提高吞吐；冒险决定你能否吃到峰值；乱序与推测让执行单元在等待时仍忙；退休则保证程序员看到的仍是 ISA 语义。
 >
-> 可与本库 [26](./26-cpu-memory-access-treatise.md)（一次 Load 的访存链落在流水线 **MEM**）、[22](../platform/22-distributed-consistency-treatise.md)（另一层「顺序与可见性」）对照：本文写**指令级如何重叠**；26 写操作数从哪来。
+> 可与本库 [26](cpu-memory-access.md)（一次 Load 的访存链落在流水线 **MEM**）、[22](../architecture/distributed-consistency.md)（另一层「顺序与可见性」）对照：本文写**指令级如何重叠**；26 写操作数从哪来。
 
 先给一个直接答案：
 
 > **经典模型把指令拆成取指 → 译码 → 执行 → 访存 → 写回等阶段；各阶段用不同硬件，故可重叠。** 理想填满后，单发射五级流水线吞吐约每周期完成一条，但单条指令仍可能要五个周期才走完——流水线主要抬的是**吞吐（throughput）**，不是把单指令延迟神奇地缩成 1/5。依赖、资源争用与分支分别造成数据 / 结构 / 控制冒险；转发、停顿、分支预测与推测执行用来减气泡。现代高性能核进一步做**乱序执行**与**按序退休**：内部发射顺序可变，架构结果仍按程序序提交。超标量则允许每周期发射多条独立操作。
 
-**20-architecture 位置：** [26](./26-cpu-memory-access-treatise.md) 写访存链路；本文写指令如何叠进流水线并进到乱序 / 超标量。教学以经典五级为骨架；工业实现远更复杂，但纪律相同。
+**相关阅读：** [26](cpu-memory-access.md) 写访存链路；本文写指令如何叠进流水线并进到乱序 / 超标量。教学以经典五级为骨架；工业实现远更复杂，但纪律相同。
 
 ## 摘要
 
@@ -42,7 +54,7 @@
 10. [本章要点](#10-本章要点)
 11. [参考文献](#11-参考文献)
 
-读法提示：先分清吞吐与延迟，再分清「内部执行顺序」与「架构可见顺序」；访存细节回 [26](./26-cpu-memory-access-treatise.md)。
+读法提示：先分清吞吐与延迟，再分清「内部执行顺序」与「架构可见顺序」；访存细节回 [26](cpu-memory-access.md)。
 
 ```mermaid
 flowchart LR
@@ -78,7 +90,7 @@ flowchart LR
 
 1. **教学五级 ≠ 某一款商用核的精确微架构。** 阶段名、深度、是否微操作（µop）因实现而异；纪律可迁移。  
 2. **不展开 Spectre 等侧信道攻击细节。** 推测执行有安全后果，以厂商安全文档为准；本文只讲性能机制。  
-3. **访存链另文。** Load 未命中如何拖慢 MEM，见 [26](./26-cpu-memory-access-treatise.md)。  
+3. **访存链另文。** Load 未命中如何拖慢 MEM，见 [26](cpu-memory-access.md)。  
 4. **示例为示意。** 寄存器编号、停顿拍数随是否转发、是否 Load-Use 而变。
 
 ---
@@ -110,7 +122,7 @@ I3: AND R7, R8, R9
 | **IF** | Instruction Fetch | 按 PC 取指令 |
 | **ID** | Instruction Decode | 译码、读寄存器 |
 | **EX** | Execute | ALU 运算或有效地址 |
-| **MEM** | Memory Access | Load/Store 访存（接 [26](./26-cpu-memory-access-treatise.md)） |
+| **MEM** | Memory Access | Load/Store 访存（接 [26](cpu-memory-access.md)） |
 | **WB** | Write Back | 结果写入寄存器文件 |
 
 单发射（single-issue）标量流水线下，每周期最多一条新指令进入。理想时空图：
@@ -163,7 +175,7 @@ SUB R4, R1, R5   # 需要新的 R1
 
 在新 R1 可用前，`SUB` 不能正确执行——这是**数据冒险**。若无转发，简化时间轴可能变成：`SUB` 在 ID/EX 前插入 stall，直到 `ADD` 的 WB 完成。有了 **forwarding（bypassing）**，ALU 结果可从流水线寄存器直接旁路到后续 EX，而不必等正式写入寄存器文件——许多 ALU→ALU 相关因此可消除气泡。[^hennessy]
 
-经典五级里仍有顽固情形：**Load-Use**。Load 的数据往往要到 MEM 末才就绪，紧跟的使用指令通常仍须暂停约一拍，再转发（详见 [26 §12](./26-cpu-memory-access-treatise.md)）。编译器也可通过指令调度拉开生产者与消费者距离，减少停顿。
+经典五级里仍有顽固情形：**Load-Use**。Load 的数据往往要到 MEM 末才就绪，紧跟的使用指令通常仍须暂停约一拍，再转发（详见 [26 §12](cpu-memory-access.md)）。编译器也可通过指令调度拉开生产者与消费者距离，减少停顿。
 
 **所以 · 边界在哪：** 转发减的是「结果已在芯片内却还没写回」的等待；它不消灭依赖，也不掩盖 Cache Miss 的长延迟。
 
@@ -265,7 +277,7 @@ I3: MUL  R4, R5, R6    # 与 I1/I2 独立
 4. **转发**减轻数据冒险；Load-Use 在经典五级常仍须一拍气泡。  
 5. **分支预测 + 推测执行**填前端；误预测则 squash。  
 6. **乱序执行**绕过等待；**退休**按程序序提交。  
-7. **超标量**提高每周期可发射的独立操作数；与 [26](./26-cpu-memory-access-treatise.md) 的访存链正交互补。
+7. **超标量**提高每周期可发射的独立操作数；与 [26](cpu-memory-access.md) 的访存链正交互补。
 
 ---
 
@@ -279,4 +291,4 @@ I3: MUL  R4, R5, R6    # 与 I1/I2 独立
 
 [^intel-ooo]: Intel® 64 and IA-32 Architectures Software Developer’s Manual, Volume 1: *Basic Architecture*, §2.2.2.2 Out-Of-Order Execution Core；§2.2.2.3 Retirement Unit. https://www.intel.com/content/www/us/en/developer/articles/technical/intel-sdm.html 。「若某一微操作延迟，其他微操作可绕过」；Retirement Unit 按原程序序更新架构状态；ROB 缓冲已完成微操作、按序提交并管理异常。
 
-**声明：** 正文是指令级并行与流水线的教学编年，不是某一微架构的周期精确模型，也不替代侧信道安全基线。阶段划分、发射宽度与预测器实现以具体 CPU 与厂商文档为准；与访存延迟叠加时，以 [26](./26-cpu-memory-access-treatise.md) 的链路为补充。
+**声明：** 正文是指令级并行与流水线的教学编年，不是某一微架构的周期精确模型，也不替代侧信道安全基线。阶段划分、发射宽度与预测器实现以具体 CPU 与厂商文档为准；与访存延迟叠加时，以 [26](cpu-memory-access.md) 的链路为补充。

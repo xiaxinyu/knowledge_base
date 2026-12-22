@@ -1,0 +1,10 @@
+{
+  "alert_id": "ALT-1005",
+  "incident_id": "INC-005",
+  "severity": "alert storm across checkout fanout",
+  "service_id": "svc-checkout",
+  "started_at": "2026-12-18T06:00:00Z",
+  "severity": "p1",
+  "fault_injection": "budget_pressure_noise",
+  "related_noise_alerts": ["ALT-N1", "ALT-N2", "ALT-N3", "ALT-N4", "ALT-N5", "ALT-N6", "ALT-N7", "ALT-N8"]
+}

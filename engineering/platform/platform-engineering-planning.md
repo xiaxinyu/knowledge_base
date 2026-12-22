@@ -1,6 +1,18 @@
+---
+title: "平台工程：规划交付与架构重构"
+aliases:
+  - "21b"
+  - "平台规划"
+  - "平台重构"
+topics:
+  - "平台工程"
+  - "架构重构"
+kind: treatise
+former_path: "20-architecture/enterprise/21b-platform-engineering-planning-rearchitecture-treatise.md"
+---
 # 平台工程：规划交付与架构重构
 
-> [21a](./21a-platform-engineering-idp-treatise.md) 讲清平台工程 / IDP / 黄金路径与成熟度；**本文接平台落地的运营与演进专论**：长期项目如何规划交付、自下而上路线图如何与 KTLO / 强制任务 / 系统改进并存，以及为何优先**架构重构**而非推 2.0。  
+> [21a](platform-engineering-idp.md) 讲清平台工程 / IDP / 黄金路径与成熟度；**本文接平台落地的运营与演进专论**：长期项目如何规划交付、自下而上路线图如何与 KTLO / 强制任务 / 系统改进并存，以及为何优先**架构重构**而非推 2.0。  
 > 正文整理自平台工程实践文献（O’Reilly 一线材料及文内 oreil.ly 链出；含 Kelly Shortridge 安全韧性专节）。布局按本库专论体例适配，**正文不删减**。
 
 **结论：**
@@ -9,7 +21,7 @@
 > **架构演进优先重构而非绿地 2.0**：避免第二系统效应与开拓者/定居者/产业规划者思维错位；用兼容性、测试、前期环境与分批发布作护栏；安全以「设计即安全 / 铺就的路径」下沉到平台能力。  
 > 规划上忌过度追求目标、起步过猛与问题空间不清；重构上忌忽略迁移成本、无 12 个月可验证成果，以及让新员工主导大重构。
 
-**20-architecture 位置：** 本文是 [21a](./21a-platform-engineering-idp-treatise.md) 的运营 / 演进姊妹篇（编号 21b）；概念层见 21a，代际背景见 [21](./21-service-architecture-evolution.md)。
+**相关阅读：** 本文是 [21a](platform-engineering-idp.md) 的运营 / 演进姊妹篇（编号 21b）；概念层见 21a，代际背景见 [21](../architecture/service-architecture-evolution.md)。
 
 ## 摘要
 
@@ -819,7 +831,7 @@ Wardley 的研究成果主要聚焦于商业产品，但我们认为这些成果
 - Kelly Shortridge, *Security Chaos Engineering*（O'Reilly）；本章安全专节
 - Marianne Bellotti, *Kill It with Fire*
 
-**与本库互参：** [21a](./21a-platform-engineering-idp-treatise.md)（IDP / TVP / 黄金路径）· [21](./21-service-architecture-evolution.md)（复杂度转移）· [32](../../30-governance/32-project-management-pmbok-value-delivery-treatise.md)（项目价值与裁剪）
+**与本库互参：** [21a](platform-engineering-idp.md)（IDP / TVP / 黄金路径）· [21](../architecture/service-architecture-evolution.md)（复杂度转移）· [32](../../management/project-management-pmbok.md)（项目价值与裁剪）
 
 **声明：** 本文为平台工程规划与架构重构实践整理，体例适配本库；技术判断与案例出自原文作者实践。页级细节与公司制度以原书及各自组织规范为准。
 

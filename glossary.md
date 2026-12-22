@@ -1,6 +1,6 @@
 # Glossary
 
-全库缩写首选写法。缩写首次出现时标注全称。立意见 [README.md](./README.md)；命名与体裁见 [conventions.md](./conventions.md)；文稿索引见各域 README。
+全库缩写首选写法。缩写首次出现时标注全称。查找入口见 [README.md](./README.md)；命名与体裁见 [conventions.md](./conventions.md)；文稿索引见 [maps/catalog.md](./maps/catalog.md)。
 
 | 缩写 | 全称 | 首选中文 | 含义 |
 |------|------|----------|------|

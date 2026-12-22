@@ -1,9 +1,23 @@
+---
+title: "英语信息包装：*It* · *There be* · 被动语态"
+aliases:
+  - "69"
+  - "英语信息包装"
+  - "形式主语"
+  - "被动语态"
+topics:
+  - "英语"
+  - "信息包装"
+  - "语法"
+kind: treatise
+former_path: "60-languages/69-english-it-there-passive-information-packaging-treatise.md"
+---
 # 英语信息包装：*It* · *There be* · 被动语态
 
 > 不要把 *It* 形式主语、*There be*、被动语态当成三条互不相干的标签。  
 > 母语者用它们给听者的大脑「安排座位」：先轻后重、先报新存在、先对准该看的镜头。
 
-![封面 · 给听者大脑安排座位](./assets/69-information-packaging/00-cover-three-seats.svg)
+![封面 · 给听者大脑安排座位](../assets/69-information-packaging/00-cover-three-seats.svg)
 
 **图 1 · 三结构总览：** *It*（轻椅子）· *There be*（聚光灯）· 被动（摄影机）——同一目标：听者一次不要搬太重。
 
@@ -50,7 +64,7 @@
 
 **本节学什么：** 开口或写作前，用一张卡决定「先想哪条」——比死记三个标签快。
 
-![选型卡](./assets/69-information-packaging/06-three-structure-decision.svg)
+![选型卡](../assets/69-information-packaging/06-three-structure-decision.svg)
 
 **图 2 · 选型：** 主语太重？→ *It*。介绍新东西？→ *There be*。镜头先拍谁？→ 主动 / 被动。
 
@@ -157,7 +171,7 @@
 
 它们是在帮听者降低处理压力。
 
-![It 形式主语对照](./assets/69-information-packaging/01-it-formal-subject.svg)
+![It 形式主语对照](../assets/69-information-packaging/01-it-formal-subject.svg)
 
 **图 3 · *It* 占座：** 左＝重主语先上；右＝轻支架先上、大菜后上。
 
@@ -195,7 +209,7 @@
 
 英语非常喜欢一种信息节奏，先建立句子骨架，再填入重量较大的信息。英语里经常出现：
 
-![先轻后重](./assets/69-information-packaging/02-light-before-heavy.svg)
+![先轻后重](../assets/69-information-packaging/02-light-before-heavy.svg)
 
 **图 4 · 小盒子 vs. 大箱子：** 意思可同，节奏不同；英语常偏爱先骨架再填重。
 
@@ -243,7 +257,7 @@
 
 而更像：「我们现在发现了一个问题。」然后再告诉你：*with the computer.* 问题和什么有关？电脑。
 
-![There be 聚光灯](./assets/69-information-packaging/03-there-be-spotlight.svg)
+![There be 聚光灯](../assets/69-information-packaging/03-there-be-spotlight.svg)
 
 **图 5 · 聚光灯 / 报幕：** 先宣布新存在，再补 *with…* 等细节。
 
@@ -288,7 +302,7 @@
 
 这就是 *There be* 最重要的功能之一：
 
-![旧信息 vs 新信息](./assets/69-information-packaging/04-given-vs-new.svg)
+![旧信息 vs 新信息](../assets/69-information-packaging/04-given-vs-new.svg)
 
 **图 6 · 引入后再用 *the*：** 新人进门（*a man*）→ 已成话题（*the man*）。
 
@@ -351,7 +365,7 @@
 
 镜头先对准「发生了什么事的那个东西」。
 
-![被动镜头](./assets/69-information-packaging/05-passive-camera.svg)
+![被动镜头](../assets/69-information-packaging/05-passive-camera.svg)
 
 **图 7 · 两个镜头入口：** 主动先「谁」；被动先「那东西」。
 
@@ -362,7 +376,7 @@
 | **公式** | 被动：宾语提前 + *be*（时态变）+ 过去分词（+ *by* 施事，可省） |
 | **不止「不知道谁」** | ① 施事未知；② 施事不重要；③ **话题 / 旧信息**要放句首（本文镜头说）；④ 语体（说明文、新闻）。可并存。 |
 | **与 §1 表对齐** | 「先把已经知道的放到前面」= 动机③；学的时候不要记成「被动＝一定已知」。 |
-| **合读 67** | [67](./67-english-native-verb-force-hierarchy-treatise.md) 的「摄影机」谈及物 / 不及物；本文谈主动 / 被动——隐喻可通，问题不同。 |
+| **合读 67** | [67](english-native-verb-thinking.md) 的「摄影机」谈及物 / 不及物；本文谈主动 / 被动——隐喻可通，问题不同。 |
 
 > **自测：** 同一事实「汤姆打破窗户」，写主动一句、被动一句，并各写「镜头先对准谁」。
 
@@ -486,4 +500,4 @@
 |----|------|
 | **材料** | 莎士比亚鸭 · 陆梦露（2026-11-19）· [原文](https://mp.weixin.qq.com/s/ksomG4agl8zmenmkRMlspA) |
 | **权威** | Cambridge / British Council；文中隐喻是教学钩，不是定谳 |
-| **合读** | [63](./63-english-sentence-elements-treatise.md) · [67](./67-english-native-verb-force-hierarchy-treatise.md) |
+| **合读** | [63](english-sentence-elements.md) · [67](english-native-verb-thinking.md) |

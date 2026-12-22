@@ -1,6 +1,19 @@
+---
+title: "Agentic Ops：2025–2026 年十条产业动向"
+aliases:
+  - "44"
+  - "Agentic Ops"
+  - "AI 运维"
+topics:
+  - "Agent"
+  - "运维"
+  - "可观测"
+kind: treatise
+former_path: "40-paradigm/44-agentic-ops-frontier-treatise.md"
+---
 # Agentic Ops：2025–2026 年十条产业动向
 
-> 「AIOps 压发现、LLM + Agent 压理解取证、MTTR 怎么拆」——本库 [42](./42-agentic-sre-operations-playbook.md) 已立论，本文不重讲。
+> 「AIOps 压发现、LLM + Agent 压理解取证、MTTR 怎么拆」——本库 [42](agentic-sre.md) 已立论，本文不重讲。
 >
 > 本文只做一件事：把 2025–2026 年可核验的海外一线资料过一遍——云厂商产品公告、Gartner 调研与治理研究、学术基准与混沌工程论文、可观测厂商的 Agent 发布——整理**十条正在发生的产业动向**。每条附原始出处，**你可以自己去验证**；文中厂商数字与生产案例均为公开观察，**须用本组织基线复核**，不可直接当 KPI 保证值。
 >
@@ -10,7 +23,7 @@
 
 > **Agentic Ops 的主线不是「再写更多脚本」，而是：让 Agent 在只读取证与受控缓解上缩短 MTTR；用多智能体与比例制自治管住风险；用 MCP / OpenTelemetry GenAI 把工具调用与推理链路纳入治理与可观测；再用基准、混沌工程与云厂商底座，把能力验进生产——而不是承诺无人值守自愈。**
 
-**40-paradigm 系列导读：** 上游见 [40](./40-unix-agent-stateless-philosophy.md) 工具为何要职责明确、可组合；[41](./41-ai-engineering-paradigm.md) 组织如何用 5+2 承接提效；[42](./42-agentic-sre-operations-playbook.md) 如何把人机分工落到 MTTR 可验证压缩。横切镜片见 [43](./43-entropy-complex-systems-philosophy.md)。协作机制专论见 [45](./45-agent-teams-collaboration-treatise.md)。本文是 **42 的产业前沿对照**：42 讲「怎么做」，本文讲「行业正在往哪走」。
+**相关阅读：** 上游见 [40](../agents/unix-agent-stateless.md) 工具为何要职责明确、可组合；[41](../software-engineering/ai-engineering-paradigm.md) 组织如何用 5+2 承接提效；[42](agentic-sre.md) 如何把人机分工落到 MTTR 可验证压缩。横切镜片见 [43](../../systems-thinking/entropy-complex-systems.md)。协作机制专论见 [45](../agents/agent-teams-collaboration.md)。本文是 **42 的产业前沿对照**：42 讲「怎么做」，本文讲「行业正在往哪走」。
 
 ## 摘要
 
@@ -25,7 +38,7 @@
 - [摘要](#摘要)
 1. [开篇：从「AIOps 落地」到「Agent 修故障」](#1-开篇从aiops-落地到agent-修故障)
 2. [能力跃迁：动态自治故障处置](#2-能力跃迁动态自治故障处置)
-3. [协作架构：单体 Agent → 多智能体](#3-协作架构单体-agent-多智能体)
+3. [协作架构：单体 Agent → 多智能体](#3-协作架构单体-agent--多智能体)
 4. [治理边界：比例制分级自治](#4-治理边界比例制分级自治)
 5. [全生命周期：Agentic DevOps](#5-全生命周期agentic-devops)
 6. [反向命题：SRE for AI Agent](#6-反向命题sre-for-ai-agent)
@@ -41,7 +54,7 @@
 
 ## 1. 开篇：从「AIOps 落地」到「Agent 修故障」
 
-如何用人机分工压缩 MTTR、为何默认只读取证 + 人在环上——见 [42](./42-agentic-sre-operations-playbook.md)。本文从产业侧接着问：这些能力如何以**产品形态、协议标准、评测基准与治理框架**同时推进。下文十条动向按逻辑主线编排：
+如何用人机分工压缩 MTTR、为何默认只读取证 + 人在环上——见 [42](agentic-sre.md)。本文从产业侧接着问：这些能力如何以**产品形态、协议标准、评测基准与治理框架**同时推进。下文十条动向按逻辑主线编排：
 
 | 逻辑层 | 对应动向 | 核心问题 |
 | ------ | -------- | -------- |
@@ -74,7 +87,7 @@
 
 评测侧也在跟上。SREGym（2026）给出面向 AI SRE Agent 的**高保真实时基准**：在贴近云原生生产栈的 live 环境中注入多层级故障、环境噪声与亚稳态 / 相关故障等模式，当前约含 **90** 个挑战题；对前沿 Agent 的评测显示，不同失败类型上的端到端表现可差约 **40%**——说明「会聊天」与「能在真实故障分布上闭环」远不是一回事。[^sregym-2026]
 
-与 [42](./42-agentic-sre-operations-playbook.md) 的衔接：生产默认仍应是**只读调查 + 证据包 + 人执行写操作**；动态 RCA 先压缩 \(T_{context}\) 与 MTTK，再谈有界自治。
+与 [42](agentic-sre.md) 的衔接：生产默认仍应是**只读调查 + 证据包 + 人执行写操作**；动态 RCA 先压缩 \(T_{context}\) 与 MTTK，再谈有界自治。
 
 **出处锚点：** SREGym: A Live Benchmark for AI SRE Agents（arXiv:2605.07161，2026）；Azure SRE Agent 事故响应能力说明。[^sregym-2026][^azure-sre-ir]
 
@@ -107,7 +120,7 @@
 
 > 落地时优先学「角色切分与协商机制」，不要把单一环境的准确率写进对外 SLA。
 
-协作语义（讨论→共识→横向通信→集体复盘；MCP ≠ Team）见专论 [45](./45-agent-teams-collaboration-treatise.md)；本节只记运维场景下的角色切分与产业参照。
+协作语义（讨论→共识→横向通信→集体复盘；MCP ≠ Team）见专论 [45](../agents/agent-teams-collaboration.md)；本节只记运维场景下的角色切分与产业参照。
 
 **出处锚点：** AWS Samples – Incident Management Multi-Agent System using Bedrock AgentCore；AWS ML Blog – Build multi-agent SRE assistants with AgentCore；Microsoft Triangle（ASE 2025）。[^aws-multi-agent][^aws-sre-assistants][^triangle]
 
@@ -316,7 +329,7 @@ Datadog 已宣布 **原生支持** OpenTelemetry GenAI Semantic Conventions（v1
 
 > **AI Agent 正在从「工具」变成「运维体系的一部分」。它不是替代 SRE，而是让 SRE 从写脚本、盯告警，变成设计 Agent、配治理。谁先看懂这个变化，谁就先占了位置。**
 
-落地时，建议与本库 [42 Agentic SRE Operations Playbook](./42-agentic-sre-operations-playbook.md) 对照阅读：本文回答「行业前沿是什么」；42 回答「在组织内如何按人在环上、可验证压缩 MTTR 的顺序试点」。
+落地时，建议与本库 [42 Agentic SRE Operations Playbook](agentic-sre.md) 对照阅读：本文回答「行业前沿是什么」；42 回答「在组织内如何按人在环上、可验证压缩 MTTR 的顺序试点」。
 
 ---
 

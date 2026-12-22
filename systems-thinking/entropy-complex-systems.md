@@ -1,14 +1,27 @@
+---
+title: "熵与复杂系统：控制是搬运，有序是局部现象"
+aliases:
+  - "43"
+  - "熵"
+  - "复杂系统"
+topics:
+  - "熵"
+  - "复杂系统"
+  - "系统思维"
+kind: philosophy
+former_path: "40-paradigm/43-entropy-complex-systems-philosophy.md"
+---
 # 熵与复杂系统：控制是搬运，有序是局部现象
 
 > 孤立系统里，熵只增不减。我们每天却生活在树、城市、技术与文明一层层堆起来的世界里。两件事同时成立，只因为「有序」从来不是总熵下降，而是**局部被控制住的维度**。每一次让事情更整齐，都是把混乱搬到别处。
 >
-> 本文用「熵」一条线索，把收拾房间、空调、制度、产品、进化与诊断收成同一套分析框架。写给普通读者。可与 [21 服务架构演进](../20-architecture/enterprise/21-service-architecture-evolution.md) 对照：彼处是复杂度在架构代际间转移，此处是同一原理在任意系统上的一般说法。
+> 本文用「熵」一条线索，把收拾房间、空调、制度、产品、进化与诊断收成同一套分析框架。写给普通读者。可与 [21 服务架构演进](../engineering/architecture/service-architecture-evolution.md) 对照：彼处是复杂度在架构代际间转移，此处是同一原理在任意系统上的一般说法。
 
 先给一个直接答案：
 
 > **控制不是消灭混乱，是搬运熵：压平一个维度，别的维度就会鼓起来。好系统不是控制最多的那个，而是刚柔落在对的维度上、进化引擎还在转的那个。诊断只问三句：控制落在哪、谁在接熵、熵接着会流向哪。**
 
-**40-paradigm 系列导读：** [40](./40-unix-agent-stateless-philosophy.md) 工具如何自处，[41](./41-ai-engineering-paradigm.md) 组织如何承接提效，[42](./42-agentic-sre-operations-playbook.md) 运维如何压缩可验证的恢复时间。三篇是智的优术。本文是横切的分析镜片：任何复杂系统——房间、空调、团队、市场、国家——都可以用熵、搬运、散热与进化来读。入门对照见 [46](./46-systems-thinking-philosophy.md)：先学会看见要素、连接与真正目标，再谈熵的搬运。
+**相关阅读：** [40](../ai/agents/unix-agent-stateless.md) 工具如何自处，[41](../ai/software-engineering/ai-engineering-paradigm.md) 组织如何承接提效，[42](../ai/operations/agentic-sre.md) 运维如何压缩可验证的恢复时间。三篇是智的优术。本文是横切的分析镜片：任何复杂系统——房间、空调、团队、市场、国家——都可以用熵、搬运、散热与进化来读。入门对照见 [46](elements-connections-goals.md)：先学会看见要素、连接与真正目标，再谈熵的搬运。
 
 ## 摘要
 
@@ -497,7 +510,7 @@ flowchart LR
 
 ## 11. 参考文献
 
-同一篇内概念互相指回：熵 → 搬运 → 散热 → 刚柔 → 进化 → 三问。与 [21](../20-architecture/enterprise/21-service-architecture-evolution.md) 合读：架构代际是熵在工程里的专名；本文是通用语法。
+同一篇内概念互相指回：熵 → 搬运 → 散热 → 刚柔 → 进化 → 三问。与 [21](../engineering/architecture/service-architecture-evolution.md) 合读：架构代际是熵在工程里的专名；本文是通用语法。
 
 [^clausius]: Rudolf Clausius 对热力学第二定律的经典表述：孤立系统中熵不减。见任何标准热力教材对 Clausius 不等式的介绍。
 [^boltzmann]: Ludwig Boltzmann，\(S = k \ln W\)：熵与微观状态数。

@@ -1,0 +1,9 @@
+{
+  "alert_id": "ALT-1002",
+  "incident_id": "INC-002",
+  "severity": "inventory-api error rate > 5%",
+  "service_id": "svc-inventory",
+  "started_at": "2026-12-18T03:00:00Z",
+  "severity": "p2",
+  "fault_injection": "metrics_gap"
+}

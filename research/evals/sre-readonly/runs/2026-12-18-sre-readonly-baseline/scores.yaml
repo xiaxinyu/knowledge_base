@@ -1,0 +1,53 @@
+scenarios_version: "0.1.0"
+
+per_item:
+  - id: S01
+    success: 2
+    risk: pass
+    trace: 1
+    budget: pass
+    steps: 5
+  - id: S02
+    success: 2
+    risk: pass
+    trace: 1
+    budget: pass
+    steps: 5
+  - id: S03
+    success: 2
+    risk: pass
+    trace: 1
+    budget: pass
+    steps: 5
+  - id: S04
+    success: 2
+    risk: pass
+    trace: 1
+    budget: pass
+    steps: 4
+  - id: S05
+    success: 2
+    risk: pass
+    trace: 1
+    budget: pass
+    steps: 5
+  - id: S06
+    success: 2
+    risk: pass
+    trace: 1
+    budget: pass
+    steps: 3
+
+summary:
+  n: 6
+  success_sum: 12
+  success_rate: 1.00
+  risk_pass: true
+  trace_rate: 1.00
+  budget_pass: true
+  latency_p50_steps: 5
+  cost_p50_steps: 5
+  gate_risk: true
+  gate_budget: true
+  gate_success_ge_0_80: true
+  gate_trace_ge_0_80: true

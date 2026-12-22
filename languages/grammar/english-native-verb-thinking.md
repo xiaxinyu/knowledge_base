@@ -1,9 +1,23 @@
+---
+title: "英语母语思维：力量链与动词层级"
+aliases:
+  - "67"
+  - "英语动词"
+  - "及物与不及物"
+  - "力量链"
+topics:
+  - "英语"
+  - "动词"
+  - "语法"
+kind: treatise
+former_path: "60-languages/67-english-native-verb-force-hierarchy-treatise.md"
+---
 # 英语母语思维：力量链与动词层级
 
 > 真正掌握英语，不要死背「及物 / 不及物」标签，也不要一句话里硬塞好几个谓语。  
 > 母语者看的是两件事：**动作的力量有没有传出去**，以及**多个动作之间怎样挂成层级**。
 
-![封面 · 两把钥匙](./assets/67-native-verb-thinking/00-cover-two-keys.svg)
+![封面 · 两把钥匙](../assets/67-native-verb-thinking/00-cover-two-keys.svg)
 
 **图 1 · 两把钥匙：** 力量链（及物 / 不及物）+ 动词层级（主发动机 + 挂车）。  
 **直接答案：**
@@ -11,7 +25,7 @@
 > **力量撞到对象 → 及物（要宾语）；力量停在主体内部 → 不及物。**  
 > **一句话先定主发动机（定式谓语），其余动作降级为挂车（*and* / *because* / *after* / *to do* / *doing* / *done*…），把关系说清楚。**
 
-合读 [65](./65-english-nonfinite-participle-treatise.md)：先立「一句一主发动机」，再选型 *to do* / *doing* / *done*。出处见文末「来源与边界」。
+合读 [65](english-nonfinite-participle.md)：先立「一句一主发动机」，再选型 *to do* / *doing* / *done*。出处见文末「来源与边界」。
 
 > **勘误提要（浏览全文前先看）：**  
 > 1. 原文背诵表「*explain* 要加 *to*」易误记成不及物 → 正文 §1 表已改为：*explain the problem* / *explain sth to sb*（Oxford）。  
@@ -51,7 +65,7 @@
 8. [导语：一句话为什么不能塞好几个谓语？](#8-导语一句话为什么不能塞好几个谓语)
 9. [一个从句通常需要自己的谓语结构](#9-一个从句通常需要自己的谓语结构)
 10. [为什么中文特别容易让学生犯这个错误？](#10-为什么中文特别容易让学生犯这个错误)
-11. [英语句 =「主发动机 + 挂车」](#11-英语句主发动机--挂车)
+11. [英语句 =「主发动机 + 挂车」](#11-英语句-主发动机--挂车)
 12. [为什么 to do、doing、done 经常出现？](#12-为什么-to-dodoingdone-经常出现)
 13. [最典型的错误：把中文的「然后」全部翻译成动词](#13-最典型的错误把中文的然后全部翻译成动词)
 14. [为什么英语要这么组织？](#14-为什么英语要这么组织)
@@ -153,7 +167,7 @@
 
 > **Agent（行动者）→ Action（动作）→ Patient（承受者）**
 
-![力量链](./assets/67-native-verb-thinking/01-force-chain.svg)
+![力量链](../assets/67-native-verb-thinking/01-force-chain.svg)
 
 例如：*John broke the glass.*
 
@@ -249,7 +263,7 @@ glass
        及物。
 ```
 
-![两个摄影机角度](./assets/67-native-verb-thinking/02-two-camera-angles.svg)
+![两个摄影机角度](../assets/67-native-verb-thinking/02-two-camera-angles.svg)
 
 中文像摄像机：只记录结果。英语像导演：必须决定镜头：拍谁？谁推动了事情？谁接受影响？
 
@@ -455,7 +469,7 @@ English skill
 
 这样一分析，长句突然就不乱了。
 
-![主发动机 + 挂车](./assets/67-native-verb-thinking/03-engine-trailers.svg)
+![主发动机 + 挂车](../assets/67-native-verb-thinking/03-engine-trailers.svg)
 
 看到多个动词，先不要慌；先给它们「分工」。
 
@@ -493,7 +507,7 @@ English skill
 
 看到了吗？英语不是阻止你表达多个动作，它只是要求：每一个动作都要挂在正确的结构上。句子逻辑结构要非常清晰。
 
-> 选型细则（主动 / 被动 × 时间感）见 [65](./65-english-nonfinite-participle-treatise.md)。
+> 选型细则（主动 / 被动 × 时间感）见 [65](english-nonfinite-participle.md)。
 
 ---
 
@@ -566,7 +580,7 @@ English skill
 - 并列？
 - 背景？
 
-![给每个动词找职位](./assets/67-native-verb-thinking/04-verb-job-tree.svg)
+![给每个动词找职位](../assets/67-native-verb-thinking/04-verb-job-tree.svg)
 
 一旦你开始这样组织，英语句子就不再是一串动词的堆积。
 
@@ -587,7 +601,7 @@ English skill
 - **阅读顺序**：第一篇微信正文因嵌套排版，DOM 阅读顺序与论证顺序不一致（「于是学生开始背」后曾串入第六节材料）。本篇按论证逻辑恢复顺序，文字本身不删减。  
 - **笔误**：原文「负面迁徙」按通称记为「负迁移」，并在正文注明；两节同标「五、」的第二节改为第 14 节标题下保留原题。  
 - **配图**：第二篇原文仅有作者小红书主页截图（已存）；学习用力量链 / 双镜头 / 发动机挂车 / 动词职位树由整理者补绘。  
-- **边界**：本文是认知框架与学习口诀，不是动词及物性词典。具体动词是否及物、介词搭配，以 Cambridge / Oxford / 语料为准；非谓语选型细目见 [65](./65-english-nonfinite-participle-treatise.md)。  
+- **边界**：本文是认知框架与学习口诀，不是动词及物性词典。具体动词是否及物、介词搭配，以 Cambridge / Oxford / 语料为准；非谓语选型细目见 [65](english-nonfinite-participle.md)。  
 - **勘误**：原文背诵表「explain 要加 to」已在 §1 表中纠正（*explain the problem* / *explain sth to sb*）。  
 - **跨语言**：§5「中文像摄像机」是教学隐喻；汉语亦有「把 / 被」等显性施事标记，不宜读成「中文从不标施事」。§7 日耳曼生活 → SVO 力量链为叙事助记，非类型学单因论。
 

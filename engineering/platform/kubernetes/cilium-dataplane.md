@@ -1,8 +1,21 @@
+---
+title: "Cilium：eBPF 数据面何以成为 Kubernetes 网络的主流路径"
+aliases:
+  - "24a"
+  - "Cilium"
+  - "eBPF 数据面"
+topics:
+  - "Kubernetes"
+  - "eBPF"
+  - "Cilium"
+kind: treatise
+former_path: "20-architecture/platform/24a-cilium-ebpf-dataplane-treatise.md"
+---
 # Cilium：eBPF 数据面何以成为 Kubernetes 网络的主流路径
 
 > Cilium 是以 **eBPF** 为数据面底座的云原生网络、安全与可观测平台：承担 CNI、可替代 kube-proxy、以工作负载身份执行三到七层策略、实现 Gateway API，并以 Hubble 提供流级可见性。它于 2021 年 10 月进入 CNCF 孵化，**2023 年 10 月 11 日毕业**；至 **1.20**，竞争重心已从「功能清单」转向超大规模集群的 Day-2 工程化。[^cncf-grad][^cilium-120]
 >
-> 全文按一条因果链展开：**规模下旧路径贵在何处 → eBPF 改变了什么计算模型 → Cilium 如何组织控制面与数据面 → 能力如何落到 Service、策略、入口与观测 → 1.20 与选型边界**。可与本库 [《Kubernetes 控制面原则》](./23-kubernetes-control-plane-doctrine.md)、[《Calico 三层数据面》](./24-calico-l3-dataplane-treatise.md) 对照：前者谈编排如何收敛；Calico 把「节点即路由器」落到 FIB / BGP /（默认）kube-proxy；本文谈另一条合同——在内核钩子上用 eBPF **直接编程转发与策略**。
+> 全文按一条因果链展开：**规模下旧路径贵在何处 → eBPF 改变了什么计算模型 → Cilium 如何组织控制面与数据面 → 能力如何落到 Service、策略、入口与观测 → 1.20 与选型边界**。可与本库 [《Kubernetes 控制面原则》](control-plane.md)、[《Calico 三层数据面》](calico-dataplane.md) 对照：前者谈编排如何收敛；Calico 把「节点即路由器」落到 FIB / BGP /（默认）kube-proxy；本文谈另一条合同——在内核钩子上用 eBPF **直接编程转发与策略**。
 
 先给一个直接答案：
 
@@ -10,7 +23,7 @@
 > Service 侧，kube-proxy 的 iptables 模式用链表式规则把 VIP 映射到后端，规则量随 Service 与端点增长，同步与逐包匹配都会变贵。策略侧，若执行键落成 IP 集合，则 Pod 重建即地址漂移，标签所表达的意图与内核所执行的键长期错位。eBPF 把经验证器约束的程序挂到 XDP、TC、cgroup 等钩子，用 map 承载后端与策略，使更新粒度从「重放规则集」变为「改写表项」。Cilium 进一步用标签导出的 **CiliumIdentity** 做策略键，仅在需要七层语义时把流量送入节点级 Envoy，并用 Hubble 在裁决点生成带原因的流事件。  
 > 它不是唯一合法数据面——上游 kube-proxy 已有 nftables 等演进——但在「连通 + 微隔离 + 可观测 + 可选网格」希望收束到同一控制面、且多家云产品线已深度采用的路径上，它已成为事实主流之一。
 
-**20-architecture 位置：** [24](./24-calico-l3-dataplane-treatise.md) 写经典 L3 写表合同；本文写 eBPF 路径如何改写数据面假设。内核机制对齐 Linux 文档；产品行为以 Cilium 稳定版本文档与云厂商矩阵为准。[^ebpf-verifier]
+**相关阅读：** [24](calico-dataplane.md) 写经典 L3 写表合同；本文写 eBPF 路径如何改写数据面假设。内核机制对齐 Linux 文档；产品行为以 Cilium 稳定版本文档与云厂商矩阵为准。[^ebpf-verifier]
 
 ## 摘要
 

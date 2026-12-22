@@ -1,16 +1,29 @@
+---
+title: "TCP 消息分帧：粘包 · 半包 · 应用层边界"
+aliases:
+  - "16b"
+  - "TCP 粘包"
+  - "TCP 半包"
+  - "TCP 消息分帧"
+topics:
+  - "TCP"
+  - "消息分帧"
+kind: treatise
+former_path: "70-protocols/16b-tcp-message-framing-treatise.md"
+---
 # TCP 消息分帧：粘包 · 半包 · 应用层边界
 
 > 应用协议以离散消息为语义单位；TCP 在 socket 上交付的是**可靠、有序、无记录边界的字节流**。[^rfc9293][^tcp7]  
 > 由此出现两类读出形态：多次 `send` 的内容被一次 `recv` 一并返回（粘包）；一次 `send` 的内容被多次 `recv` 分段返回（半包 / 拆包）。二者并非内核缺陷，而是应用层未在字节流上建立消息边界。  
 > 工程对策称为 **message framing（消息分帧）**：由应用协议定义边界，接收端据此将字节流还原为消息。[^cleary-framing]
 >
-> 对照：[16a](./16a-tcp-ip-illustrated-treatise.md)（TCP 与 socket）、[16](./16-http-protocol-chronicle.md)（HTTP 定界）、[28](./28-http-rpc-microservice-communication-treatise.md)（RPC 内置分帧）。
+> 对照：[16a](tcp-ip.md)（TCP 与 socket）、[16](http-protocol.md)（HTTP 定界）、[28](microservice-communication.md)（RPC 内置分帧）。
 
 **结论：**
 
 > **`send` 与 `recv` 的调用次数无对应关系。** 在 TCP 上还原消息必须依赖应用层分帧。工业常用三类方案，并与 Netty 解码器同构：定长、分隔符、长度字段；自定义二进制协议宜优先**长度前缀**（4 字节网络序长度 + payload）。`TCP_NODELAY` 与 PSH 仅影响发送时机或交付提示，**不能**替代分帧。[^cleary-framing][^netty-len][^rfc9293]
 
-**70-protocols 位置：** [16a](./16a-tcp-ip-illustrated-treatise.md) 论述传输层字节流合同；本文论述应用层如何在该流上**界定并还原消息**。
+**本篇位置：** [16a](tcp-ip.md) 论述传输层字节流合同；本文论述应用层如何在该流上**界定并还原消息**。
 
 ## 摘要
 
@@ -287,7 +300,7 @@ while (filled >= 4) {
 
 ## 8. 收束
 
-TCP 保证字节可靠、有序到达；应用协议须另行解决字节如何切分为消息。粘包与半包是同一缺口的两种读出形态。工业对策为 message framing：定长、分隔符或长度字段，并与 Netty 三类 FrameDecoder 同构。自定义二进制宜采用长度前缀，接收端以状态机处理长度头 / payload 半包以及一读多帧。栈与 socket 见 [16a](./16a-tcp-ip-illustrated-treatise.md)；HTTP 应用层定界见 [16](./16-http-protocol-chronicle.md)。
+TCP 保证字节可靠、有序到达；应用协议须另行解决字节如何切分为消息。粘包与半包是同一缺口的两种读出形态。工业对策为 message framing：定长、分隔符或长度字段，并与 Netty 三类 FrameDecoder 同构。自定义二进制宜采用长度前缀，接收端以状态机处理长度头 / payload 半包以及一读多帧。栈与 socket 见 [16a](tcp-ip.md)；HTTP 应用层定界见 [16](http-protocol.md)。
 
 ---
 
@@ -329,6 +342,6 @@ TCP 保证字节可靠、有序到达；应用协议须另行解决字节如何�
 
 [^unp]: W. R. Stevens, B. Fenner & A. M. Rudoff, *UNIX Network Programming, Volume 1*, 3rd ed., Addison-Wesley。
 
-[^sock-framing]: 深度Linux · 往事敬秋风，*吃透 TCP Socket底层，面试追问不再慌*，2026-10-30。https://mp.weixin.qq.com/s/AMyQXdnpPsUnQaRqp1df7A 。定长与分隔符的教学示意、以及「HTTP 正文不靠 `\r\n\r\n` 定界」的纠正据此收入；原文长度前缀示例未循环处理短写，生产写法以本文 §6 为准。套接字生命周期见 [16a](./16a-tcp-ip-illustrated-treatise.md)。
+[^sock-framing]: 深度Linux · 往事敬秋风，*吃透 TCP Socket底层，面试追问不再慌*，2026-10-30。https://mp.weixin.qq.com/s/AMyQXdnpPsUnQaRqp1df7A 。定长与分隔符的教学示意、以及「HTTP 正文不靠 `\r\n\r\n` 定界」的纠正据此收入；原文长度前缀示例未循环处理短写，生产写法以本文 §6 为准。套接字生命周期见 [16a](tcp-ip.md)。
 
 **声明：** 本文论述应用层消息分帧，非内核调参手册。行为以当期 RFC 与系统手册为准。

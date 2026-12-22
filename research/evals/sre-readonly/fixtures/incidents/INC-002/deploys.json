@@ -1,0 +1,12 @@
+{
+  "events": [
+    {
+      "deploy_id": "DEP-7800",
+      "service_id": "svc-inventory",
+      "version": "1.9.3",
+      "started_at": "2026-12-18T02:50:00Z",
+      "finished_at": "2026-12-18T02:55:00Z",
+      "change": "schema migration companion"
+    }
+  ]
+}

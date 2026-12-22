@@ -1,14 +1,27 @@
+---
+title: "东印度公司：特许贸易公司如何吸收主权职能"
+aliases:
+  - "58"
+  - "东印度公司"
+  - "特许公司"
+topics:
+  - "东印度公司"
+  - "特许公司"
+  - "殖民贸易"
+kind: treatise
+former_path: "50-strategy/58-east-india-company-corporate-colonialism-treatise.md"
+---
 # 东印度公司：特许贸易公司如何吸收主权职能
 
 > 十八世纪末，英国东印度公司（East India Company, EIC）在南亚维持约二十万量级的武装力量——可与当时英国本土常备陆军相比，甚至更大；并具备法庭、货币与行政机器，行使征赋、开战、缔约与地方人事等职能。其法律身份却始终是特许股份公司：有董事会、有股东、须分红。问题因而不是「商人何时变坏」，而是：**在利润与帝国竞争的目标函数下，贸易组织如何一步步吸收国家职能。**
 >
-> 可与本库 [13](../10-chronicle/13-world-hegemony-transfer-chronicle.md)（霸权与公共品）、[53](./53-li-ka-shing-capital-allocation-treatise.md)（特许权与形态转换）、[46](../40-paradigm/46-systems-thinking-philosophy.md)（反馈与锁定）对照。本文提供历史机制案例，不是投资建议，也不是民族史裁判。
+> 可与本库 [13](world-hegemony-transfer.md)（霸权与公共品）、[53](../management/li-ka-shing-capital-allocation.md)（特许权与形态转换）、[46](../systems-thinking/elements-connections-goals.md)（反馈与锁定）对照。本文提供历史机制案例，不是投资建议，也不是民族史裁判。
 
 先给一个直接答案：
 
 > **EIC 并未在某一天「决定征服一个国家」。** 护航武装与设防商馆积累武力；1757 年普拉西确立附庸政治；1765 年孟加拉 **Diwani**（赋税权）使采购成本从公司账上被税入掩盖，汲取进入核心业务；军队—税收—再扩张形成正反馈。内部异议多为风险—回报计算，而非伦理刹车。有效约束来自外部主权：议会立法、财务危机与舆论丑闻，以及 1857 年后的国家接管——1858 年行政权归王室，1874 年法人注销。可迁移的治理命题有三：**渐进越界难中途叫停；受益方难以自我约束；「成本从账上消失」往往只是成本外化。**
 
-**50-strategy 位置：** [50](./50-ai-industry-disruption-strategy.md) 写产业穿透；[55](./55-global-manufacturing-migration-chronicle.md) 写制造地理；本文写**特许公司如何吸收主权职能**。
+**相关阅读：** [50](../management/ai-industry-disruption.md) 写产业穿透；[55](global-manufacturing-migration.md) 写制造地理；本文写**特许公司如何吸收主权职能**。
 
 ## 摘要
 
@@ -42,7 +55,7 @@
 | **领土控制是渐进的** | 权力先在孟加拉等地夯实，再经数十年扩张；莫卧儿权威衰退与次大陆政治破碎是背景，不是公司单方面魔法[^dalrymple-2019] |
 | **特许公司 ≠ 今日普通上市公司** | 持有王室贸易垄断与（后来）准主权职能；当代类比只借**激励结构**，不借法律身份 |
 | **用语精度** | 「殖民一个国家」是压缩口号；正文用「统治大片领土 / 行使国家职能」 |
-| **合读** | 霸权公共品见 [13](../10-chronicle/13-world-hegemony-transfer-chronicle.md)；特许与形态转换见 [53](./53-li-ka-shing-capital-allocation-treatise.md) |
+| **合读** | 霸权公共品见 [13](world-hegemony-transfer.md)；特许与形态转换见 [53](../management/li-ka-shing-capital-allocation.md) |
 
 ---
 

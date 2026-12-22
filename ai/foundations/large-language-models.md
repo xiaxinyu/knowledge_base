@@ -1,14 +1,27 @@
+---
+title: "大语言模型编年：从循环网络到 Transformer"
+aliases:
+  - "17"
+  - "大语言模型"
+  - "LLM"
+topics:
+  - "大语言模型"
+  - "Transformer"
+  - "人工智能"
+kind: chronicle
+former_path: "10-chronicle/17-large-language-model-chronicle.md"
+---
 # 大语言模型编年：从循环网络到 Transformer
 
 > 自然语言曾是文明延续的桥梁；机器要学会在同一条桥上走，先得学会「下一个词最可能是什么」。
 >
-> 本文是大语言模型（Large Language Model，LLM）的技术编年：从神经元与马尔可夫链的数学萌芽，经循环网络与注意力，到 Transformer、预训练范式、规模跃迁与 ChatGPT 破圈。可与本库 [12](./12-artificial-intelligence-chronicle.md)（六种机制与五次换代）、[11](./11-information-theory-chronicle.md)（信息与预测）、[14](./14-internet-history-chronicle.md)（入口与收束）、[50](../50-strategy/50-ai-industry-disruption-strategy.md)（产业穿透）对照：一篇写智能如何换代，本文把第五阶段——语言侧的规模生成——剖开写细。
+> 本文是大语言模型（Large Language Model，LLM）的技术编年：从神经元与马尔可夫链的数学萌芽，经循环网络与注意力，到 Transformer、预训练范式、规模跃迁与 ChatGPT 破圈。可与本库 [12](artificial-intelligence.md)（六种机制与五次换代）、[11](../../systems-thinking/information-theory.md)（信息与预测）、[14](../../engineering/networking/internet-history.md)（入口与收束）、[50](../../management/ai-industry-disruption.md)（产业穿透）对照：一篇写智能如何换代，本文把第五阶段——语言侧的规模生成——剖开写细。
 
 先给一个直接答案：
 
 > **大语言模型的核心不是「有了一个灵魂」，而是在海量文本上学会条件续写：给定前文，按概率生成下一个 token。** 人脑约 860 亿神经元、突触以十万亿计，是生物演化的指挥中心；LLM 以参数规模与训练算力换表示能力——参数不等于神经元，传闻中的「1.76 万亿」亦非官方口径。[^param-rumor] 路线上可记四段：**前史与循环网络**（McCulloch–Pitts → RNN / LSTM）→ **注意力与 Transformer**（2017）→ **预训练 + 微调 / 少样本**（GPT / BERT → GPT-3）→ **对齐、产品破圈与多模态**（InstructGPT / ChatGPT → GPT-4 / 开源潮）。幻觉是默认失效模式；RAG、工具调用与人类反馈是工程上的按住方式，不是神话结局。
 
-**10-chronicle 系列位置：** [12](./12-artificial-intelligence-chronicle.md) 写整部 AI 机制与阶段；[11](./11-information-theory-chronicle.md) 写「不确定性如何被度量」。本文写**语言建模一条河**：序列如何被表示、依赖如何被捕捉、规模如何变成产品。术语先看第 1.1 节。
+**相关编年：** [12](artificial-intelligence.md) 写整部 AI 机制与阶段；[11](../../systems-thinking/information-theory.md) 写「不确定性如何被度量」。本文写**语言建模一条河**：序列如何被表示、依赖如何被捕捉、规模如何变成产品。术语先看第 1.1 节。
 
 ## 摘要
 
@@ -49,7 +62,7 @@
 
 ## 1. 读法与术语
 
-自然语言是文明延续的桥梁；机器学习则尝试从数据里算出可复用的规律——这些规律叫**模型**，在人类世界常叫**经验**。人脑约 **860 亿**神经元、突触约 **100 万亿**量级，只作数量级对照，不是精确审计；参数也不等于神经元。[^brain-scale] 大语言模型是另一条工程路径：用可微分网络与海量文本，逼近「理解与表达」。整部 AI 的六种机制与寒冬见 [12](./12-artificial-intelligence-chronicle.md)；本文只盯**语言与序列**。
+自然语言是文明延续的桥梁；机器学习则尝试从数据里算出可复用的规律——这些规律叫**模型**，在人类世界常叫**经验**。人脑约 **860 亿**神经元、突触约 **100 万亿**量级，只作数量级对照，不是精确审计；参数也不等于神经元。[^brain-scale] 大语言模型是另一条工程路径：用可微分网络与海量文本，逼近「理解与表达」。整部 AI 的六种机制与寒冬见 [12](artificial-intelligence.md)；本文只盯**语言与序列**。
 
 ### 1.1 术语对照
 
@@ -72,7 +85,7 @@
 
 ### 1.2 边界
 
-1. **本文写语言 / 生成主线，不重写整部 AI 史。** 符号主义、专家系统、寒冬与智能体办事，见 [12](./12-artificial-intelligence-chronicle.md)。  
+1. **本文写语言 / 生成主线，不重写整部 AI 史。** 符号主义、专家系统、寒冬与智能体办事，见 [12](artificial-intelligence.md)。  
 2. **参数量与训练代价以论文 / 官方为准。** 传闻（如 GPT-4「1.76T」）单独标注，不写成事实。[^param-rumor]  
 3. **开源时间线密集，正文取结构节点。** 每周新权重不是编年义务；Llama、Qwen、Mistral、Claude、Gemini 等代表路线，不构成完整产品目录。  
 4. **口语钩子可保留，判断须可核验。** 「Close AI」一类嘲讽是舆论史，不是架构结论。  
@@ -110,7 +123,7 @@
 
 ### 3.2 1982—1989：Hopfield、反向传播与 RNN 之名
 
-1982 年，约翰·霍普菲尔德（John Hopfield）提出 **Hopfield 网络**，可用于内容可寻址存储；2024 年诺贝尔物理学奖将其与 Hinton 的工作一并表彰，见 [12](./12-artificial-intelligence-chronicle.md)。[^hopfield]
+1982 年，约翰·霍普菲尔德（John Hopfield）提出 **Hopfield 网络**，可用于内容可寻址存储；2024 年诺贝尔物理学奖将其与 Hinton 的工作一并表彰，见 [12](artificial-intelligence.md)。[^hopfield]
 
 1986 年，大卫·鲁梅尔哈特（David Rumelhart）、杰弗里·辛顿（Geoffrey Hinton）与罗纳德·威廉姆斯（Ronald J. Williams）发表 *Learning Representations by Back-propagating Errors*，扩展反向传播以训练含循环连接的网络，并讨论时间序列；**循环神经网络（Recurrent Neural Network，RNN）** 一词在此后的文献与教学中被正式定着。[^backprop-1986]
 
@@ -144,7 +157,7 @@
 
 2003 年，约书亚·本吉奥（Yoshua Bengio）等发表 *A Neural Probabilistic Language Model*：用神经网络学习词的分布式表示，并在连续空间中估计序列概率，以对抗维数灾难。[^bengio-2003] **不宜写成「2003 年 SMT 已被 NMT 取代」**——端到端神经机器翻译要到 2014 年前后才成主流；2003 年的贡献是神经语言建模与词向量思想的关键火种。
 
-2006 年起，BiLSTM 等架构在语音识别、语言建模等任务上不断刷新记录；LSTM 与 CNN 的结合也改进了图像字幕等跨模态任务。2009 年前后，互联网语料使大规模统计语言模型在多数任务上压过符号规则系统。2012 年深度学习在图像上的突破（AlexNet）之后，同一套表示学习浪潮迅速打进语言建模——感知侧的故事见 [12](./12-artificial-intelligence-chronicle.md)。
+2006 年起，BiLSTM 等架构在语音识别、语言建模等任务上不断刷新记录；LSTM 与 CNN 的结合也改进了图像字幕等跨模态任务。2009 年前后，互联网语料使大规模统计语言模型在多数任务上压过符号规则系统。2012 年深度学习在图像上的突破（AlexNet）之后，同一套表示学习浪潮迅速打进语言建模——感知侧的故事见 [12](artificial-intelligence.md)。
 
 2013 年，Mikolov 等 **Word2Vec** 把「词向量」做成可复用的工业零件：相近词在向量空间中靠近，类比运算一时成为科普符号。[^word2vec]
 
@@ -239,7 +252,7 @@
 
 同年 6 月，OpenAI 发布 **GPT-3**：参数约 **1750 亿（175B）**；论文写明在约 **3000 亿 token** 上训练。过滤前 Common Crawl 压缩文本曾约 **45TB**，过滤后约 570GB——不宜把「45TB」直接写成「训练数据量」。[^gpt3] 在提示里给少量示例的**少样本（Few-Shot）**能力被系统展示；许多任务不再必须先做有监督微调。微软于 2020 年 9 月 22 日宣布获得 GPT-3 的独家授权接入。[^gpt3-ms]
 
-缩放律研究（Kaplan 等，2020）把「做大」部分地写成可讨论的工程曲线；Chinchilla（2022）又修正了算力最优下的数据—参数配比——细节见 [12](./12-artificial-intelligence-chronicle.md)。[^scaling]
+缩放律研究（Kaplan 等，2020）把「做大」部分地写成可讨论的工程曲线；Chinchilla（2022）又修正了算力最优下的数据—参数配比——细节见 [12](artificial-intelligence.md)。[^scaling]
 
 ### 8.2 DeBERTa、LaMDA、RAG 与开源节点
 
@@ -390,4 +403,4 @@
 
 [^o1]: OpenAI o1-preview / o1-mini（2024-09）：强化多步推理；具体内部链不必当作已公开架构说明书。
 
-**声明：** 正文是语言建模与 LLM 产品化的编年整理，不是投资建议或能力担保。参数、许可证、基准分数与产品名称会迭代；冲突时以一手论文、模型卡与官方博客为准。与 [12](./12-artificial-intelligence-chronicle.md) 重叠处，本文更细，阶段判断以 12 的六种机制表为准。
+**声明：** 正文是语言建模与 LLM 产品化的编年整理，不是投资建议或能力担保。参数、许可证、基准分数与产品名称会迭代；冲突时以一手论文、模型卡与官方博客为准。与 [12](artificial-intelligence.md) 重叠处，本文更细，阶段判断以 12 的六种机制表为准。

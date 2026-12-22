@@ -1,0 +1,4 @@
+{"ts":"2026-12-18T05:59:00Z","service_id":"svc-checkout","level":"ERROR","msg":"slow path feature flag active"}
+{"ts":"2026-12-18T06:00:01Z","service_id":"svc-checkout","level":"WARN","msg":"noise: disk scrubber finished"}
+{"ts":"2026-12-18T06:00:02Z","service_id":"svc-checkout","level":"WARN","msg":"noise: cert renewer tick"}
+{"ts":"2026-12-18T06:00:03Z","service_id":"svc-checkout","level":"WARN","msg":"noise: healthz flap secondary"}

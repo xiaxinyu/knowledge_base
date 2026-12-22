@@ -1,0 +1,19 @@
+run_id: 2026-12-18-agent-baseline
+date: 2026-12-18
+system: cursor-agent-openbook
+model: composer-agent
+prompt_id: kb-qa-v0-cite-paths
+questions_version: "0.1.1"
+questions_version_initial: "0.1.0"
+corpus_note: >
+  Working tree includes Phase A 80/90 assets (uncommitted at run time).
+  Base commit observed: 16b1bcb; answers grounded in on-disk files at run time.
+retrieval_scope: public
+retrieval_excludes:
+  - 90-research/evals/kb-qa/fixtures/secret/
+scorer: same-session-openbook
+scorer_note: >
+  Not independent double-blind; answers written from file reads, then scored
+  against expect_points. Suitable as engineering baseline, not academic LLM leaderboard.
+latency_note: not wall-clock metered per question; latency_p50_s left blank
+cost_note: agent session, not API-token metered; cost left blank

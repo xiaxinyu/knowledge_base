@@ -1,3 +1,16 @@
+---
+title: "英语日历名称：星期与月份里的古层化石"
+aliases:
+  - "70"
+  - "英语日历名称"
+  - "星期与月份"
+topics:
+  - "英语"
+  - "语源"
+  - "日历"
+kind: treatise
+former_path: "60-languages/70-english-calendar-names-treatise.md"
+---
 # 英语日历名称：星期与月份里的古层化石
 
 > *Monday* 不是「星期一」的任意标签，*September* 也不是「第九个月」的任意标签。  
@@ -9,7 +22,7 @@
 > **看见月份名 → 先问它属于神月、帝月，还是旧历数字月；*September–December* 的「七到十」只对三月岁首成立。**  
 > 口诀：**星期看换神，月份看错位。** 神话故事是记忆钩，不是每天仍在膜拜；词源以古英语 / 拉丁形式为准。
 
-合读 [60](./60-latin-alphabet-pictographic-fossils-treatise.md)（字形化石）· [64](./64-english-adjective-etymology-layers-treatise.md)（语源分层）。出处见文末。
+合读 [60](../writing-systems/latin-alphabet.md)（字形化石）· [64](english-adjective-etymology.md)（语源分层）。出处见文末。
 
 **入门对照：**
 
@@ -57,7 +70,7 @@
 
 共同方法只有一条：**先还原名字当初标什么，再接受它今天标什么。** *Monday* 今天只表示星期一，并不要求你想起月亮；*September* 今天是九月，并不表示它真是第七个月。名字可以比制度活得更久。
 
-> **整理注：** 「化石」是教学比喻，与 [60](./60-latin-alphabet-pictographic-fossils-treatise.md) 同向：帮助记忆来源，不等于声称每个音节都能还原成一件神话实物。严格词源看古英语形式与拉丁对应名。
+> **整理注：** 「化石」是教学比喻，与 [60](../writing-systems/latin-alphabet.md) 同向：帮助记忆来源，不等于声称每个音节都能还原成一件神话实物。严格词源看古英语形式与拉丁对应名。
 
 ---
 
@@ -433,4 +446,4 @@ et fugiunt freno non remorante dies.*
 |----|------|
 | **材料** | 阳慧 · 亚历山大教育（日期未核实；转载页作 2026-11-03）· [星期名原文](https://mp.weixin.qq.com/s/brVPtF2-js-2qSzHfw4-Dw)；Angie.C（日期未核实）· [月份名原文](https://mp.weixin.qq.com/s/--Vx9kOnahjvZJy0LUC8kg) |
 | **权威** | 星期 / 月份词源以 Etymonline 所录古英语与拉丁形式为教学核对入口；七曜东传参看国立天文台历计算室；1752 年「日历暴动」参看 Robert Poole。神话与罗马节日是记忆钩，不是每天仍在实行的宗教，也不是词源定谳 |
-| **合读** | [60](./60-latin-alphabet-pictographic-fossils-treatise.md) · [64](./64-english-adjective-etymology-layers-treatise.md) |
+| **合读** | [60](../writing-systems/latin-alphabet.md) · [64](english-adjective-etymology.md) |

@@ -1,3 +1,16 @@
+---
+title: "计算与云编年：从专用机械到按需资源池"
+aliases:
+  - "10"
+  - "云计算编年"
+  - "计算史"
+topics:
+  - "云计算"
+  - "计算"
+  - "虚拟化"
+kind: chronicle
+former_path: "10-chronicle/10-computing-cloud-chronicle.md"
+---
 # 计算与云编年：从专用机械到按需资源池
 
 > 从穿孔纸带到云原生与 AIGC，计算能力如何一步步从专用机械走向按需可得的共享资源池？本文按年代叙事展开，是技术史整理，而非百科全书式年表。
@@ -12,7 +25,7 @@
 > 三类服务模型：**IaaS** / **PaaS** / **SaaS**。  
 > 四类部署模型：公有云 / 私有云 / 社区云 / 混合云。
 
-演进主线便于对照正文：可编程介质与自动机 → 可计算性与存储程序计算机 → 分时与虚拟机 → UNIX/C 与可移植 OS → 开源与 Linux → x86 虚拟化与容器 → 云与大数据商业化 → 云原生与编排 → 云化 AIGC / LLMaaS。单机一次 Load 的虚实地址与 Cache 链路，见 [26](../20-architecture/machine/26-cpu-memory-access-treatise.md)。
+演进主线便于对照正文：可编程介质与自动机 → 可计算性与存储程序计算机 → 分时与虚拟机 → UNIX/C 与可移植 OS → 开源与 Linux → x86 虚拟化与容器 → 云与大数据商业化 → 云原生与编排 → 云化 AIGC / LLMaaS。单机一次 Load 的虚实地址与 Cache 链路，见 [26](../hardware/cpu-memory-access.md)。
 
 ## 摘要
 
@@ -77,7 +90,7 @@
 
 这些逻辑学家包括当时在剑桥的伯特兰·罗素（Bertrand Russell）、阿尔弗雷德·怀特海等，而当时正在剑桥求学的阿兰·图灵（Alan Mathison Turing）也同样被纠缠到这个数学困境中。
 
-直到 1936 年，图灵向伦敦的数学杂志投了一篇题为《On Computable Numbers, with an Application to the Entscheidungsproblem》（论可计算数及其在判定性问题上的应用）的论文。该文 1936 年 5 月 28 日收稿，刊于 *Proceedings of the London Mathematical Society* 1936–1937 年卷（故常标为 1936/1937）。[^turing1936] 论文给出一种有穷、构造性的问题求解模型。信息如何被度量，则见香农 1948 年《A Mathematical Theory of Communication》，本库 [《信息论编年》](./11-information-theory-chronicle.md)。
+直到 1936 年，图灵向伦敦的数学杂志投了一篇题为《On Computable Numbers, with an Application to the Entscheidungsproblem》（论可计算数及其在判定性问题上的应用）的论文。该文 1936 年 5 月 28 日收稿，刊于 *Proceedings of the London Mathematical Society* 1936–1937 年卷（故常标为 1936/1937）。[^turing1936] 论文给出一种有穷、构造性的问题求解模型。信息如何被度量，则见香农 1948 年《A Mathematical Theory of Communication》，本库 [《信息论编年》](../../systems-thinking/information-theory.md)。
 
 图灵以数学领域的布尔代数（Boolean，True or False）为基础，将逻辑领域中的任意命题（可转化为数学符号）都用一种通用的机器来表示和演算，并且能按照一定的规则推导出结论，即：将论据（输入）基于某种规则（指令集）来进行论证（计算）之后就肯定能得到结论（输出）。这就是可计算性理论，是一种严格的逻辑和数学框架，限定了什么样的问题是可求解的，什么样的问题是不可求解的。能在通用图灵机上模拟的计算能力，即后世所谓**图灵完备（Turing-complete）**。
 

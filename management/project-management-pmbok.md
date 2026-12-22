@@ -1,3 +1,15 @@
+---
+title: "项目管理演进：从过程共同语言到价值交付"
+aliases:
+  - "32"
+  - "项目管理"
+  - "PMBOK"
+topics:
+  - "项目管理"
+  - "PMBOK"
+kind: treatise
+former_path: "30-governance/32-project-management-pmbok-value-delivery-treatise.md"
+---
 # 项目管理演进：从过程共同语言到价值交付
 
 > PMI《PMBOK®指南》与《项目管理标准》从第 6 版（2017）到第 8 版（2025），不是章节加减，而是知识组织逻辑的三次校准：先立**过程共同语言**，再立**价值与原则**，再把**可执行过程**以非规定性方式嵌回绩效域。  
@@ -15,7 +27,7 @@
 > 对项目经理、PMO、技术交付负责人、治理 / 审计相关人员：**可以依靠本文做术语对齐、版本对照、裁剪选型与最小治理设计**；公开结构口径（原则数、域、ECO 权重、成功公式）可引用。  
 > **不可以**把本文当作 PMI 原书、组织级制度或考证裁决的替代件。页级 ITTO、合同与合规细节回原书 / 原制度。详见 §1.2–1.3。
 
-**30-governance 位置：** [30](./30-cobit-it-governance-framework.md) 回答技术是否创造可验证经营结果；[31](./31-platform-service-quality-case-study.md) 写平台质量账本；本文写**项目如何被组织、评价与认证考察**。可与 [21](../20-architecture/enterprise/21-service-architecture-evolution.md)、[21a](../20-architecture/enterprise/21a-platform-engineering-idp-treatise.md)、[25](../20-architecture/enterprise/25-architecture-thinking-cto-treatise.md) 对照。
+**相关阅读：** [30](cobit-it-governance.md) 回答技术是否创造可验证经营结果；[31](platform-service-quality.md) 写平台质量账本；本文写**项目如何被组织、评价与认证考察**。可与 [21](../engineering/architecture/service-architecture-evolution.md)、[21a](../engineering/platform/platform-engineering-idp.md)、[25](../engineering/architecture/architecture-thinking.md) 对照。
 
 ## 摘要
 
@@ -652,7 +664,7 @@ PMI Pulse of the Profession：受访者报告总是或经常使用**混合方法
 
 四点：管理利益相关方对价值的感知；对价值而不只对执行负责；随需求 / 技术 / 目标变化重估参数；把项目放进更广业务与社会影响中。[^success2024]
 
-与第 7–8 版价值交付系统、2026 PMP 加重商业环境同向；亦与本库 [30](./30-cobit-it-governance-framework.md) 互证。
+与第 7–8 版价值交付系统、2026 PMP 加重商业环境同向；亦与本库 [30](cobit-it-governance.md) 互证。
 
 ### 10.3 AI：辅助已至，技能与责任未齐
 
@@ -739,11 +751,11 @@ flowchart TD
 
 | 本库文 | 衔接点 |
 | ------ | ------ |
-| [21](../20-architecture/enterprise/21-service-architecture-evolution.md) | 架构代际也是复杂度转移；项目成功要从交付追问价值 |
-| [21a](../20-architecture/enterprise/21a-platform-engineering-idp-treatise.md) | 平台工程把交付路径产品化；项目裁剪与黄金路径同构 |
-| [30](./30-cobit-it-governance-framework.md) | 治理问价值 / 风险 / 资源；与「Value + Execution」互证 |
-| [25](../20-architecture/enterprise/25-architecture-thinking-cto-treatise.md) | 架构与项目决策都靠价值思维 |
-| [41](../40-paradigm/41-ai-engineering-paradigm.md) / [42](../40-paradigm/42-agentic-sre-operations-playbook.md) | 个人 / Agent 变快后，组织与项目治理如何承接 |
+| [21](../engineering/architecture/service-architecture-evolution.md) | 架构代际也是复杂度转移；项目成功要从交付追问价值 |
+| [21a](../engineering/platform/platform-engineering-idp.md) | 平台工程把交付路径产品化；项目裁剪与黄金路径同构 |
+| [30](cobit-it-governance.md) | 治理问价值 / 风险 / 资源；与「Value + Execution」互证 |
+| [25](../engineering/architecture/architecture-thinking.md) | 架构与项目决策都靠价值思维 |
+| [41](../ai/software-engineering/ai-engineering-paradigm.md) / [42](../ai/operations/agentic-sre.md) | 个人 / Agent 变快后，组织与项目治理如何承接 |
 
 > **收束：** 好的项目管理框架，像好的架构演进一样——不消灭复杂度，而是把当下最痛的那一类（沟通混乱、方法僵化、或价值失焦）移到更合适的承担结构上；**有过程表才谈得上裁剪，有原则才谈得上在无现成答案时如何判断。**
 
@@ -780,7 +792,7 @@ flowchart TD
 
 - PMI *Beyond Agility* / *The Future of Project Work*  
 - PMI Authorized PMP Exam Prep / Study Hall（备考资源，非本文范围）  
-- [30](./30-cobit-it-governance-framework.md) / [21](../20-architecture/enterprise/21-service-architecture-evolution.md) / [21a](../20-architecture/enterprise/21a-platform-engineering-idp-treatise.md)
+- [30](cobit-it-governance.md) / [21](../engineering/architecture/service-architecture-evolution.md) / [21a](../engineering/platform/platform-engineering-idp.md)
 
 **声明：** 本文是版本逻辑、过程骨架与认证坐标系的对照地图（证据分级见 §1.2），不是 PMI 官方译文或考证辅导材料。第 8 版页级 ITTO 与措辞以纸质 / 电子版原文为准；二手过程表与图解传播文若与官网 / 原书冲突，从官网与原书。远期角色叙事仅作能力启示，不作时间表承诺。
 

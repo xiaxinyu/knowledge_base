@@ -1,3 +1,17 @@
+---
+title: "智能体化 SRE：模型分工与 MTTR 的可验证压缩"
+aliases:
+  - "42"
+  - "Agentic SRE"
+  - "智能体化 SRE"
+  - "MTTR"
+topics:
+  - "SRE"
+  - "Agent"
+  - "MTTR"
+kind: playbook
+former_path: "40-paradigm/42-agentic-sre-operations-playbook.md"
+---
 # 智能体化 SRE：模型分工与 MTTR 的可验证压缩
 
 > 监控加「AI」标签并不自动缩短故障恢复时间。行业真正发生的变化，是把 **SRE 的事故工作流**与 **DevOps 的变更工作流**，改造成可由 **小模型（SLM，Small Language Model）、大模型（LLM，Large Language Model）、智能体（Agent）** 分工执行的人机系统。可核对的价值，集中在一件事上：**压缩平均恢复时间（MTTR，Mean Time to Repair / Restore）中那些可并行、可检索、可证据化的时间段**——而不是承诺无人值守自愈。
@@ -7,12 +21,12 @@
 | 字段 | 内容 |
 |------|------|
 | **适用场景** | 设计或评审「AI SRE / 只读取证」试点；压缩可证据化 MTTR 段 |
-| **前置知识** | [40](./40-unix-agent-stateless-philosophy.md) · [41](./41-ai-engineering-paradigm.md)；权限见 [80](../80-security/80-llm-agent-security-framework.md) |
+| **前置知识** | [40](../agents/unix-agent-stateless.md) · [41](../software-engineering/ai-engineering-paradigm.md)；权限见 [80](../../engineering/security/llm-agent-security.md) |
 | **来源** | 公开案例与 SRE/DORA 文献（见文末）· 本组织须复核 |
 | **最后核验** | 2026-03 |
 | **适用版本** | 方法论；工具栈随组织而变 |
 | **证据状态** | 框架与分工 = 工程提案；文中倍数/百分比 = 公开观察（非 KPI 保证） |
-| **实验入口** | [91 KB QA](../90-research/91-kb-qa-eval-playbook.md)；[92 只读 SRE 调查](../90-research/92-readonly-sre-investigation-playbook.md) · [evals/sre-readonly](../90-research/evals/sre-readonly/) |
+| **实验入口** | [91 KB QA](../../research/kb-qa-eval.md)；[92 只读 SRE 调查](../../research/readonly-sre-investigation.md) · [evals/sre-readonly](../../research/evals/sre-readonly/) |
 
 ### 操作块（临场）
 
@@ -21,14 +35,14 @@
 | **适用场景** | P1/P2 调查加速、Runbook 取证、变更前只读问答；**非**无人值守自愈承诺 |
 | **关键判断** | 经典 AIOps 主缩短「发现」；LLM+RAG+Agent 主缩短「理解、取证与协同」；写操作默认 HITL |
 | **操作步骤** | （1）只读工具 + ACL；（2）时间线 / 假设草案给人审；（3）写操作走工单与回滚剧本；（4）用本组织 MTTR 分段基线对比 |
-| **验证方式** | 分段耗时前后对比；权限与注入回归见 [80](../80-security/80-llm-agent-security-framework.md)；问答见 [91](../90-research/91-kb-qa-eval-playbook.md)；只读调查见 [92](../90-research/92-readonly-sre-investigation-playbook.md) |
-| **限制** | 文中公开数字不可直接当 KPI；散热带宽不足时加速可能更脆——见 [43](./43-entropy-complex-systems-philosophy.md) |
+| **验证方式** | 分段耗时前后对比；权限与注入回归见 [80](../../engineering/security/llm-agent-security.md)；问答见 [91](../../research/kb-qa-eval.md)；只读调查见 [92](../../research/readonly-sre-investigation.md) |
+| **限制** | 文中公开数字不可直接当 KPI；散热带宽不足时加速可能更脆——见 [43](../../systems-thinking/entropy-complex-systems.md) |
 
 先给一个直接答案：
 
 > **经典 AIOps 主要缩短「发现」；LLM + RAG + Agent 主要缩短「理解、取证与协同」。生产上不要用一个大模型包办全链路——窄任务交给 SLM，跨源解释交给 LLM，工具编排与权限门闸交给 Agent；写操作默认人在环上。**
 
-**40-paradigm 系列导读：** 上游见 [40](./40-unix-agent-stateless-philosophy.md)、[41](./41-ai-engineering-paradigm.md)。横切镜片见 [43](./43-entropy-complex-systems-philosophy.md)：压缩 MTTR 是在时间维上搬运熵；散热带宽跟不上，加速只会让事故链更脆。产业前沿对照见 [44](./44-agentic-ops-frontier-treatise.md)：本文讲「怎么在组织内试点」，44 讲「2025–2026 行业正在往哪走」。
+**相关阅读：** 上游见 [40](../agents/unix-agent-stateless.md)、[41](../software-engineering/ai-engineering-paradigm.md)。横切镜片见 [43](../../systems-thinking/entropy-complex-systems.md)：压缩 MTTR 是在时间维上搬运熵；散热带宽跟不上，加速只会让事故链更脆。产业前沿对照见 [44](agentic-ops.md)：本文讲「怎么在组织内试点」，44 讲「2025–2026 行业正在往哪走」。
 
 ## 摘要
 
@@ -46,9 +60,9 @@
 3. [理论锚点：SRE、DORA 与度量诚实](#3-理论锚点sredora-与度量诚实)
 4. [为什么传统 AIOps 往往压不动 MTTR](#4-为什么传统-aiops-往往压不动-mttr)
 5. [三类载体：SLM、LLM、Agent 如何分工](#5-三类载体slmllmagent-如何分工)
-6. [与 SRE / DevOps 的结合面](#6-与-sre-devops-的结合面)
+6. [与 SRE / DevOps 的结合面](#6-与-sre--devops-的结合面)
 7. [MTTR 拆解：AI 到底缩短哪几段](#7-mttr-拆解ai-到底缩短哪几段)
-8. [参考架构：感知 → 认知 → 受控行动](#8-参考架构感知-认知-受控行动)
+8. [参考架构：感知 → 认知 → 受控行动](#8-参考架构感知--认知--受控行动)
 9. [端到端场景](#9-端到端场景)
 10. [边界、评测与落地顺序](#10-边界评测与落地顺序)
 11. [结语](#11-结语)
@@ -440,7 +454,7 @@ SRE 与 DevOps 拥抱 Agent，本质上是一次**工作流重构**：
 
 > **先让每次严重告警自动附带一份「变更 + 遥测 + 历史事故」证据包，再谈要不要换更大的模型。**
 
-若要对照产业侧正在发生的自治处置、分级治理、MCP / OpenTelemetry 与混沌工程等动向，见 [44 Agentic Ops Frontier Treatise](./44-agentic-ops-frontier-treatise.md)。
+若要对照产业侧正在发生的自治处置、分级治理、MCP / OpenTelemetry 与混沌工程等动向，见 [44 Agentic Ops Frontier Treatise](agentic-ops.md)。
 
 ---
 

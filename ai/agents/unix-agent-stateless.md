@@ -1,3 +1,16 @@
+---
+title: "无状态设计哲学：从 Unix 到 Agent"
+aliases:
+  - "40"
+  - "无状态设计"
+  - "Unix 哲学"
+topics:
+  - "Agent"
+  - "无状态"
+  - "Unix"
+kind: philosophy
+former_path: "40-paradigm/40-unix-agent-stateless-philosophy.md"
+---
 # 无状态设计哲学：从 Unix 到 Agent
 
 > 互联网早期的工程传统，塑造了一套可复用的「构建工具的方法论」：**工具应当职责明确、可组合、可观察**。AI Agent（以 Claude Code 为代表）并非脱离历史的全新范式，而是在这些传统之上，把「文本输入」升级为「意图输入」，把「输出文本」升级为「执行动作」。
@@ -10,7 +23,7 @@
 
 > **Agentic search（glob / grep）与向量索引并非简单的「先进 / 倒退」，而是场景、确定性、隐私、延迟与 token 成本之间的不同取舍。**
 
-**40-paradigm 系列导读：** 本区前三篇按「哲学 → 组织范式 → 运维落地」递进。先读本文，弄清工具为何要职责明确、可组合、可观察；再读 [41](./41-ai-engineering-paradigm.md)，看个人提效之后组织如何用 5+2 承接；再读 [42](./42-agentic-sre-operations-playbook.md)，把同一套人机分工落到 SRE 事故链与平均恢复时间（MTTR）。三篇是智的优术。[43](./43-entropy-complex-systems-philosophy.md) 是横切镜片：用熵、搬运与进化读任意复杂系统——团队、市场、制度，不限于智能协作。[44](./44-agentic-ops-frontier-treatise.md) 是 42 的产业前沿对照：自治处置、分级治理、MCP 与可观测标准。[45](./45-agent-teams-collaboration-treatise.md) 从 ReAct 到 Agent Teams，专论多 Agent 协作机制。[46](./46-systems-thinking-philosophy.md) 是「看见系统」：因果回路、杠杆点与延迟，与 43 的熵镜互补。
+**相关阅读：** 阅读顺序按「哲学 → 组织范式 → 运维落地」递进。先读本文，弄清工具为何要职责明确、可组合、可观察；再读 [41](../software-engineering/ai-engineering-paradigm.md)，看个人提效之后组织如何用 5+2 承接；再读 [42](../operations/agentic-sre.md)，把同一套人机分工落到 SRE 事故链与平均恢复时间（MTTR）。三篇是智的优术。[43](../../systems-thinking/entropy-complex-systems.md) 是横切镜片：用熵、搬运与进化读任意复杂系统——团队、市场、制度，不限于智能协作。[44](../operations/agentic-ops.md) 是 42 的产业前沿对照：自治处置、分级治理、MCP 与可观测标准。[45](agent-teams-collaboration.md) 从 ReAct 到 Agent Teams，专论多 Agent 协作机制。[46](../../systems-thinking/elements-connections-goals.md) 是「看见系统」：因果回路、杠杆点与延迟，与 43 的熵镜互补。
 
 ## 摘要
 
