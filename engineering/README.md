@@ -4,7 +4,7 @@
 
 | 簇 | 目录 | 收什么 |
 |----|------|--------|
-| 架构 | [architecture](./architecture/) | 企业架构、服务演进、架构思维、一致性 |
+| 架构 | [architecture](./architecture/) | 企业架构、服务演进、Facebook 演进、架构思维、一致性 |
 | 平台工程 | [platform](./platform/) | 计算与云、IDP、平台规划 |
 | Kubernetes | [platform/kubernetes](./platform/kubernetes/) | 控制面、Calico、Cilium |
 | 网络 | [networking](./networking/) | 互联网史、HTTP、TCP/IP、分帧、MQTT、调用、入口代理 |

@@ -10,6 +10,7 @@
 | 22 | [分布式一致性：ACID、CAP、BASE 与共识](../engineering/architecture/distributed-consistency.md) | treatise |
 | 20 | [企业架构：战略如何译成可执行安排](../engineering/architecture/enterprise-architecture.md) | treatise |
 | 21 | [服务架构演进：复杂度的代际转移](../engineering/architecture/service-architecture-evolution.md) | evolution |
+| — | [Facebook 架构演进：从一台服务器到跨机房系统](../engineering/architecture/facebook-architecture-evolution.md) | evolution |
 
 ## 工程 · 平台
 

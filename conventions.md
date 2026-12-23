@@ -8,7 +8,7 @@
 
 | 目录 | 收什么 |
 |------|--------|
-| `engineering/architecture/` | 企业架构、服务演进、架构思维、分布式一致性 |
+| `engineering/architecture/` | 企业架构、服务演进、Facebook 架构演进、架构思维、分布式一致性 |
 | `engineering/platform/` | 计算与云、平台工程与 IDP、平台规划 |
 | `engineering/platform/kubernetes/` | Kubernetes 控制面与集群数据面 |
 | `engineering/networking/` | 互联网史、HTTP、TCP/IP、分帧、MQTT、服务间调用、入口代理 |
