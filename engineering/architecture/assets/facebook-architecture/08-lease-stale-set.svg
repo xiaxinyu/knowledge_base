@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="590" viewBox="0 0 1120 590" role="img" aria-labelledby="title desc">
+<title id="title">图 8｜Lease 阻止并发读取造成的过期回填</title><desc id="desc">delete 不只删除值，还会使先前发出的回填令牌失效。</desc>
+<defs><marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L8,3 L0,6" fill="#64748b"/></marker></defs>
+<rect width="1120" height="590" rx="16" fill="#f8fafc"/>
+<g font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', sans-serif" fill="#0f172a">
+<text x="32" y="40" font-size="23" text-anchor="start" fill="#0f172a" font-weight="600">图 8｜Lease 阻止并发读取造成的过期回填</text>
+<text x="32" y="69" font-size="15" text-anchor="start" fill="#475569" font-weight="400">delete 不只删除值，还会使先前发出的回填令牌失效。</text>
+<rect x="15.0" y="100" width="140" height="64" rx="10" fill="#eff6ff" stroke="#93c5fd" stroke-width="1.5"/>
+<text x="85.0" y="138.0" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="600">读取客户端</text>
+<line x1="85.0" y1="164" x2="85.0" y2="530" stroke="#cbd5e1" stroke-dasharray="5 5"/>
+<rect x="331.6666666666667" y="100" width="140" height="64" rx="10" fill="#eff6ff" stroke="#93c5fd" stroke-width="1.5"/>
+<text x="401.6666666666667" y="138.0" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="600">Memcached</text>
+<line x1="401.6666666666667" y1="164" x2="401.6666666666667" y2="530" stroke="#cbd5e1" stroke-dasharray="5 5"/>
+<rect x="648.3333333333334" y="100" width="140" height="64" rx="10" fill="#eff6ff" stroke="#93c5fd" stroke-width="1.5"/>
+<text x="718.3333333333334" y="138.0" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="600">MySQL</text>
+<line x1="718.3333333333334" y1="164" x2="718.3333333333334" y2="530" stroke="#cbd5e1" stroke-dasharray="5 5"/>
+<rect x="965.0" y="100" width="140" height="64" rx="10" fill="#eff6ff" stroke="#93c5fd" stroke-width="1.5"/>
+<text x="1035.0" y="138.0" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="600">写入客户端</text>
+<line x1="1035.0" y1="164" x2="1035.0" y2="530" stroke="#cbd5e1" stroke-dasharray="5 5"/>
+<polyline points="85.0,205 401.6666666666667,205" fill="none" stroke="#64748b" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="115.33333333333334" y="179" width="256" height="22" rx="4" fill="#f8fafc"/>
+<text x="243.33333333333334" y="195" font-size="14" text-anchor="middle" fill="#475569" font-weight="400">① get 未命中，取得令牌 L</text>
+<polyline points="85.0,253 718.3333333333334,253" fill="none" stroke="#64748b" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="303.6666666666667" y="227" width="196" height="22" rx="4" fill="#f8fafc"/>
+<text x="401.6666666666667" y="243" font-size="14" text-anchor="middle" fill="#475569" font-weight="400">② 查询，读到旧值 v1</text>
+<polyline points="1035.0,301 718.3333333333334,301" fill="none" stroke="#64748b" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="801.1666666666667" y="275" width="151" height="22" rx="4" fill="#f8fafc"/>
+<text x="876.6666666666667" y="291" font-size="14" text-anchor="middle" fill="#475569" font-weight="400">③ 提交新值 v2</text>
+<polyline points="1035.0,349 401.6666666666667,349" fill="none" stroke="#64748b" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="590.3333333333334" y="323" width="256" height="22" rx="4" fill="#f8fafc"/>
+<text x="718.3333333333334" y="339" font-size="14" text-anchor="middle" fill="#475569" font-weight="400">④ delete：令牌 L 失效</text>
+<polyline points="85.0,397 401.6666666666667,397" fill="none" stroke="#64748b" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="122.83333333333334" y="371" width="241" height="22" rx="4" fill="#f8fafc"/>
+<text x="243.33333333333334" y="387" font-size="14" text-anchor="middle" fill="#475569" font-weight="400">⑤ 用 L 回填 v1：被拒绝</text>
+<polyline points="85.0,445 718.3333333333334,445" fill="none" stroke="#64748b" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="296.1666666666667" y="419" width="211" height="22" rx="4" fill="#f8fafc"/>
+<text x="401.6666666666667" y="435" font-size="14" text-anchor="middle" fill="#475569" font-weight="400">⑥ 后续未命中可读取 v2</text>
+<text x="32" y="568" font-size="14" text-anchor="start" fill="#475569" font-weight="400">据 NSDI 2013 §3.2.1 重绘；这里展示 stale set，未展示惊群抑制与全部失败处理。</text>
+</g></svg>

@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="630" viewBox="0 0 1120 630" role="img" aria-labelledby="title desc">
+<title id="title">图 7｜跨机房：副本应用更新后再失效</title><desc id="desc">异步复制允许短暂读旧；回源与回填由东岸 Web 执行。</desc>
+<defs><marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L8,3 L0,6" fill="#64748b"/></marker></defs>
+<rect width="1120" height="630" rx="16" fill="#f8fafc"/>
+<g font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', sans-serif" fill="#0f172a">
+<text x="32" y="40" font-size="23" text-anchor="start" fill="#0f172a" font-weight="600">图 7｜跨机房：副本应用更新后再失效</text>
+<text x="32" y="69" font-size="15" text-anchor="start" fill="#475569" font-weight="400">异步复制允许短暂读旧；回源与回填由东岸 Web 执行。</text>
+<rect x="15.0" y="100" width="140" height="64" rx="10" fill="#eff6ff" stroke="#93c5fd" stroke-width="1.5"/>
+<text x="85.0" y="138.0" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="600">加州主库</text>
+<line x1="85.0" y1="164" x2="85.0" y2="570" stroke="#cbd5e1" stroke-dasharray="5 5"/>
+<rect x="331.6666666666667" y="100" width="140" height="64" rx="10" fill="#eff6ff" stroke="#93c5fd" stroke-width="1.5"/>
+<text x="401.6666666666667" y="138.0" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="600">东岸副本</text>
+<line x1="401.6666666666667" y1="164" x2="401.6666666666667" y2="570" stroke="#cbd5e1" stroke-dasharray="5 5"/>
+<rect x="648.3333333333334" y="100" width="140" height="64" rx="10" fill="#eff6ff" stroke="#93c5fd" stroke-width="1.5"/>
+<text x="718.3333333333334" y="138.0" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="600">东岸 Web</text>
+<line x1="718.3333333333334" y1="164" x2="718.3333333333334" y2="570" stroke="#cbd5e1" stroke-dasharray="5 5"/>
+<rect x="965.0" y="100" width="140" height="64" rx="10" fill="#eff6ff" stroke="#93c5fd" stroke-width="1.5"/>
+<text x="1035.0" y="138.0" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="600">东岸缓存</text>
+<line x1="1035.0" y1="164" x2="1035.0" y2="570" stroke="#cbd5e1" stroke-dasharray="5 5"/>
+<polyline points="85.0,205 401.6666666666667,205" fill="none" stroke="#64748b" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="122.83333333333334" y="179" width="241" height="22" rx="4" fill="#f8fafc"/>
+<text x="243.33333333333334" y="195" font-size="14" text-anchor="middle" fill="#475569" font-weight="400">① 主库写入，复制更新及缓存键</text>
+<polyline points="718.3333333333334,253 1035.0,253" fill="none" stroke="#64748b" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="816.1666666666667" y="227" width="121" height="22" rx="4" fill="#f8fafc"/>
+<text x="876.6666666666667" y="243" font-size="14" text-anchor="middle" fill="#475569" font-weight="400">② 缓存未命中</text>
+<polyline points="718.3333333333334,301 401.6666666666667,301" fill="none" stroke="#64748b" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="447.0" y="275" width="226" height="22" rx="4" fill="#f8fafc"/>
+<text x="560.0" y="291" font-size="14" text-anchor="middle" fill="#475569" font-weight="400">③ 副本尚未更新，读到 v1</text>
+<polyline points="718.3333333333334,349 1035.0,349" fill="none" stroke="#64748b" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="801.1666666666667" y="323" width="151" height="22" rx="4" fill="#f8fafc"/>
+<text x="876.6666666666667" y="339" font-size="14" text-anchor="middle" fill="#475569" font-weight="400">④ 暂时回填 v1</text>
+<polyline points="401.6666666666667,397 435.6666666666667,397 435.6666666666667,415 401.6666666666667,415" fill="none" stroke="#64748b" stroke-width="2" marker-end="url(#arrow)"/>
+<text x="449.6666666666667" y="402" font-size="15" text-anchor="start" fill="#0f172a" font-weight="400">⑤ 应用更新 v2</text>
+<polyline points="401.6666666666667,445 1035.0,445" fill="none" stroke="#64748b" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="657.8333333333334" y="419" width="121" height="22" rx="4" fill="#f8fafc"/>
+<text x="718.3333333333334" y="435" font-size="14" text-anchor="middle" fill="#475569" font-weight="400">⑥ 删除缓存键</text>
+<polyline points="718.3333333333334,493 401.6666666666667,493" fill="none" stroke="#64748b" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="454.5" y="467" width="211" height="22" rx="4" fill="#f8fafc"/>
+<text x="560.0" y="483" font-size="14" text-anchor="middle" fill="#475569" font-weight="400">⑦ 后续未命中可读取 v2</text>
+<text x="32" y="608" font-size="14" text-anchor="start" fill="#475569" font-weight="400">据 Scaling Out（2008）重绘；省略加州本地失效。序号 ① 的复制在 ⑤ 应用完成。</text>
+</g></svg>
