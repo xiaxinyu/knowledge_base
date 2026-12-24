@@ -15,7 +15,7 @@
 | `engineering/data/` | 事件日志、存储合同 |
 | `engineering/hardware/` | 访存、指令流水线 |
 | `engineering/security/` | 浏览器代管、身份与访问、PKI、LLM / Agent 安全 |
-| `ai/foundations/` | 人工智能编年、大语言模型、AI 数学基础 |
+| `ai/foundations/` | 人工智能编年、大语言模型、AI 数学基础、脑模仿预测 |
 | `ai/software-engineering/` | 个人提效与组织承接、代码变便宜之后的软件工程 |
 | `ai/agents/` | 从 Unix 到 Agent 的无状态设计、Agent Teams |
 | `ai/operations/` | Agentic SRE、Agentic Ops |

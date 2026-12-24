@@ -70,6 +70,7 @@
 | 48 | [人工智能中的数学之美：表示、计算与度量](../ai/foundations/ai-mathematical-foundations.md) | treatise |
 | 12 | [人工智能编年：六种机制、三大思潮与五次换代](../ai/foundations/artificial-intelligence.md) | chronicle |
 | 17 | [大语言模型编年：从循环网络到 Transformer](../ai/foundations/large-language-models.md) | chronicle |
+| — | [脑模仿与人工智能预测：功耗墙、自我意识与 2065 年前的作者判断](../ai/foundations/brain-mimicry-ai-forecast.md) | treatise |
 
 ## AI · 软件工程
 

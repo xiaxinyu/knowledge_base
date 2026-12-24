@@ -15,7 +15,7 @@ former_path: "10-chronicle/12-artificial-intelligence-chronicle.md"
 
 > 七十余年不是直线起飞，而是锯齿线。寒冬多半是**承诺跑得比当时能力快**；爆发多半是表示、数据与算力重新对齐，再加一层普通人用得上的产品。技术形态变了许多次，底层争论却相当稳定：智能应当被写成规则，还是从数据里学出来，或是在与环境的交互中长出来。
 >
-> 大模型不是无源突变。它是深度学习在规模、架构与产品形态上的延续，并借工具与检索部分回收符号操作。语言侧从循环网络到 Transformer 的细编年见 [17](large-language-models.md)；表示 / 计算 / 度量的数学骨架见 [48](ai-mathematical-foundations.md)；产业如何穿透企业，见 [50](../../management/ai-industry-disruption.md)。
+> 大模型不是无源突变。它是深度学习在规模、架构与产品形态上的延续，并借工具与检索部分回收符号操作。语言侧从循环网络到 Transformer 的细编年见 [17](large-language-models.md)；表示 / 计算 / 度量的数学骨架见 [48](ai-mathematical-foundations.md)；一篇把脑模仿、功耗与远期社会结局写成预测的读法，见 [脑模仿预测](brain-mimicry-ai-forecast.md)；产业如何穿透企业，见 [50](../../management/ai-industry-disruption.md)。
 
 先给一个直接答案：
 

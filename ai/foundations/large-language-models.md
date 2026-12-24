@@ -21,7 +21,7 @@ former_path: "10-chronicle/17-large-language-model-chronicle.md"
 
 > **大语言模型的核心不是「有了一个灵魂」，而是在海量文本上学会条件续写：给定前文，按概率生成下一个 token。** 人脑约 860 亿神经元、突触以十万亿计，是生物演化的指挥中心；LLM 以参数规模与训练算力换表示能力——参数不等于神经元，传闻中的「1.76 万亿」亦非官方口径。[^param-rumor] 路线上可记四段：**前史与循环网络**（McCulloch–Pitts → RNN / LSTM）→ **注意力与 Transformer**（2017）→ **预训练 + 微调 / 少样本**（GPT / BERT → GPT-3）→ **对齐、产品破圈与多模态**（InstructGPT / ChatGPT → GPT-4 / 开源潮）。幻觉是默认失效模式；RAG、工具调用与人类反馈是工程上的按住方式，不是神话结局。
 
-**相关编年：** [12](artificial-intelligence.md) 写整部 AI 机制与阶段；[11](../../systems-thinking/information-theory.md) 写「不确定性如何被度量」。本文写**语言建模一条河**：序列如何被表示、依赖如何被捕捉、规模如何变成产品。术语先看第 1.1 节。
+**相关编年：** [12](artificial-intelligence.md) 写整部 AI 机制与阶段；[11](../../systems-thinking/information-theory.md) 写「不确定性如何被度量」。本文写**语言建模一条河**：序列如何被表示、依赖如何被捕捉、规模如何变成产品。术语先看第 1.1 节。神经元计数、功耗与自我意识若被写成远期预测，对照 [脑模仿预测](brain-mimicry-ai-forecast.md)。
 
 ## 摘要
 
